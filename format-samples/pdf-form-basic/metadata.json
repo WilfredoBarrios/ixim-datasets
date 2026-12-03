@@ -1,0 +1,107 @@
+{
+  "id": "format-sample-pdf-form-basic",
+  "title": "Certificate with letterhead and signature",
+  "description": "The HR team needs to test its document reader with employment certificates. Real PDFs carry personal data and hand-made ones are few and all alike. Here every certificate has a letterhead, text with different data and a signature, all fictitious.",
+  "category": "format-sample",
+  "audience": [
+    "qa",
+    "developers"
+  ],
+  "difficulty": "basic",
+  "tags": [
+    "pdf-form",
+    "basic",
+    "format-sample"
+  ],
+  "formats": [
+    "pdf-form"
+  ],
+  "tables": [
+    "Constancia con membrete y firma"
+  ],
+  "rows_per_table": {
+    "Constancia con membrete y firma": 50
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "certificate-with-letterhead-and-signature-data.zip": "15239aad6f5abc45a7c3bca557c7f683d5cf9c40498e98b1674ae757858696d2",
+    "certificate-with-letterhead-and-signature.pdf-form.iximx": "533264d6a4ceca7eb214d5f5b0b95831a837cdd492ee309125a057ca59fb6cd3",
+    "data/constancia_00001.pdf": "4fc40de6a6fdd943f15109df287d771ccd0dd9f2284b4ec92cd102470d808150",
+    "data/constancia_00002.pdf": "05c06db6206752a534cacee903974f24286be4d430f158354336c7913b73be7e",
+    "data/constancia_00003.pdf": "056f503e9a31a3c6a57a345d2df736e33f8599e8ce6e548c371b7cce591d9abe",
+    "data/constancia_00004.pdf": "7707abe183f48176f83bac7c9bce24e0ea1e3c102d2edf67a93bccdd5bb110cd",
+    "data/constancia_00005.pdf": "107d737a87ee8414757db4b349b40ac0e70eaa7b3cc7caf836e1bac0afb4bec2",
+    "data/constancia_00006.pdf": "bf15ed1a938df6390c1dbd7944422040ffada06c1d0b651fbed7efbfde9831c9",
+    "data/constancia_00007.pdf": "cf3c00d6fa663753cd3064cd0e406d71ffdf547400607fe4d0fa42bbedf693c8",
+    "data/constancia_00008.pdf": "e6d2f62fce60293d5f2a819ee37eb02866e729b67aa1fc7a84ea894a24c2511d",
+    "data/constancia_00009.pdf": "3bc77f39cf350d7b2a6cf40699ec2c511d6399d188fe715a67cc02baf8bca247",
+    "data/constancia_00010.pdf": "ef2b52ba937b653750bacb831819481dd1917627c05910aa6ae9a701e89952b8",
+    "data/constancia_00011.pdf": "c1240dd59cecf7bc276bc5c802c9a2115bc4dba99eac18e5a307d7e80d1ade04",
+    "data/constancia_00012.pdf": "9feb9cbf317e20107827915af76f094fb20c917ae7e59fd1ef0c927f0b2c2168",
+    "data/constancia_00013.pdf": "8a6ba4cfa071864262723019fddfa1189c96bf99c68c2dec13986ed38bcce649",
+    "data/constancia_00014.pdf": "a4362231a572b5a05415ea830ad144d06b94d37b4b015cc7008dc3ef172a9ab0",
+    "data/constancia_00015.pdf": "54811405c54960412257ee6a11052210275fba164b98506e419982ccba662abe",
+    "data/constancia_00016.pdf": "56caf595b5d8ea98a7ce52d966052604f3a3629157d21d906b5633fbca25ff5a",
+    "data/constancia_00017.pdf": "5234e36a1375ce12c5af17c5d03e57d1c2585cb06e54b33026750bd98a061fb7",
+    "data/constancia_00018.pdf": "43d6ea9cfcc519aa255bbc04ec346a4738459c812f5358adef79607de4c13e75",
+    "data/constancia_00019.pdf": "0192489ee33ce13aa539b4a33e98b361a2040e8554e912f26fefb019a350ac58",
+    "data/constancia_00020.pdf": "b9e2845948caec176671c3a591f460e082527d876241b3d36ebbe1164dbd4152",
+    "data/constancia_00021.pdf": "fc6b940f26d3ab4e5935e19b5ef6a1e7fb8bd049b7a3c17c433d39bfa3a1e023",
+    "data/constancia_00022.pdf": "38088305c56e2ba3614419232dbc02512d92f63e690e706cce6a6d1979655d72",
+    "data/constancia_00023.pdf": "c2a90d034de56c72bcf3e88d8fdbf3d62bd1e5b0331544bc81f1ee308a029e5f",
+    "data/constancia_00024.pdf": "5f7becdccd1f046690b610a0cf7b3b5c2c9f3175570cf6c80d33cd111bc57643",
+    "data/constancia_00025.pdf": "cd6d6ac091f36d7caacfe660ae13941795e3a0853e73bb4e134ab4ef361830d9",
+    "data/constancia_00026.pdf": "5d1d3e913952fa67c1fe688b200b42f1424a8de0a71d1721552b37033157a469",
+    "data/constancia_00027.pdf": "9671dca0469ebaedb1790e4d973185b130c3f4a05747b5dfb78ccc26c9d1eb9a",
+    "data/constancia_00028.pdf": "09c9dbdee706dddeaaa1a80c7ce11b7ec7601d6e8bcb80eca19d6e003e8a848d",
+    "data/constancia_00029.pdf": "7977ec218bfef34ecdd0469d3336f9543ae9f642341bb50fb9d7a7e0bc7c6eba",
+    "data/constancia_00030.pdf": "2f847f43f1ea08c7ce9a87f9079ba9c1323c10b0a70eb85f40522f687b5f04f1",
+    "data/constancia_00031.pdf": "42b5dbb93c8c5a255c9e3402abe45b6ed1f320421f5706b248329e99a6ab05d1",
+    "data/constancia_00032.pdf": "33244f082bf420d9317dc1ee491c97bad98b3359588a37721298e56f75b7cff8",
+    "data/constancia_00033.pdf": "62365834e49367608551a0e37cb96a1823c90020b62fad23d331d59f6cc24b82",
+    "data/constancia_00034.pdf": "525e179e7ec3b4d1f3957fa88870e274726aef5cffb002eb87d73103810d81ee",
+    "data/constancia_00035.pdf": "76d2dfbc269bc0eea96386500ebbb420fba9c61b69ff59830e07cd13b51482d3",
+    "data/constancia_00036.pdf": "6bdd64620e7a8218df630ae392bb627797db29ec53f8f1dd157bed8ba2077d20",
+    "data/constancia_00037.pdf": "faa6adfae49605d0a7094785be92b45aa593730befb69257c9d6144181e8887b",
+    "data/constancia_00038.pdf": "4142dd9e0f608b12048d40f8357ccf49b680337ec29c822244406402bbd3d79d",
+    "data/constancia_00039.pdf": "b4c28e1b227370629a064ffae613e5f4af953ce23d6ba4cbf0c74c4f0887aec9",
+    "data/constancia_00040.pdf": "6e422f0db6fb8396f1fa4799435d9662881a39a21c027e34adbeadd2ecbfaa17",
+    "data/constancia_00041.pdf": "b108116be59ab8bd73950477d27ac9713ae4f7e8c46ed4369cb84daff260002f",
+    "data/constancia_00042.pdf": "fe730e5c90195ab9f62ef106f9ef3a50910d6f4f0bc456f141ab10a421947747",
+    "data/constancia_00043.pdf": "16a70f4200f451be5b8a162ea20f47ffdcbc7e7eed32014abd635b3ec5a7e244",
+    "data/constancia_00044.pdf": "df5c97dc50b5d1ee1d009daee6080db25659b8bb036e19835211aaebd1edf12e",
+    "data/constancia_00045.pdf": "8855d973631b7269c66952cc1c6239d978e66c56cbc2762dff27c83387443772",
+    "data/constancia_00046.pdf": "408950f930f4b152bca3ce37389286da544616a265659121df37407dbf3858e0",
+    "data/constancia_00047.pdf": "e3a47330fa562f6753de0b760d2cd292fa52575504eb6d59c918f0482aeea242",
+    "data/constancia_00048.pdf": "59cad8e3aa52155f775fe25294512a82736361f15532a6ffe7075a4b81bb3402",
+    "data/constancia_00049.pdf": "f3603a259148b265939f36ba7521f8fe8e99330d9df59c922bacf47b5d47004c",
+    "data/constancia_00050.pdf": "80e840e1204e3ff7ceed0fb92f2dedef73b1fc964401f0076db914108c593234",
+    "preview/blueprint.png": "f1ac024e0c44b4199d08e0cbf1957b3ad8eb8c2ec68553827d144d8622fbf09f",
+    "preview/data-page1.png": "f55af15f111e6a3f4e6c53be1d6400d139072b38093628a098b226a4223a65ad"
+  },
+  "domain": "Business documents",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "preview/data-page1.png"
+  },
+  "downloads": [
+    {
+      "format": "pdf_form",
+      "label": "",
+      "blueprint": "certificate-with-letterhead-and-signature.pdf-form.iximx",
+      "data": "certificate-with-letterhead-and-signature-data.zip",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/pdf-form-basic/certificate-with-letterhead-and-signature.pdf-form.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/pdf-form-basic/certificate-with-letterhead-and-signature-data.zip"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+# Invoices that add up
+
+The billing team needs test invoices whose subtotal, tax and total add up, with due dates after the issue date and void invoices with their reason.
+
+### [⬇ Download blueprint (.iximx)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/xml-intermediate/invoices-that-add-up.xml.iximx) · [⬇ Download data](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/xml-intermediate/data/invoices-that-add-up.xml)
+
+![The Ixim Blueprint open in Ixim](preview/blueprint.png)
+
+## Data preview
+
+First record:
+
+```xml
+<factura>
+  <factura_id>1</factura_id>
+  <fecha_emision>2025-11-26</fecha_emision>
+  <cliente>Comercial «El Ñandú»</cliente>
+  <tipo_documento>Factura</tipo_documento>
+  <serie>F</serie>
+  <moneda>USD</moneda>
+  <subtotal>5960.00</subtotal>
+  <impuesto_pct>0</impuesto_pct>
+  <impuesto>0.00</impuesto>
+  <total>5960.00</total>
+  <estado>Pagada</estado>
+  <fecha_vencimiento>2026-01-14</fecha_vencimiento>
+  <lineas>
+    <linea>
+      <producto>Licencia de software</producto>
+      <cantidad>13</cantidad>
+      <precio_unitario>450.00</precio_unitario>
+      <subtotal_linea>5850.00</subtotal_linea>
+      <moneda_linea>USD</moneda_linea>
+    </linea>
+    <linea>
+      <producto>Soporte técnico (hora)</producto>
+      <cantidad>2</cantidad>
+      <precio_unitario>55.00</precio_unitario>
+      <subtotal_linea>110.00</subtotal_linea>
+      <moneda_linea>USD</moneda_linea>
+    </linea>
+  </lineas>
+</factura>
+```
+
+## Details
+
+| | |
+|---|---|
+| Format | XML |
+| Level | Intermediate |
+| Domain | Invoicing |
+| Rows | 1,000 |
+| Seed | 2026 |
+| Data locale | `es_MX` |
+| Ixim version | 2027.1.0 |
+| License | CC BY 4.0 · fictional data |
+
+The billing team needs test invoices whose subtotal, tax and total add up, with due dates after the issue date and void invoices with their reason. Random data breaks those rules and tests fail without anyone knowing why.
+
+> Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.
+
+## How to open it in Ixim
+
+1. Download the blueprint (`.iximx`) with the link above.
+2. In Ixim, go to **Structured → XML** and click **Load blueprint**.
+3. Choose the file, then click **Generate & Export**. The same seed gives the same data.
+
+[← All datasets](../../CATALOG.md)

@@ -1,0 +1,56 @@
+{
+  "id": "format-sample-xml-intermediate",
+  "title": "Invoices that add up",
+  "description": "The billing team needs test invoices whose subtotal, tax and total add up, with due dates after the issue date and void invoices with their reason. Random data breaks those rules and tests fail without anyone knowing why.",
+  "category": "format-sample",
+  "audience": [
+    "developers",
+    "qa"
+  ],
+  "difficulty": "intermediate",
+  "tags": [
+    "xml",
+    "intermediate",
+    "format-sample"
+  ],
+  "formats": [
+    "xml"
+  ],
+  "tables": [
+    "invoices-that-add-up"
+  ],
+  "rows_per_table": {
+    "invoices-that-add-up": 1000
+  },
+  "levels": 2,
+  "messenger_pairs": 2,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/invoices-that-add-up.xml": "937b70d2a0aefec5bfd6f4da6465c90cd9d7aca5a96ccf6d8461be0ceb015076",
+    "invoices-that-add-up.xml.iximx": "1932e648932d483cb61c3c5f18399e2b861f6c2e0e90aecd9455ec51d6f84c5d",
+    "preview/blueprint.png": "e7d756541720147ce77f831a17c4338013953001ed751e2fab3ee95bf047251a"
+  },
+  "domain": "Invoicing",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "xml",
+      "label": "",
+      "blueprint": "invoices-that-add-up.xml.iximx",
+      "data": "data/invoices-that-add-up.xml",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/xml-intermediate/invoices-that-add-up.xml.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/xml-intermediate/data/invoices-that-add-up.xml"
+    }
+  ]
+}

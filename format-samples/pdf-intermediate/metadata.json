@@ -1,0 +1,56 @@
+{
+  "id": "format-sample-pdf-intermediate",
+  "title": "Transactions that add up",
+  "description": "Testing reconciliation needs transactions where a debit has no credit and vice versa, and the description matches the transaction type. With random data a purchase shows up as a deposit and nothing adds up.",
+  "category": "format-sample",
+  "audience": [
+    "qa"
+  ],
+  "difficulty": "intermediate",
+  "tags": [
+    "pdf",
+    "intermediate",
+    "format-sample"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "tables": [
+    "transactions-that-add-up"
+  ],
+  "rows_per_table": {
+    "transactions-that-add-up": 100
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/transactions-that-add-up.pdf": "b464114f54145d36347cbf86935a67d526919bbc62d1a444edc620728ebaa82f",
+    "preview/blueprint.png": "9d3b4099295ea7a5c4e78f94d5c07432a439e437878c20e21e2a6c838aac37d9",
+    "preview/data-page1.png": "7b3a2213240456466083c4b3a447295fa1a0c254100b5a4ca700c915dc5b00fb",
+    "transactions-that-add-up.pdf.iximx": "b7fae56436a73a93ffe19481291a6c8ff50ac81775f25b3ac9f9de1e753a9001"
+  },
+  "domain": "Financial reports",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "preview/data-page1.png"
+  },
+  "downloads": [
+    {
+      "format": "pdf",
+      "label": "",
+      "blueprint": "transactions-that-add-up.pdf.iximx",
+      "data": "data/transactions-that-add-up.pdf",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/pdf-intermediate/transactions-that-add-up.pdf.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/pdf-intermediate/data/transactions-that-add-up.pdf"
+    }
+  ]
+}

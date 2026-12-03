@@ -1,0 +1,55 @@
+{
+  "id": "format-sample-numpy-advanced",
+  "title": "A set with dates and missing values",
+  "description": "A machine learning team needs a set with dates, missing values and several arrays to test its preprocessing: imputation, scaling and train/test split. Building it by hand with statistical sense takes days.",
+  "category": "format-sample",
+  "audience": [
+    "data-science"
+  ],
+  "difficulty": "advanced",
+  "tags": [
+    "numpy",
+    "advanced",
+    "format-sample"
+  ],
+  "formats": [
+    "numpy"
+  ],
+  "tables": [
+    "a-set-with-dates-and-missing-values"
+  ],
+  "rows_per_table": {
+    "a-set-with-dates-and-missing-values": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "a-set-with-dates-and-missing-values.numpy.iximx": "6522b216b2f77d4890e8162c5ebd5d5f0dae5cdd06a677c43df7875377f18b0f",
+    "data/a-set-with-dates-and-missing-values.npz": "57516896271c0d84d224422cc274c6d079eaf9a73bd3a1394525821badaa5cb9",
+    "preview/blueprint.png": "748dde1f682f98b821f7bac97ecacb08439da2e2309bd9fd48f615b1073885bd"
+  },
+  "domain": "Machine learning",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "npy",
+      "label": "",
+      "blueprint": "a-set-with-dates-and-missing-values.numpy.iximx",
+      "data": "data/a-set-with-dates-and-missing-values.npz",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/numpy-advanced/a-set-with-dates-and-missing-values.numpy.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/numpy-advanced/data/a-set-with-dates-and-missing-values.npz"
+    }
+  ]
+}

@@ -1,11 +1,45 @@
 # Blank Blueprint
 
-A minimal Ixim Blueprint: one CSV table with three fields (`id`, `full_name`, `email`) and 10 rows.
+A minimal CSV blueprint (3 fields, 10 rows) to open in Ixim and start editing.
 
-## Start editing
+### [⬇ Download blueprint (.iximx)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/templates/blank-blueprint/blank-blueprint.csv.iximx) · [⬇ Download data](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/templates/blank-blueprint/data/blank-blueprint.csv)
 
-1. Install Ixim Studio from https://software.coding5s.com/ixim.
-2. Open the **CSV** tab and choose **Load blueprint**.
-3. Pick `blank-blueprint.csv.iximx`.
-4. Add or rename fields, change the number of rows or the seed, and press **Generate & Export**.
-5. Save your version with **Save blueprint** (it stays a `.iximx` file you can share).
+![The Ixim Blueprint open in Ixim](preview/blueprint.png)
+
+## Data preview
+
+First 10 rows:
+
+| id | full_name | email |
+|---|---|---|
+| 1 | Dennis Boone | scotttyler@example.com |
+| 2 | Thomas Gray | cliffordjohnson@example.com |
+| 3 | Ryan Farmer | dominguezjoseph@example.org |
+| 4 | Brittany Garcia | anthony08@example.org |
+| 5 | Sheila James | tanyaswanson@example.net |
+| 6 | Jeffrey Kim | wtran@example.org |
+| 7 | Erica Hodges | sara68@example.net |
+| 8 | Craig Soto | david58@example.com |
+| 9 | William Kent | kevinmatthews@example.com |
+| 10 | Meghan Wagner | castillojulia@example.com |
+
+## Details
+
+| | |
+|---|---|
+| Format | CSV |
+| Level | Basic |
+| Domain | Starter template |
+| Rows | 10 |
+| Seed | 1 |
+| Data locale | `en_US` |
+| Ixim version | 2027.1.0 |
+| License | CC BY 4.0 · fictional data |
+
+## How to open it in Ixim
+
+1. Download the blueprint (`.iximx`) with the link above.
+2. In Ixim, go to **Tabular → CSV** and click **Load blueprint**.
+3. Choose the file, then click **Generate & Export**. The same seed gives the same data.
+
+[← All datasets](../../CATALOG.md)

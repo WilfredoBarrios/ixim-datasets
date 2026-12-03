@@ -1,0 +1,56 @@
+{
+  "id": "format-sample-parquet-advanced",
+  "title": "A noisy batch to train and clean",
+  "description": "The data science team trains and validates a cleaning pipeline; it needs a realistic dataset with controlled noise (missing values and outliers) and exact types, not a perfect file. Here the noise is configurable and reproducible.",
+  "category": "format-sample",
+  "audience": [
+    "data-science"
+  ],
+  "difficulty": "advanced",
+  "tags": [
+    "parquet",
+    "advanced",
+    "format-sample"
+  ],
+  "formats": [
+    "parquet"
+  ],
+  "tables": [
+    "a-noisy-batch-to-train-and-clean"
+  ],
+  "rows_per_table": {
+    "a-noisy-batch-to-train-and-clean": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": true,
+  "dirty_data_details": "noise on edad_cliente (nulls, out_of_range 4.0%); noise on puntuacion (nulls 3.0%)",
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "a-noisy-batch-to-train-and-clean.parquet.iximx": "285eccf30aad1e5ce188502a583433f9da70370cd247cd010dbfebba021fbbe4",
+    "data/a-noisy-batch-to-train-and-clean.parquet": "4f9f21d1f3e6486ad06d64bcd6457e3a2b8ffc0233b4e1df218bc6694963cf76",
+    "preview/blueprint.png": "e3025b21bfa9b1fa35416aaf14688819a8b3b4a8be04412c6f1d779421359396"
+  },
+  "domain": "Sales analytics",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "parquet",
+      "label": "",
+      "blueprint": "a-noisy-batch-to-train-and-clean.parquet.iximx",
+      "data": "data/a-noisy-batch-to-train-and-clean.parquet",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/parquet-advanced/a-noisy-batch-to-train-and-clean.parquet.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/parquet-advanced/data/a-noisy-batch-to-train-and-clean.parquet"
+    }
+  ]
+}

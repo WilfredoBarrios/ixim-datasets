@@ -1,0 +1,56 @@
+{
+  "id": "format-sample-json-basic",
+  "title": "Customer fixture with stable types",
+  "description": "An API developer needs a customer file for tests, and hand-made fixtures change type from one record to the next: a number here, text there, a null where it shouldn't be. The strict deserializer fails and nobody knows whether it's the API or the file. This JSON has the same type in every field of every record.",
+  "category": "format-sample",
+  "audience": [
+    "developers",
+    "qa"
+  ],
+  "difficulty": "basic",
+  "tags": [
+    "json",
+    "basic",
+    "format-sample"
+  ],
+  "formats": [
+    "json"
+  ],
+  "tables": [
+    "customer-fixture-with-stable-types"
+  ],
+  "rows_per_table": {
+    "customer-fixture-with-stable-types": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "customer-fixture-with-stable-types.json.iximx": "32310701f575cc93ea33833cb81cfcfb5d0c8bacd9a6011b7fee74066ecf795e",
+    "data/customer-fixture-with-stable-types.json": "199abceb338edc7acd9ccfc0f6b232f267944669713ad1a428e8765f5e2e8616",
+    "preview/blueprint.png": "4614a2b27eeddd6518210cde97058f35388118133b64da33e194227c79e2997f"
+  },
+  "domain": "E-commerce orders",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "json",
+      "label": "",
+      "blueprint": "customer-fixture-with-stable-types.json.iximx",
+      "data": "data/customer-fixture-with-stable-types.json",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/json-basic/customer-fixture-with-stable-types.json.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/json-basic/data/customer-fixture-with-stable-types.json"
+    }
+  ]
+}

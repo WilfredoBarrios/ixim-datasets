@@ -1,0 +1,56 @@
+{
+  "id": "format-sample-fixed-width-basic",
+  "title": "Columns in their place",
+  "description": "A legacy system only reads files where each field takes exact positions: a one-character shift moves all the data. This file respects every position, padding and aligning as the system requires.",
+  "category": "format-sample",
+  "audience": [
+    "qa",
+    "developers"
+  ],
+  "difficulty": "basic",
+  "tags": [
+    "fixed-width",
+    "basic",
+    "format-sample"
+  ],
+  "formats": [
+    "fixed-width"
+  ],
+  "tables": [
+    "columns-in-their-place"
+  ],
+  "rows_per_table": {
+    "columns-in-their-place": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "columns-in-their-place.fixed-width.iximx": "5ffe5bcb5c54a106a2cbc51d6f5fb73fcddc43be66179661a89c8ad49037e5a0",
+    "data/columns-in-their-place.txt": "cf2a092a53388e277e41de52c50d375d0215e11184af5a208c590a726ca98584",
+    "preview/blueprint.png": "c9a153e03783ded4ffc71f4cd8e805f94305224d539995be57c410f90a80af52"
+  },
+  "domain": "Banking",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "fixed_width",
+      "label": "",
+      "blueprint": "columns-in-their-place.fixed-width.iximx",
+      "data": "data/columns-in-their-place.txt",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/fixed-width-basic/columns-in-their-place.fixed-width.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/fixed-width-basic/data/columns-in-their-place.txt"
+    }
+  ]
+}

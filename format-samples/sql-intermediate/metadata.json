@@ -1,0 +1,58 @@
+{
+  "id": "format-sample-sql-intermediate",
+  "title": "Two tables with a foreign key",
+  "description": "The backend team needs related customers and orders: every order must point to an existing customer, and delivery can't come before the order. With hand-made data, the foreign key constraint fails or the data makes no sense.",
+  "category": "format-sample",
+  "audience": [
+    "developers",
+    "teachers"
+  ],
+  "difficulty": "intermediate",
+  "tags": [
+    "sql",
+    "intermediate",
+    "format-sample"
+  ],
+  "formats": [
+    "sql"
+  ],
+  "tables": [
+    "clientes",
+    "pedidos"
+  ],
+  "rows_per_table": {
+    "clientes": 200,
+    "pedidos": 600
+  },
+  "levels": 1,
+  "messenger_pairs": 1,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/two-tables-with-a-foreign-key.sql": "8a312d7ad9b6877f8da1437e58b7a7c421500b081fa00909297b312fc6b15bd3",
+    "preview/blueprint.png": "9539d891ce63954bebf771a112356ef0c21a173595bdda82ce68313aafedc2ae",
+    "two-tables-with-a-foreign-key.sql.iximx": "ea71d3fe55fc8101f9078c6febf5901cda37acb50ce40aff3366cfba0802ab16"
+  },
+  "domain": "Retail database",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "sql",
+      "label": "",
+      "blueprint": "two-tables-with-a-foreign-key.sql.iximx",
+      "data": "data/two-tables-with-a-foreign-key.sql",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/sql-intermediate/two-tables-with-a-foreign-key.sql.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/sql-intermediate/data/two-tables-with-a-foreign-key.sql"
+    }
+  ]
+}

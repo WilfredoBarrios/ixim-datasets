@@ -1,0 +1,57 @@
+{
+  "id": "format-sample-csv-advanced",
+  "title": "Importer under attack",
+  "description": "An online store's data team receives thousands of orders by CSV every night. One duplicated row, an extra column or a blank line stops the load halfway and leaves the database inconsistent. This file brings those defects on purpose, at a percentage you choose, on data that is otherwise consistent.",
+  "category": "format-sample",
+  "audience": [
+    "qa",
+    "developers"
+  ],
+  "difficulty": "advanced",
+  "tags": [
+    "csv",
+    "advanced",
+    "format-sample"
+  ],
+  "formats": [
+    "csv"
+  ],
+  "tables": [
+    "importer-under-attack"
+  ],
+  "rows_per_table": {
+    "importer-under-attack": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": true,
+  "dirty_data_details": "blank rows 1.0%; duplicates 3.0%; malformed 2.0%; noise on notas (nulls 30.0%); noise on telefono (nulls 5.0%)",
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/importer-under-attack.csv": "c0eef60222bd43e85f2ae50fad698bc9891f8a9624ddb71712ed83dcecb0903e",
+    "importer-under-attack.csv.iximx": "d3346941b496a4974d65a9ed5b421aa1e91c0c157452b5bf8c045b6faada2856",
+    "preview/blueprint.png": "4957c791384c41e41a5ff3c2269acde69a26c1446e154cc78fb075773a3db5fa"
+  },
+  "domain": "E-commerce orders",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "csv",
+      "label": "",
+      "blueprint": "importer-under-attack.csv.iximx",
+      "data": "data/importer-under-attack.csv",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/csv-advanced/importer-under-attack.csv.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/csv-advanced/data/importer-under-attack.csv"
+    }
+  ]
+}

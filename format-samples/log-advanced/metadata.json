@@ -1,0 +1,56 @@
+{
+  "id": "format-sample-log-advanced",
+  "title": "Incident with a burst of errors",
+  "description": "A security and operations team rehearses incident detection: it needs a log excerpt where a service produces a burst of errors within minutes. Building it by hand with temporal sense takes hours.",
+  "category": "format-sample",
+  "audience": [
+    "developers",
+    "qa"
+  ],
+  "difficulty": "advanced",
+  "tags": [
+    "log",
+    "advanced",
+    "format-sample"
+  ],
+  "formats": [
+    "log"
+  ],
+  "tables": [
+    "incident-with-a-burst-of-errors"
+  ],
+  "rows_per_table": {
+    "incident-with-a-burst-of-errors": 1800
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/incident-with-a-burst-of-errors.log": "76d5759cc2bbf442c87a56cfcc1b268866dda7aed412a234bbeeb7075837f67f",
+    "incident-with-a-burst-of-errors.log.iximx": "3ca04f5337c8d4563eef12742aaa23b8237759322baf4c22d50b17645f37478c",
+    "preview/blueprint.png": "a7b3d62913642dcd9d537288edc12748084703c7b101ce43e0e3ce87f5e207b3"
+  },
+  "domain": "Web server",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "log",
+      "label": "",
+      "blueprint": "incident-with-a-burst-of-errors.log.iximx",
+      "data": "data/incident-with-a-burst-of-errors.log",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/log-advanced/incident-with-a-burst-of-errors.log.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/log-advanced/data/incident-with-a-burst-of-errors.log"
+    }
+  ]
+}

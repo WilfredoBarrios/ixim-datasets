@@ -13,14 +13,22 @@ tuyos. Todo es sintético: ninguna persona, empresa ni transacción real.
 
 > **Versión preliminar: Ixim Studio sale el 1 de enero de 2027. Los datasets se regenerarán con la versión pública.**
 
+## [📂 Ver todos los datasets y descargar los planos →](CATALOG.md)
+
+| | Destacados | Plano |
+|---|---|---|
+| <a href="datasets/01-complete-store/"><img src="datasets/01-complete-store/preview/blueprint.png" width="160" alt="Complete Store"></a> | **[Complete Store](datasets/01-complete-store/)**: 8 tablas relacionadas | [⬇ .iximx (PostgreSQL)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/complete-store.sql.iximx) · [⬇ .iximx (SQLite)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/complete-store.sqlite.iximx) |
+| <a href="datasets/02-dirty-data-lab/dirty/"><img src="datasets/02-dirty-data-lab/dirty/preview/blueprint.png" width="160" alt="Dirty Data Lab"></a> | **[Dirty Data Lab](datasets/02-dirty-data-lab/)**: los mismos pedidos, limpios y sucios | [⬇ .iximx (limpio)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/clean/dirty-data-lab-clean.csv.iximx) · [⬇ .iximx (sucio)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/dirty/dirty-data-lab-dirty.csv.iximx) |
+| <a href="templates/blank-blueprint/"><img src="templates/blank-blueprint/preview/blueprint.png" width="160" alt="Blank Blueprint"></a> | **[Plano en blanco](templates/blank-blueprint/)**: un punto de partida de tres campos | [⬇ .iximx](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/templates/blank-blueprint/blank-blueprint.csv.iximx) |
+
 ## Elige según tu perfil
 
 | Eres… | Empieza por | Por qué |
 |---|---|---|
-| **QA / pruebas** | [Dirty Data Lab](datasets/02-dirty-data-lab/) · [Ejemplos CSV](format-samples/csv/) | duplicados, filas mal formadas o vacías, correos inválidos, a propósito |
-| **Ciencia de datos** | [Dirty Data Lab](datasets/02-dirty-data-lab/) · [Parquet](format-samples/parquet/) · [NumPy](format-samples/numpy/) | una copia limpia y otra sucia de los mismos datos, listas para comparar |
+| **QA / pruebas** | [Dirty Data Lab](datasets/02-dirty-data-lab/) · [Ejemplos CSV](CATALOG.md#csv) | duplicados, filas mal formadas o vacías, correos inválidos, a propósito |
+| **Ciencia de datos** | [Dirty Data Lab](datasets/02-dirty-data-lab/) · [Parquet](CATALOG.md#parquet) · [NumPy](CATALOG.md#numpy) | una copia limpia y otra sucia de los mismos datos, listas para comparar |
 | **Docentes** | [Complete Store](datasets/01-complete-store/) · [Dirty Data Lab](datasets/02-dirty-data-lab/) | un esquema relacional para clases de SQL y un ejercicio de limpieza con su respuesta |
-| **Desarrolladores** | [Complete Store](datasets/01-complete-store/) · [JSON](format-samples/json/) · [SQL](format-samples/sql/) | llaves foráneas que existen, totales que cuadran, documentos anidados |
+| **Desarrolladores** | [Complete Store](datasets/01-complete-store/) · [JSON](CATALOG.md#json) · [SQL](CATALOG.md#sql) | llaves foráneas que existen, totales que cuadran, documentos anidados |
 
 ## Destacados
 
@@ -28,7 +36,7 @@ tuyos. Todo es sintético: ninguna persona, empresa ni transacción real.
   pedidos suben desde sus líneas y los impuestos y descuentos bajan desde regiones y promociones.
 - **[Dirty Data Lab](datasets/02-dirty-data-lab/)**: una tabla de pedidos en CSV y XLSX, generada limpia y sucia con
   el mismo plano y la misma semilla.
-- **[Ejemplos de formato](format-samples/)**: 45 ejemplos, 15 formatos × 3 niveles (básico, intermedio, avanzado).
+- **[Ejemplos de formato](CATALOG.md)**: 45 ejemplos, 15 formatos × 3 niveles (básico, intermedio, avanzado).
 - **[Plano en blanco](templates/blank-blueprint/)**: un punto de partida de tres campos.
 
 Lista completa con formatos, público y filas: **[CATALOG.md](CATALOG.md)**
@@ -49,7 +57,8 @@ comprobar lo que generas.
 
 ## Cada carpeta contiene
 
-- el plano (`.iximx`) y los datos generados;
+- el plano (`.iximx`) y los datos generados (un ZIP cuando son muchos archivos);
+- `preview/`: una captura del plano abierto en Ixim (y la primera página, en los PDF);
 - un `README.md` corto (la primera línea lo dice cuando los datos son sucios a propósito);
 - `metadata.json`: título, público, dificultad, formatos, tablas y filas, semilla, idioma regional, versión de Ixim,
   detalle de la suciedad y sumas de comprobación.

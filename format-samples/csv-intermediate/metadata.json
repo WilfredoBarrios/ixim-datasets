@@ -1,0 +1,56 @@
+{
+  "id": "format-sample-csv-intermediate",
+  "title": "Orders that add up",
+  "description": "An online store's QA team must test the module that imports orders from CSV files. With random data, tests fail for the wrong reason: a cancelled order with a rating, a delivery before the order, or a “Business” customer paying cash. Here every order is logically correct, so any failure belongs to the importer.",
+  "category": "format-sample",
+  "audience": [
+    "qa",
+    "developers"
+  ],
+  "difficulty": "intermediate",
+  "tags": [
+    "csv",
+    "intermediate",
+    "format-sample"
+  ],
+  "formats": [
+    "csv"
+  ],
+  "tables": [
+    "orders-that-add-up"
+  ],
+  "rows_per_table": {
+    "orders-that-add-up": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/orders-that-add-up.csv": "a010796a10f7ab505c2f69b3d66188640ad4e98d7703ddba4d09302af8f4b265",
+    "orders-that-add-up.csv.iximx": "a0438ea18c903a3856de9dc4334817e0c2bba42b490cb38ce836b35becc897b8",
+    "preview/blueprint.png": "f060183c7ef09b217c5adde7ae0288d0a4be75e4a15f32187358da4f1b066775"
+  },
+  "domain": "E-commerce orders",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "csv",
+      "label": "",
+      "blueprint": "orders-that-add-up.csv.iximx",
+      "data": "data/orders-that-add-up.csv",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/csv-intermediate/orders-that-add-up.csv.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/csv-intermediate/data/orders-that-add-up.csv"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "format-sample-fixed-width-advanced",
+  "title": "Complete bank export",
+  "description": "A bank processes payroll batches in a fixed-position format with many fields, and one misplaced column rejects the whole batch. The team wants to test its load with a consistent batch that has the format's quirks.",
+  "category": "format-sample",
+  "audience": [
+    "qa",
+    "developers"
+  ],
+  "difficulty": "advanced",
+  "tags": [
+    "fixed-width",
+    "advanced",
+    "format-sample"
+  ],
+  "formats": [
+    "fixed-width"
+  ],
+  "tables": [
+    "complete-bank-export"
+  ],
+  "rows_per_table": {
+    "complete-bank-export": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "complete-bank-export.fixed-width.iximx": "63da848f145d51ce7a16613c481ae6d4ebc3c467dcb966ee739ab5f18d28f931",
+    "data/complete-bank-export.txt": "d12150a8b5c33136fc29ff221e7e4673cb86e9fda482a33fa1107b1de00ed6fe",
+    "preview/blueprint.png": "1483d6f47eb7f99ffd0897bdda9c53c81d65b19bcce42f635b4b718edfdab29f"
+  },
+  "domain": "Banking",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "fixed_width",
+      "label": "",
+      "blueprint": "complete-bank-export.fixed-width.iximx",
+      "data": "data/complete-bank-export.txt",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/fixed-width-advanced/complete-bank-export.fixed-width.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/fixed-width-advanced/data/complete-bank-export.txt"
+    }
+  ]
+}

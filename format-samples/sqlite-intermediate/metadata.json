@@ -1,0 +1,58 @@
+{
+  "id": "format-sample-sqlite-intermediate",
+  "title": "Visits that make sense",
+  "description": "Each inspector makes visits, and the app must show the outcome and end time only for completed visits. With random data there are pending visits with an outcome or end times before the start. Here every visit is consistent.",
+  "category": "format-sample",
+  "audience": [
+    "developers",
+    "teachers"
+  ],
+  "difficulty": "intermediate",
+  "tags": [
+    "sqlite",
+    "intermediate",
+    "format-sample"
+  ],
+  "formats": [
+    "sqlite"
+  ],
+  "tables": [
+    "inspectores",
+    "visitas"
+  ],
+  "rows_per_table": {
+    "inspectores": 40,
+    "visitas": 600
+  },
+  "levels": 1,
+  "messenger_pairs": 1,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/visits-that-make-sense.sqlite": "6aab7a2ad0a9c0ecfe36f77e7e974985e0ef4fd1b8fa1612aa06cf32d1c70aa2",
+    "preview/blueprint.png": "0ca4d568c5c2e3847648d59a15a98321e2c8346cfbae6051e4fc7e9280f040a9",
+    "visits-that-make-sense.sqlite.iximx": "3df648379b77ffb37d4595358f3cbc2779a82f13ec053e14cad3d4acd22a7ccb"
+  },
+  "domain": "Field inspections",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "sqlite",
+      "label": "",
+      "blueprint": "visits-that-make-sense.sqlite.iximx",
+      "data": "data/visits-that-make-sense.sqlite",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/sqlite-intermediate/visits-that-make-sense.sqlite.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/sqlite-intermediate/data/visits-that-make-sense.sqlite"
+    }
+  ]
+}

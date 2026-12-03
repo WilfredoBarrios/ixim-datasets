@@ -1,0 +1,56 @@
+{
+  "id": "format-sample-jsonl-intermediate",
+  "title": "Events that make sense",
+  "description": "The product team analyzes purchase and search events, but the test data mixes everything up: “search” events with an amount, or “purchase” without a product. Analytics queries return nonsense. Here the event type decides which fields carry a value.",
+  "category": "format-sample",
+  "audience": [
+    "developers",
+    "data-science"
+  ],
+  "difficulty": "intermediate",
+  "tags": [
+    "jsonl",
+    "intermediate",
+    "format-sample"
+  ],
+  "formats": [
+    "jsonl"
+  ],
+  "tables": [
+    "events-that-make-sense"
+  ],
+  "rows_per_table": {
+    "events-that-make-sense": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/events-that-make-sense.jsonl": "407bd5413352dbe58aeba2d0df61c67655f31f98bb967ff547b6cf5c59d6cf15",
+    "events-that-make-sense.jsonl.iximx": "0b2744a25da9ce7b1372eaceeeb6488529cebb628ff0e4b0cac5bad97eaa28f6",
+    "preview/blueprint.png": "128cc32b0029168819a809bf379a50e5aa3a6189b7b633334eec4cc77b3fb400"
+  },
+  "domain": "App events",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "jsonl",
+      "label": "",
+      "blueprint": "events-that-make-sense.jsonl.iximx",
+      "data": "data/events-that-make-sense.jsonl",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/jsonl-intermediate/events-that-make-sense.jsonl.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/jsonl-intermediate/data/events-that-make-sense.jsonl"
+    }
+  ]
+}

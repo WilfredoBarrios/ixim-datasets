@@ -1,0 +1,56 @@
+{
+  "id": "format-sample-xml-basic",
+  "title": "Special characters without surprises",
+  "description": "The integrations team receives invoices in XML, and company names bring &, <, accents and quotes that break strict parsers when someone forgets to escape them. This file brings them on purpose and properly escaped, to test that your parser survives them.",
+  "category": "format-sample",
+  "audience": [
+    "developers",
+    "qa"
+  ],
+  "difficulty": "basic",
+  "tags": [
+    "xml",
+    "basic",
+    "format-sample"
+  ],
+  "formats": [
+    "xml"
+  ],
+  "tables": [
+    "special-characters-without-surprises"
+  ],
+  "rows_per_table": {
+    "special-characters-without-surprises": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/special-characters-without-surprises.xml": "e6cb4e3b842d5399f8d110bed1f6f002dc5d0394ac6088c62d4a564160197a47",
+    "preview/blueprint.png": "121cc45d7b04f94cede585e91622d82aeae1ed3cef276ef6da429dd95148385b",
+    "special-characters-without-surprises.xml.iximx": "ed6d95f5fe1f7914fdf9a843b6e3938c73d4686ab2e6130737af36157a85b20a"
+  },
+  "domain": "Invoicing",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "xml",
+      "label": "",
+      "blueprint": "special-characters-without-surprises.xml.iximx",
+      "data": "data/special-characters-without-surprises.xml",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/xml-basic/special-characters-without-surprises.xml.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/xml-basic/data/special-characters-without-surprises.xml"
+    }
+  ]
+}

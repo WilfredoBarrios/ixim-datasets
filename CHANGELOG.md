@@ -10,5 +10,9 @@ First public preview, generated from the Ixim Studio source before the public re
 - **Blank Blueprint** template.
 - Catalog (`CATALOG.md`, `catalog/datasets.json`, `catalog/datasets.csv`), getting-started guide, FAQ and the
   `.iximx` specification.
+- Navigation: `CATALOG.md` lists every dataset with a thumbnail and direct `.iximx` and data downloads; each folder
+  has a capture of its blueprint open in Ixim, a data preview and download links; shorter paths
+  (`format-samples/csv-basic/`); PDF Form outputs also ship as a ZIP; Dirty Data Lab phones use only 555-0100 to
+  555-0199.
 
 The datasets will be regenerated with the public release of Ixim Studio (January 1, 2027) as version 1.0.0.

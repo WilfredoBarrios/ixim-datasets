@@ -1,0 +1,56 @@
+{
+  "id": "format-sample-pdf-basic",
+  "title": "Clean, readable table",
+  "description": "A back-office team tests its PDF reader with account statements, but real documents carry personal data and hand-made ones are few and repetitive. This PDF has a clear table with fictitious data.",
+  "category": "format-sample",
+  "audience": [
+    "qa"
+  ],
+  "difficulty": "basic",
+  "tags": [
+    "pdf",
+    "basic",
+    "format-sample"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "tables": [
+    "clean-readable-table"
+  ],
+  "rows_per_table": {
+    "clean-readable-table": 25
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "clean-readable-table.pdf.iximx": "58e2cdf26942b8cf834b9260d3231f6681b8e206f2331b024c0e5cf316140107",
+    "data/clean-readable-table.pdf": "fa900d9a2d3b5f833b7e116537a654c7caa3a50cdea982563249ea094d4db202",
+    "preview/blueprint.png": "2987ab4376aacc9abadcbb62757efb596c0739928db118b1d022cb6e7f14d368",
+    "preview/data-page1.png": "f3f9e4219e8972b1586affde09754c7b98b071120d444e13924b79f21b3671a5"
+  },
+  "domain": "Financial reports",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "preview/data-page1.png"
+  },
+  "downloads": [
+    {
+      "format": "pdf",
+      "label": "",
+      "blueprint": "clean-readable-table.pdf.iximx",
+      "data": "data/clean-readable-table.pdf",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/pdf-basic/clean-readable-table.pdf.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/pdf-basic/data/clean-readable-table.pdf"
+    }
+  ]
+}

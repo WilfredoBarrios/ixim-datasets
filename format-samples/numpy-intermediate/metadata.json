@@ -1,0 +1,55 @@
+{
+  "id": "format-sample-numpy-intermediate",
+  "title": "Features and label",
+  "description": "To train a classifier you need the features and the churn label, and the label must carry signal: basic-plan customers churn more than premium ones. Random data has no signal and the model learns nothing.",
+  "category": "format-sample",
+  "audience": [
+    "data-science"
+  ],
+  "difficulty": "intermediate",
+  "tags": [
+    "numpy",
+    "intermediate",
+    "format-sample"
+  ],
+  "formats": [
+    "numpy"
+  ],
+  "tables": [
+    "features-and-label"
+  ],
+  "rows_per_table": {
+    "features-and-label": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/features-and-label.npz": "94b5644875a82a40cf78174d912700389ca0866c83617690319544048d147539",
+    "features-and-label.numpy.iximx": "233b5e96d74070fc2767361254f58b469823578e0c764a37b71bc2af8e984a39",
+    "preview/blueprint.png": "f82f178cf69730fd5875c3f31227d2457071395ad3b4ccc4ff53ce448e1fc89b"
+  },
+  "domain": "Machine learning",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "npy",
+      "label": "",
+      "blueprint": "features-and-label.numpy.iximx",
+      "data": "data/features-and-label.npz",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/numpy-intermediate/features-and-label.numpy.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/numpy-intermediate/data/features-and-label.npz"
+    }
+  ]
+}

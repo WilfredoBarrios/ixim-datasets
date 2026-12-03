@@ -1,0 +1,1013 @@
+﻿order_id,order_date,customer,postal_code,segment,payment_method,free_shipping,product,quantity,unit_price,total,discount_pct,status,rating,estimated_delivery,email,phone,sales_channel,notes
+000101,2026-11-21,Brian Shepherd,69112,Standard,Cash,No,Mouse,2,34,68.00,0,Shipped,,2026-11-24,brian.shepherd@example.com,313-555-0121,Web,Leave with the doorman
+
+000102,2025-11-29,Lydia Turner,58313,Premium,Credit card,Yes,Keyboard,3,146,376.68,14,Delivered,2,2025-12-01,lydia.turner@correo.test,702-555-0134,Store,"Gift wrap, please"
+000103,2026-04-27,Glenda Jacobs,29116,Standard,Credit card,No,Monitor,4,151,604.00,0,Delivered,3,2026-05-02,glenda.jacobs@ejemplo.test,418-555-0161,Web,"Gift wrap, please"
+000104,2026-10-21,Preston Underwood,31123,Standard,Credit card,No,Chair,2,352,668.80,5,Delivered,3,2026-10-25,preston.underwood@example.com,416-555-0148,Web,"Gift wrap, please"
+000105,2026-11-03,Janice Kirk,06429,Premium,Debit card,Yes,Laptop,2,633,1114.08,12,Cancelled,,2026-11-05,janice.kirk@ejemplo.test,,Web,Leave at reception
+000106,2026-10-28,Alexandra Cameron,44238,Premium,Credit card,Yes,Mouse,4,51,179.52,12,Delivered,,2026-10-31,alexandra.cameron@example.net,602-555-0109,Web,Leave with the doorman
+000107,2026-06-15,Joan Little,07638,Premium,Credit card,Yes,Monitor,4,209,710.60,15,Delivered,2,2026-06-18,joan.little@example.net,604-555-0181,App,Leave at reception
+000108,2026-11-21,Colton Garrison,73476,Standard,Cash,Yes,Keyboard,3,43,123.84,4,Pending,,2026-11-27,colton.garrison@example.net,201-555-0102,Web,Call before delivery
+000109,2026-05-29,Leslie Skinner,77468,Standard,Cash,No,Chair,1,94,91.18,3,Delivered,2,2026-06-06,leslie.skinner@example.net,917-555-0148,Web,Deliver in the afternoon
+000110,2026-05-15,Wayne Stark,51443,Standard,Credit card,No,Laptop,2,1445,2745.50,5,Delivered,5,2026-05-23,wayne.stark@example.org,602-555-0156,App,
+000111,2026-10-25,Lawrence Blanchard,51102,Standard,Debit card,No,Mouse,2,32,62.08,3,Delivered,4,2026-11-01,lawrence.blanchard@example.com,416-555-0133,Web,
+000112,2026-09-13,Tyrone Garcia,59872,Standard,Debit card,No,Monitor,4,276,1081.92,2,Delivered,4,2026-09-19,tyrone.garcia@example.net,301-555-0189,App,Call before delivery
+000113,2026-09-05,Erica Mccoy,67661,Standard,Credit card,No,Keyboard,1,123,119.31,3,Delivered,3,2026-09-14,erica.mccoy@ejemplo.test,502-555-0141,Web,
+000114,2026-11-19,Gail Mayer,52948,Premium,Credit card,Yes,Monitor,1,386,335.82,13,Shipped,,2026-11-26,gail.mayer@example.net,310-555-0197,Store,"Gift wrap, please"
+000115,2026-06-12,Jean Rowland,37598,Standard,Debit card,No,Monitor,1,458,448.84,2,Delivered,5,2026-06-14,jean.rowland@correo.test,778-555-0106,App,Inspect the package on arrival
+000116,2026-09-11,Chad Rogers,38764,Premium,Credit card,Yes,Mouse,1,15,13.05,13,Delivered,4,2026-09-18,chad.rogers@example.com,808-555-0198,App,
+000117,2026-04-29,Jessica Singh,49063,Premium,Credit card,Yes,Keyboard,2,119,207.06,13,Delivered,2,2026-05-09,jessica.singh@example.com,,Web,"Gift wrap, please"
+000118,2026-06-29,Francisco Bailey,74899,Premium,Credit card,Yes,Chair,2,179,315.04,12,Delivered,4,2026-07-01,francisco.bailey@correo.test,718-555-0132,Web,Leave at reception
+000119,2026-04-09,Jody Boyd,64173,Standard,Credit card,No,Mouse,3,38,112.86,1,Delivered,5,2026-04-14,jody.boyd@example.com,613-555-0150,Web,Leave at reception
+000120,2026-11-01,Sally Gaines,00519,Standard,Credit card,No,Mouse,4,23,90.16,2,Delivered,,2026-11-08,sally.gaines@ejemplo.test,503-555-0154,App,
+000121,2025-12-12,Eugene Oliver,08006,Standard,Debit card,No,Mouse,3,15,43.20,4,Delivered,5,2025-12-20,eugene.oliver@ejemplo.test,613-555-0152,App,
+000122,2026-11-22,Maureen Holden,38739,Premium,Debit card,Yes,Laptop,2,1361,2340.92,14,Pending,,2026-11-28,maureen.holden@ejemplo.test,469-555-0168,Web,Leave at reception,extra340
+000123,2026-05-19,Crystal Kim,08334,Standard,Credit card,No,Keyboard,2,21,42.00,0,Delivered,2,2026-05-25,crystal.kim@ejemplo.test,314-555-0111,Web,
+000124,2026-11-20,Ronnie Colon,95054,Standard,Debit card,No,Chair,2,224,448.00,0,Shipped,,2026-11-24,ronnie.colon@example.com,418-555-0111,Web,Inspect the package on arrival
+000125,2026-07-31,Clarence Callahan,77546,Premium,Credit card,Yes,Mouse,4,39,132.60,15,Delivered,2,2026-08-02,clarence.callahan@example.com,303-555-0142,App,
+000126,2026-11-02,Joy Hubbard,91920,Standard,Credit card,Yes,Chair,2,397,762.24,4,Delivered,,2026-11-07,joy.hubbard@example.com,778-555-0188,App,Deliver in the afternoon
+000127,2026-11-09,Clinton Everett,77781,Standard,Debit card,No,Keyboard,4,134,530.64,1,Delivered,,2026-11-13,clinton.everett@correo.test,514-555-0135,Web,
+000128,2026-11-24,Adriana Nixon,38549,Standard,Cash,Yes,Mouse,4,51,195.84,4,Shipped,,2026-11-29,adriana.nixon@correo.test,808-555-0184,Store,Call before delivery
+000129,2026-08-07,Becky Thompson,05014,Standard,Cash,No,Monitor,3,438,1261.44,4,Delivered,2,2026-08-15,becky.thompson@ejemplo.test,602-555-0114,App,
+000130,2026-11-21,Rick Abbott,19761,Standard,Cash,No,Mouse,4,59,226.56,4,Pending,,2026-11-26,rick.abbott@correo.test,305-555-0151,Web,Deliver in the afternoon
+000131,2026-08-15,Mia Fitzgerald,09528,Premium,Credit card,Yes,Laptop,1,993,863.91,13,Delivered,2,2026-08-17,mia.fitzgerald@ejemplo.test,617-555-0118,Web,Deliver in the afternoon
+000132,2026-06-03,Wesley Rowe,01075,Standard,Cash,No,Mouse,1,20,19.40,3,Delivered,5,2026-06-13,wesley.rowe@example.org,469-555-0141,App,Deliver in the afternoon
+000133,2026-11-12,Melody Gould,67715,Standard,Debit card,No,Chair,1,380,380.00,0,Cancelled,,2026-11-17,melody.gould@example.net,,App,Leave at reception
+000134,2026-08-05,Alfred Hobbs,38671,Standard,Credit card,No,Chair,1,136,134.64,1,Delivered,4,2026-08-08,alfred.hobbs@ejemplo.test,778-555-0174,Web,Call before delivery
+000135,2026-07-02,Gary Arias,06855,Premium,Credit card,Yes,Keyboard,6,130,111.80,14,Delivered,4,2026-07-05,gary.arias@correo.test,450-555-0140,App,"Gift wrap, please"
+000136,2026-06-03,Diamond Bird,24874,Premium,Credit card,Yes,Chair,1,381,335.28,12,Delivered,4,2026-06-11,diamond.bird@correo.test,702-555-0107,Web,Leave with the doorman
+000137,2026-01-26,Jaclyn David,01280,Standard,Cash,Yes,Laptop,1,700,665.00,5,Delivered,4,2026-02-02,jaclyn.david@ejemplo.test,,Web,"Gift wrap, please"
+000138,2026-11-21,Alexis Henson,00075,Standard,Debit card,No,Monitor,3,149,424.65,5,Shipped,,2026-11-23,alexis.henson@example.com,313-555-0104,Web,
+000139,2026-11-19,Frances Murray,60087,Standard,Cash,No,Chair,2,301,577.92,4,Shipped,,2026-11-29,frances.murray@example.net,718-555-0150,Phone,Deliver in the afternoon
+000140,2026-08-18,Alexandria Mooney,76491,Premium,Credit card,Yes,Monitor,3,262,683.82,13,Delivered,2,2026-08-21,alexandria.mooney@example.com,404-555-0161,Web,Call before delivery
+000141,2026-05-24,Cory Harmon,96813,Standard,Credit card,No,Monitor,4,415,1610.20,3,Delivered,1,2026-05-26,cory.harmon@example.com,416-555-0128,Store,Inspect the package on arrival
+000142,2026-09-20,Morgan Dudley,97892,Premium,Credit card,Yes,Laptop,1,693,623.70,10,Delivered,5,2026-09-29,morgan.dudley@correo.test,203-555-0116,Web,
+000143,2026-11-13,Gilbert Oliver,00211,Standard,Credit card,No,Laptop,2,779,1480.10,5,Delivered,,2026-11-19,gilbert.oliver@correo.test,917-555-0179,Web,
+000144,2026-11-21,Rachael Zhang,78473,Standard,Debit card,No,Laptop,1,1266,1266.00,0,Shipped,,2026-11-27,rachael.zhang@correo.test,713-555-0188,Store,Leave with the doorman
+000145,2026-11-24,Andrew Cannon,70332,Standard,Credit card,Yes,Mouse,3,33,96.03,3,Shipped,,2026-11-30,andrew.cannon@ejemplo.test,412-555-0165,Web,
+000146,2026-08-20,Clarence Le,42803,Premium,Credit card,Yes,Mouse,1,44,37.84,14,Delivered,5,2026-08-30,clarence.le@example.com,503-555-0128,App,Inspect the package on arrival
+000147,2026-04-28,Devin Mathis,43011,Standard,Cash,No,Monitor,4,301,1167.88,3,Delivered,1,2026-05-02,devin.mathis@example.com,604-555-0155,Store,
+000148,2026-11-08,Amy Duncan,90706,Standard,Cash,Yes,Chair,1,386,366.70,5,Delivered,,2026-11-15,amy.duncan@example.com,780-555-0142,Web,Inspect the package on arrival
+000149,2026-05-04,Jordan Rowe,07366,Premium,Credit card,Yes,Mouse,2,27,47.52,12,Delivered,1,2026-05-08,jordan.rowe@ejemplo.test,301-555-0130,Web,
+000150,2025-11-25,Patty Rodgers,23373,Standard,Debit card,No,Mouse,2,46,89.24,3,Delivered,4,2025-12-03,patty.rodgers@example.net,412-555-0106,Store,
+000151,2026-04-07,Michael Figueroa,87057,Standard,Credit card,Yes,Monitor,2,145,278.40,4,Delivered,1,2026-04-17,michael.figueroa@example.org,808-555-0107,Web,
+000152,2026-05-18,Kara Stafford,31020,Standard,Credit card,No,Chair,2,348,689.04,1,Delivered,4,2026-05-22,kara.stafford@example.com,215-555-0136,Web,Call before delivery
+000153,2026-11-22,Anne Stanton,03028,Standard,Debit card,No,Keyboard,2,103,203.94,1,Shipped,,2026-11-23,anne.stanton@example.com,917-555-0151,Store,Leave with the doorman
+000154,2026-03-01,Angie Lucas,44966,Standard,Credit card,No,Laptop,1,1139,1082.05,5,Delivered,2,2026-03-11,angie.lucas@example.com,,Store,Leave at reception
+000155,2026-03-23,Brendan Woodard,25360,Standard,Cash,No,Laptop,2,626,1226.96,2,Delivered,5,2026-03-30,brendan.woodard@ejemplo.test,408-555-0186,Phone,Inspect the package on arrival
+000156,2026-01-02,Virginia Charles,03647,Standard,Debit card,No,Laptop,1,1141,1095.36,4,Delivered,2,2026-01-06,virginia.charles@example.org,,Web,
+000157,2026-01-15,Jerry Knapp,70891,Standard,Credit card,No,Mouse,1,57,55.86,2,Delivered,4,2026-01-23,jerry.knapp@correo.test,647-555-0166,App,
+000158,2026-11-21,Duane Heath,39441,Standard,Debit card,No,Chair,2,180,349.20,3,Shipped,,2026-11-25,duane.heath@example.org,416-555-0165,Web,Leave with the doorman
+000159,2026-02-27,Carlos Cordova,94413,Standard,Debit card,No,Chair,1,160,156.80,2,Delivered,5,2026-03-06,carlos.cordova@example.net,613-555-0118,Web,Inspect the package on arrival
+000160,2026-11-23,Stacy Villegas,26230,Standard,Cash,No,Keyboard,3,78,224.64,4,Shipped,,2026-12-02,stacy.villegas@example.com,503-555-0141,App,Call before delivery
+000161,2026-05-15,Kirsten Gay,78362,Standard,Debit card,No,Keyboard,4,46,182.16,1,Delivered,1,2026-05-22,kirsten.gay@ejemplo.test,408-555-0190,App,Leave with the doorman
+000162,2025-12-17,Raven Murray,24440,Premium,Credit card,Yes,Keyboard,4,79,284.40,10,Delivered,5,2025-12-20,raven.murray@ejemplo.test,305-555-0129,Web,Inspect the package on arrival
+000163,2026-02-11,Alexandra Myers,62861,Business,Bank transfer,Yes,Monitor,3,459,1087.83,21,Delivered,4,2026-02-19,alexandra.myers@example.org,312-555-0192,Phone,Inspect the package on arrival
+000164,2026-06-23,Daisy Hamilton,17470,Standard,Cash,No,Monitor,1,122,122.00,0,Delivered,4,2026-06-25,daisy.hamilton@correo.test,215-555-0165,Store,Inspect the package on arrival
+000165,2026-11-14,Emily Best,09748,Standard,Cash,Yes,Mouse,4,11,42.24,4,Delivered,,2026-11-16,emily.best@example.org,917-555-0112,App,Leave at reception
+000166,2026-01-08,Anna Duncan,69816,Premium,Credit card,Yes,Keyboard,1,40,35.20,12,Delivered,2,2026-01-12,anna.duncan@example.org,602-555-0127,Web,"Gift wrap, please"
+000167,2026-11-22,Duane Benson,29187,Standard,Cash,No,Keyboard,4,69,273.24,1,Pending,,2026-11-23,duane.benson@example.org,813-555-0169,Store,Deliver in the afternoon
+000168,2026-05-02,Curtis Summers,62194,Standard,Debit card,No,Chair,1,184,182.16,1,Delivered,2,2026-05-10,curtis.summers@example.org,,Web,Leave at reception
+000169,2026-10-26,Kristopher Meadows,73141,Standard,Cash,Yes,Chair,2,61,115.90,5,Delivered,,2026-10-31,kristopher.meadows@ejemplo.test,404-555-0148,Web,
+000170,2026-11-12,Perry Bird,16066,Standard,Debit card,No,Laptop,1,739,731.61,1,Cancelled,,2026-11-18,perry.bird@correo.test,418-555-0147,Web,"Gift wrap, please"
+000171,2026-01-28,Caroline Rivas,99833,Standard,Debit card,No,Chair,2,299,568.10,5,Delivered,5,2026-02-03,caroline.rivas@example.com,917-555-0160,App,Deliver in the afternoon
+000172,2026-01-02,Dwayne Hardy,25622,Premium,Credit card,Yes,Chair,1,290,255.20,12,Delivered,3,2026-01-12,dwayne.hardy@example.net,201-555-0117,App,Inspect the package on arrival,extra733
+000173,2026-05-22,Marvin Marshall,63717,Standard,Debit card,No,Keyboard,4,47,180.48,4,Delivered,5,2026-05-25,marvin.marshall@example.net,647-555-0173,Web,Leave with the doorman
+000174,2026-11-04,Tammy Evans,11974,Premium,Credit card,Yes,Monitor,2,374,673.20,10,Delivered,,2026-11-06,tammy.evans@correo.test,314-555-0189,Web,Leave with the doorman
+000175,2026-07-01,Nancy Stout,54605,Premium,Credit card,Yes,Monitor,3,294,749.70,15,Delivered,5,2026-07-05,nancy.stout@ejemplo.test,450-555-0181,App,
+000176,2026-04-11,Nicholas Shepard,22047,Standard,Debit card,No,Chair,2,139,269.66,3,Delivered,4,2026-04-20,nicholas.shepard@example.com,604-555-0191,Web,
+000177,2026-02-27,Cassie Mcneil,36383,Standard,Cash,No,Monitor,3,445,1335.00,0,Delivered,5,2026-03-02,cassie.mcneil@example.com,408-555-0169,Web,Leave with the doorman
+000178,2026-04-22,Tristan Hooper,29325,Standard,Cash,No,Mouse,3,60,176.40,2,Delivered,4,2026-04-27,tristan.hooper@example.net,778-555-0167,App,
+000179,2026-03-02,Zachary York,88630,Standard,Debit card,No,Chair,3,281,539.52,4,Delivered,4,2026-03-09,zachary.york@ejemplo.test,416-555-0162,Web,Inspect the package on arrival
+000180,2025-12-13,April Avery,28698,Standard,Cash,No,Monitor,4,128,512.00,0,Delivered,3,2025-12-18,april.avery@example.com,203-555-0135,App,
+000181,2026-07-24,Lauren Mills,66972,Standard,Cash,No,Monitor,3,203,590.73,3,Delivered,3,2026-07-29,lauren.mills@ejemplo.test,412-555-0149,Store,"Gift wrap, please"
+000182,16/10/2026,Stacie Underwood,20962,Business,Bank transfer,Yes,Mouse,4,41,132.84,19,Delivered,2,2026-10-20,stacie.underwood@correo.test,905-555-0138,Store,Deliver in the afternoon
+000183,2026-11-20,Kelli Hunt,07092,Standard,Cash,Yes,Monitor,2,373,738.54,1,Shipped,,2026-11-25,kelli.hunt@example.com,416-555-0167,Web,"Gift wrap, please",extra593,extra535
+000184,10/12/2026,Rose Chung,57175,Premium,Credit card,Yes,Mouse,3,44,112.20,15,Delivered,3,2026-10-16,rose.chung@example.org,469-555-0178,Phone,Deliver in the afternoon
+000185,2026-03-08,Destiny Whitaker,67717,Standard,Debit card,Yes,Monitor,3,330,980.10,1,Delivered,1,2026-03-15,destiny.whitaker@ejemplo.test,203-555-0112,App,Leave at reception
+000186,2026-06-28,Stephen Butler,35778,Standard,Debit card,No,Mouse,1,49,49.00,0,Delivered,5,2026-07-06,stephen.butler@example.com,310-555-0128,App,
+000187,2026-04-23,Jake Diaz,83174,Standard,Credit card,No,Keyboard,1,23,22.08,4,Delivered,5,2026-05-03,jake.diaz@example.org,310-555-0197,Web,Call before delivery
+000188,2026-08-26,Wendy Beck,84796,Standard,Debit card,No,Monitor,1,302,295.96,2,Delivered,3,2026-09-02,wendy.beck@example.com,201-555-0179,Web,Inspect the package on arrival
+
+000189,2026-11-06,Amanda Mccormick,40127,Standard,Cash,No,Chair,2,254,487.68,4,Delivered,,2026-11-11,amanda.mccormick@correo.test,202-555-0104,Store,Call before delivery
+000190,2026-07-17,Sheena Burton,17690,Premium,Credit card,Yes,Keyboard,4,51,179.52,12,Delivered,3,2026-07-25,sheena.burton@correo.test,619-555-0145,Web,Deliver in the afternoon
+000191,2026-10-27,Morgan Randall,08918,Standard,Credit card,No,Chair,2,129,250.26,3,Delivered,,2026-11-03,morgan.randall@example.com,214-555-0141,App,Leave with the doorman
+000192,2026-07-29,Tracy Hoover,45408,Standard,Debit card,No,Mouse,4,54,211.68,2,Delivered,1,2026-08-04,tracy.hoover@ejemplo.test,512-555-0158,Web,Leave with the doorman
+000193,2026-07-30,David Miranda,81112,Standard,Debit card,No,Chair,2,183,355.02,3,Delivered,5,2026-08-08,david.miranda@ejemplo.test,613-555-0122,App,Leave at reception
+000194,2026-10-28,Dennis Durham,93883,Standard,Cash,No,Mouse,3,40,117.60,2,Cancelled,,2026-11-04,dennis.durham@example.org,504-555-0169,Web,Call before delivery
+000195,2026-03-02,Mikayla Noble,32916,Premium,Credit card,Yes,Mouse,2,60,104.40,13,Delivered,2,2026-03-12,mikayla.noble@correo.test,305-555-0191,Web,
+000196,2026-05-21,Norman Lloyd,61782,Standard,Debit card,No,Monitor,4,338,1311.44,3,Delivered,2,2026-05-28,norman.lloyd@example.com,602-555-0117,Store,Leave at reception
+000197,2026-02-19,Brent Mendez,02805,Standard,Cash,No,Monitor,4,219,840.96,4,Delivered,5,2026-02-26,brent.mendez@example.org,201-555-0129,Web,Inspect the package on arrival
+000198,2026-04-15,Katelyn Mclaughlin,30959,Standard,Cash,No,Keyboard,2,24,48.00,0,Delivered,1,2026-04-20,katelyn.mclaughlin@example.net,469-555-0176,App,
+000199,2026-10-01,Andres Bautista,64783,Standard,Cash,No,Mouse,1,37,36.63,1,Delivered,4,2026-10-09,andres.bautista@example.net,905-555-0187,Web,
+000200,2025-12-27,Carrie Goodman,48770,Standard,Cash,No,Keyboard,2,150,285.00,5,Delivered,5,2026-01-02,carrie.goodman@example.org,310-555-0128,Phone,
+000201,2026-06-10,Lucas Middleton,30729,Standard,Credit card,No,Monitor,1,395,395.00,0,Delivered,1,2026-06-19,lucas.middleton@correo.test,303-555-0123,Store,
+000175,2026-07-01,Nancy Stout,54605,Premium,Credit card,Yes,Monitor,3,294,749.70,15,Delivered,5,2026-07-05,nancy.stout@ejemplo.test,450-555-0181,App,
+000203,2026-04-02,Marissa Glass,07097,Standard,Credit card,No,Mouse,3,20,59.40,1,Delivered,5,2026-04-10,marissa.glass@example.net,206-555-0151,Phone,Leave at reception
+000204,2026-06-14,Robin Sanchez,59529,Standard,Cash,Yes,Monitor,4,450,1800.00,0,Delivered,3,2026-06-24,robin.sanchez@example.com,720-555-0123,Web,Call before delivery
+000205,2026-11-22,Warren Norris,01888,Premium,Credit card,Yes,Laptop,2,1479,2514.30,15,Pending,,2026-12-02,warren.norris@example.net,206-555-0173,Phone,
+000206,11/02/2026,Patricia Sawyer,43427,Standard,Cash,Yes,Chair,1,195,193.05,1,Cancelled,,2026-11-07,patricia.sawyer@correo.test,416-555-0175,Web,Deliver in the afternoon
+
+000207,2026-04-20,Lonnie Stevens,39576,Standard,Cash,No,Mouse,1,17,16.15,5,Delivered,2,2026-04-29,lonnie.stevens@correo.test,720-555-0171,Web,Leave at reception
+000208,2026-07-12,Colleen Sparks,70029,Standard,Credit card,No,Mouse,2,20,39.60,1,Delivered,5,2026-07-14,colleen.sparks@correo.test,713-555-0150,Web,
+000209,2026-02-17,Samuel Bass,65077,Standard,Credit card,Yes,Chair,2,139,266.88,4,Delivered,3,2026-02-19,samuel.bass@example.net,804-555-0179,Store,"Gift wrap, please"
+000210,2026-11-17,Carmen Delacruz,18886,Standard,Credit card,No,Mouse,1,37,36.63,1,Cancelled,,2026-11-20,carmen.delacruz@example.net,310-555-0124,Store,"Gift wrap, please"
+000211,2026-09-08,Heidi Hull,42410,Standard,Debit card,No,Monitor,2,438,876.00,0,Delivered,3,2026-09-16,heidi.hull@correo.test,206-555-0104,Web,Leave at reception
+000212,2026-11-12,Adrian Allison,33489,Standard,Credit card,No,Laptop,2,1310,2593.80,1,Delivered,,2026-11-17,adrian.allison@example.com,,Web,Leave with the doorman
+000213,2026-09-27,Jeanette Boyd,84585,Standard,Credit card,No,Monitor,4,135,529.20,2,Delivered,4,2026-10-01,jeanette.boyd@example.com,404-555-0121,Store,Inspect the package on arrival
+000214,2026-03-20,Latasha Leon,55269,Standard,Cash,No,Mouse,1,40,38.40,4,Delivered,2,2026-03-22,latasha.leon@example.net,905-555-0150,Store,Inspect the package on arrival
+000215,2026-06-01,Savannah Hinton,71934,Standard,Debit card,No,Chair,1,195,185.25,5,Delivered,1,2026-06-07,savannah.hinton@ejemplo.test,713-555-0196,Phone,
+000216,2026-01-14,Dylan Conrad,85801,Standard,Debit card,No,Mouse,3,40,115.20,4,Delivered,2,2026-01-17,dylan.conrad@example.org,303-555-0119,App,Leave at reception
+000217,2026-01-23,Ruth Gilmore,47034,Standard,Credit card,No,Mouse,3,41,123.00,0,Delivered,3,2026-01-30,ruth.gilmore@correo.test,416-555-0179,Web,"Gift wrap, please"
+000218,2026-01-29,Ethan Greene,47215,Premium,Debit card,Yes,Laptop,1,1410,1240.80,12,Delivered,5,2026-02-06,ethan.greene@example.net,,App,Deliver in the afternoon
+000219,2026-05-03,Joseph Yoder,25113,Standard,Debit card,No,Mouse,2,54,104.76,3,Delivered,2,2026-05-10,joseph.yoder@example.net,905-555-0189,Web,Deliver in the afternoon,extra538,extra841
+000220,2026-04-18,Grace Barker,70590,Premium,Credit card,Yes,Monitor,4,370,1302.40,12,Delivered,4,2026-04-21,grace.barker@example.net,718-555-0165,Web,Leave at reception
+000221,2026-01-02,Andres Carson,99436,Standard,Cash,Yes,Monitor,4,303,1199.88,1,Delivered,5,2026-01-11,andres.carson@ejemplo.test,512-555-0154,Web,
+000222,2026-04-06,Jake Bishop  ,37369,Standard,Cash,No,Chair,2,166,325.36,2,Delivered,2,2026-04-13,jake.bishop@correo.test,778-555-0155,Web,Inspect the package on arrival
+000223,2026-10-14,Dalton Cuevas,21271,Standard,Credit card,No,Mouse,3,10,29.40,2,Delivered,4,2026-10-21,dalton.cuevas@example.com,619-555-0142,App,
+000224,2026-02-14,Mikayla Aguirre,36016,Premium,Credit card,Yes,Monitor,2,491,834.70,15,Delivered,4,2026-02-21,mikayla.aguirre@ejemplo.test,408-555-0187,Web,Call before delivery
+000225,2026-09-23,Calvin Lara,56046,Premium,Credit card,Yes,Chair,2,304,541.12,11,Delivered,2,2026-10-02,calvin.lara@example.net,604-555-0159,Web,
+000226,2026-11-20,Tristan Hernandez,28379,Premium,Credit card,Yes,Monitor,4,354,1231.92,13,Pending,,2026-11-21,tristan.hernandez@correo.test,502-555-0104,Store,
+000227,2026-01-13,Hayley Abbott,18927,Standard,Credit card,Yes,Keyboard,3,139,400.32,4,Delivered,3,2026-01-16,hayley.abbott@ejemplo.test,303-555-0193,App,
+000228,2026-04-26,Melanie David,02086,Premium,Debit card,Yes,Keyboard,4,46,161.92,12,Delivered,4,2026-05-01,melanie.david@example.org,504-555-0122,App,"Gift wrap, please"
+000229,2026-08-07,Vernon Livingston,39754,Premium,Debit card,Yes,Mouse,4,42,146.16,13,Delivered,4,2026-08-16,vernon.livingston@example.org,312-555-0127,App,
+000230,2026-09-28,Cassie Christian,66143,Standard,Debit card,No,Keyboard,2,29,55.68,4,Delivered,1,2026-09-30,cassie.christian@example.com,702-555-0185,Web,Leave at reception
+000231,2026-08-21,Bonnie Grimes,85348,Standard,Debit card,No,Chair,2,282,547.08,3,Delivered,5,2026-08-24,bonnie.grimes@example.org,612-555-0112,Store,
+000232,2026-11-24,Sherri Benitez,21667,Standard,Credit card,No,Mouse,2,25,49.50,1,Shipped,,2026-11-30,sherri.benitez@example.net,415-555-0141,Web,Deliver in the afternoon
+000233,2026-05-11,Marcus Carr,04266,Standard,Cash,Yes,Mouse,3,14,39.90,5,Delivered,5,2026-05-19,marcus.carr@example.com,,App,Leave at reception
+000234,2026-05-15,Kaitlyn Dodson,56556,Standard,Cash,Yes,Chair,2,70,140.00,0,Delivered,2,2026-05-20,kaitlyn.dodson@ejemplo.test,,Web,
+000235,2026-11-11,Glenda Michael,45790,Standard,Debit card,No,Chair,1,384,364.80,5,Cancelled,,2026-11-14,glenda.michael@ejemplo.test,613-555-0131,Web,Deliver in the afternoon
+000236,2026-09-13,Jackson Andrade,40867,Premium,Credit card,Yes,Mouse,1,11,9.79,11,Delivered,5,2026-09-23,jackson.andrade@correo.test,780-555-0174,App,Inspect the package on arrival
+000237,2026-07-11,Shannon Mcgrath,83130,Standard,Cash,Yes,Laptop,1,1193,1145.28,4,Delivered,5,2026-07-16,shannon.mcgrath@ejemplo.test,303-555-0136,App,
+000238,2026-02-08,Zoe Snyder,85176,Standard,Debit card,No,Mouse,1,37,35.52,4,Delivered,4,2026-02-11,zoe.snyder@ejemplo.test,450-555-0135,Phone,Deliver in the afternoon
+000239,2025-12-13,Kirsten Phillips,16648,Standard,Credit card,No,Mouse,3,49,139.65,5,Delivered,3,2025-12-20,kirsten.phillips@example.com,813-555-0171,Web,Leave with the doorman
+000240,2026-02-22,Darlene Jordan,99838,Premium,Credit card,Yes,Monitor,1,179,159.31,11,Delivered,1,2026-03-03,darlene.jordan@ejemplo.test,415-555-0195,App,
+000241,2026-07-19,Nancy Finley,59968,Premium,Credit card,Yes,Mouse,4,54,190.08,12,Delivered,5,2026-07-25,nancy.finley@example.org,215-555-0101,Store,"Gift wrap, please"
+000242,2026-11-20,Teresa Schroeder,25457,Standard,Credit card,No,Mouse,1,30,29.10,3,Shipped,,2026-11-25,teresa.schroeder@ejemplo.test,214-555-0104,Store,
+000243,2026-03-08,Sally Elliott,95288,Business,Bank transfer,Yes,Keyboard,4,89,284.80,20,Delivered,5,2026-03-15,sally.elliott@example.com,619-555-0127,Web,
+000244,2026-10-25,Jennifer Joseph,07121,Standard,Credit card,No,Laptop,1,1351,1323.98,2,Delivered,2,2026-11-01,jennifer.joseph@example.com,416-555-0179,Web,Leave at reception
+000245,2026-07-25,Eduardo Caldwell,52752,Standard,Credit card,No,Chair,2,306,587.52,4,Delivered,5,2026-07-27,eduardo.caldwell@example.org,808-555-0191,App,Inspect the package on arrival
+000246,2026-11-11,Stacie Mahoney,53939,Standard,Credit card,No,Chair,1,372,360.84,3,Delivered,,2026-11-14,stacie.mahoney@example.org,502-555-0105,Store,
+000247,2026-11-23,Shawn Jensen,83804,Standard,Credit card,Yes,Chair,1,255,255.00,0,Shipped,,2026-11-25,shawn.jensen@ejemplo.test,212-555-0165,Web,
+000248,2026/11/01,Angel Hinton,98672,Premium,Credit card,Yes,Mouse,1,38,33.06,13,Delivered,,2026-11-03,angel.hinton@example.org,217-555-0144,Web,Leave with the doorman
+000249,2026-11-14,Zachary Riggs,94628,Standard,Cash,No,Keyboard,1,127,120.65,5,Cancelled,,2026-11-19,zachary.riggs@correo.test,617-555-0144,Web,Leave with the doorman
+000250,2026-01-22,Chris Peters,41719,Standard,Cash,No,Monitor,3,343,1029.00,0,Delivered,5,2026-01-31,chris.peters@example.com,450-555-0102,Store,Leave at reception
+000251,2026-04-12,Judith Harvey,57457,Standard,Credit card,No,Laptop,1,891,864.27,3,Delivered,5,2026-04-22,judith.harvey@example.org,469-555-0181,App,"Gift wrap, please"
+000252,2026-05-31,Marie Blackburn,68025,Standard,Debit card,No,Chair,2,84,161.28,4,Delivered,3,2026-06-10,marie.blackburn@example.net,303-555-0101,Web,Leave at reception
+000253,2026-11-18,Alicia Trevino,11966,Standard,Debit card,Yes,Monitor,3,291,855.54,2,Shipped,,2026-11-24,alicia.trevino@example.org,415-555-0124,Web,"Gift wrap, please"
+000254,2026-11-15,Bruce Miles,08952,Premium,Credit card,Yes,Laptop,1,681,612.90,10,Delivered,,2026-11-21,bruce.miles@correo.test,647-555-0199,Store,Call before delivery
+000255,2026-11-09,Kristie Bates,33674,Standard,Credit card,No,Monitor,4,407,1546.60,5,Delivered,,2026-11-16,kristie.bates@example.com,702-555-0149,App,Leave with the doorman
+000256,2026-06-02,Marcus Miles,19957,Premium,Credit card,Yes,Monitor,1,400,348.00,13,Delivered,1,2026-06-05,marcus.miles@example.net,314-555-0105,Phone,Leave at reception
+000257,2026-03-18,Debra Chambers,82435,Premium,Credit card,Yes,Chair,2,291,506.34,13,Delivered,3,2026-03-23,debra.chambers@example.net,613-555-0114,Web,Inspect the package on arrival
+000258,2026-03-01,Cheyenne Cabrera,14916,Standard,Debit card,Yes,Keyboard,3,139,412.83,1,Delivered,5,2026-03-06,cheyenne.cabrera@example.net,619-555-0179,App,Leave with the doorman
+000259,2026-01-06, Amy Schultz,56630,Standard,Debit card,No,Monitor,1,278,278.00,0,Delivered,1,2026-01-14,amy.schultz@example.org,619-555-0123,Web,
+000260,2026-11-23,Kelly Hampton,61903,Premium,Credit card,Yes,Monitor,4,262,890.80,15,Shipped,,2026-11-28,kelly.hampton@example.net,613-555-0120,Web,Leave at reception
+000261,2025-12-04,Tim Compton,88782,Premium,Credit card,Yes,Laptop,1,1251,1063.35,15,Delivered,3,2025-12-12,tim.compton@example.org,,Web,
+000262,2026-11-24,Christy Reeves,65489,Standard,Debit card,Yes,Mouse,3,53,159.00,0,Shipped,,2026-12-03,christy.reeves@correo.test,314-555-0192,Web,"Gift wrap, please"
+000263,2026-01-30,Kenneth Liu,12171,Premium,Credit card,Yes,Laptop,1,663,583.44,12,Delivered,3,2026-02-07,kenneth.liu@example.net,412-555-0188,Web,
+000264,2025-12-25,Jeffery Moses,40723,Standard,Credit card,No,Monitor,1,388,384.12,1,Delivered,2,2025-12-29,jeffery.moses@correo.test,305-555-0100,Web,Leave at reception
+000265,2026-10-13,Nathan Mccann,49043,Premium,Credit card,Yes,Laptop,3,1079,1942.20,10,Delivered,1,2026-10-23,nathan.mccann@ejemplo.test,205-555-0197,Web,Leave at reception
+000266,2025-11-28,Yolanda Chen,92411,Standard,Cash,No,Chair,2,166,322.04,3,Delivered,2,2025-12-03,yolanda.chen@correo.test,780-555-0124,Web,Inspect the package on arrival
+000267,2026-05-10,Miranda Gonzalez,83080,Standard,Cash,No,Chair,1,106,103.88,2,Delivered,2,2026-05-13,miranda.gonzalez@example.org,201-555-0174,Web,Call before delivery
+000268,2026-06-27,Dan Woods,84430,Business,Bank transfer,Yes,Mouse,2,34,53.72,21,Delivered,4,2026-07-02,dan.woods@example.com,514-555-0160
+000269,2026-11-08,Alec Moody,44065,Premium,Credit card,Yes,Chair,0,96,84.48,12,Cancelled,,2026-11-11,alec.moody@example.net,214-555-0183,Web,Leave at reception
+000270,2026-11-01,Devon Blanchard,94163,Standard,Debit card,Yes,Keyboard,3,74,213.12,4,Cancelled,,2026-11-05,devon.blanchard@example.com
+000271,2026-05-12,Brooke Berry,38475,Standard,Credit card,No,Monitor,1,220,215.60,2,Delivered,2,2026-05-15,brooke.berry@ejemplo.test,217-555-0190,Web,
+000272,2026-11-15,Alfred Rivas,65838,Premium,Credit card,Yes,Monitor,4,416,1497.60,10,Cancelled,,2026-11-18,alfred.rivas@example.org,310-555-0185,Store,Inspect the package on arrival
+000273,2026-05-22,Martha Pham,32788,Standard,Cash,No,Monitor,4,445,1744.40,2,Delivered,5,2026-05-27,martha.pham@example.com,412-555-0101,Web,Deliver in the afternoon
+000274,2026-01-20,Kristin Miles,86845,Standard,Cash,No,Chair,2,349,670.08,4,Delivered,2,2026-01-27,kristin.miles@ejemplo.test,213-555-0141,Web,Inspect the package on arrival
+000275,2026-02-26,Angelica Horne,01090,Premium,Debit card,Yes,Keyboard,2,117,210.60,10,Delivered,4,2026-03-06,angelica.horne@example.com,213-555-0152,App,Leave with the doorman
+000276,2026-11-02,Kimberly Schultz,42096,Premium,Credit card,Yes,Chair,2,387,681.12,12,Delivered,,2026-11-05,kimberly.schultz@example.net,718-555-0144,Web,Call before delivery
+000277,2026-02-15,Cesar Valentine,82089,Standard,Debit card,No,Keyboard,2,149,289.06,3,Delivered,4,2026-02-25,cesar.valentine@example.org,778-555-0160,Web,"Gift wrap, please"
+000278,2026-10-28,Laura Gilmore,11262,Standard,Credit card,No,Laptop,1,1029,987.84,4,Delivered,,2026-11-04,laura.gilmore@correo.test,617-555-0150,Web,
+000279,2026-03-26,Jill Hartman,74678,Premium,Credit card,Yes,Mouse,2,41,72.98,11,Delivered,5,2026-03-31,jill.hartman@ejemplo.test,,Web,Leave with the doorman
+000280,2026-04-03,Joshua Skinner,46428,Standard,Debit card,No,Mouse,3,52,148.20,5,Delivered,2,2026-04-12,joshua.skinner@example.net,713-555-0194,Phone,Leave at reception
+000281,2026-05-27,Clifford Shepherd,15145,Standard,Credit card,No,Laptop,2,1235,2470.00,0,Delivered,3,2026-06-06,clifford.shepherd@ejemplo.test,604-555-0125,Store,"Gift wrap, please"
+000282,2026-07-08,Christian Church,37327,Premium,Credit card,Yes,Keyboard,4,128,460.80,10,Delivered,1,2026-07-10,christian.church@correo.test,813-555-0113,Web,Inspect the package on arrival
+000283,2026-01-18,Alejandra Terry,83876,Premium,Credit card,Yes,Mouse,4,53,188.68,11,Delivered,3,2026-01-25,alejandra.terry@example.net,617-555-0137,App,Deliver in the afternoon
+000284,2026-01-13,Shelby Sanford,16471,Standard,Credit card,Yes,Keyboard,4,79,300.20,5,Delivered,5,2026-01-22,shelby.sanford@example.com,778-555-0175,Web,Call before delivery
+000285,07/04/2026,Lindsay Lloyd,17951,Standard,Cash,No,Keyboard,2,123,233.70,5,Delivered,1,2026-04-11,lindsay.lloyd@ejemplo.test,216-555-0160,Web,Leave at reception
+000286,2026-11-02,Jackie Boyle,54121,Standard,Credit card,No,Monitor,2,353,698.94,1,Delivered,,2026-11-06,jackie.boyle@example.com,205-555-0131,Web,
+000287,2026-01-16,Dylan Larson,78722,Standard,Debit card,Yes,Monitor,2,285,541.50,5,Delivered,5,2026-01-18,dylan.larson@example.net,206-555-0134,Web,Inspect the package on arrival
+000288,2026-06-10,Hayley Long,32305,Premium,Credit card,Yes,Monitor,4,343,1234.80,10,Delivered,2,2026-06-20,hayley.long@ejemplo.test,778-555-0111,App,Inspect the package on arrival
+000289,2025-12-13,Dennis Mercado,43066,Standard,Credit card,No,Monitor,3,197,579.18,2,Delivered,2,2025-12-16,dennis.mercado@ejemplo.test,203-555-0166,Web,Call before delivery
+000290,2026-09-13,Keith Camacho,25066,Business,Bank transfer,Yes,Mouse,4,46,141.68,23,Delivered,3,2026-09-23,keith.camacho@ejemplo.test,718-555-0196,Web,
+000291,2026-03-12,Calvin Klein,78210,Standard,Cash,No,Monitor,4,145,551.00,5,Delivered,2,2026-03-14,calvin.klein@example.com,450-555-0137,Web,
+000292,04/16/2026,Hunter Stevenson,21096,Standard,Cash,No,Laptop,2,1317,2634.00,0,Delivered,4,2026-04-20,hunter.stevenson@example.org,205-555-0180,Phone,Deliver in the afternoon
+000293,2026-06-13,Evelyn Hunt,72743,Premium,Debit card,Yes,Monitor,1,498,423.30,15,Delivered,2,2026-06-16,evelyn.hunt@correo.test,612-555-0182,Web,
+000294,2026-07-01,Carlos Ortega,24087,Premium,Credit card,Yes,Monitor,1,289,248.54,14,Delivered,4,2026-07-06,carlos.ortega@example.net,418-555-0146,App,"Gift wrap, please"
+000295,2026-02-02,Doris Sweeney,87415,Premium,Credit card,Yes,Chair,2,314,552.64,12,Delivered,3,2026-02-04,doris.sweeney@ejemplo.test,312-555-0182,Web,Leave with the doorman
+000296,2026-03-15,Adrian Morgan,49786,Standard,Debit card,No,Monitor,4,237,948.00,0,Delivered,1,2026-03-24,adrian.morgan@example.net,404-555-0147,App,Deliver in the afternoon
+000297,2026-11-09,Austin Preston,24493,Standard,Credit card,No,Chair,2,136,266.56,2,Cancelled,,2026-11-13,austin.preston@example.net,313-555-0154,Web,Deliver in the afternoon
+000298,2026-08-09,Michael Villarreal,71813,Standard,Cash,No,Monitor,1,312,305.76,2,Delivered,3,2026-08-17,michael.villarreal@example.net,718-555-0187,Web,Inspect the package on arrival
+000299,2026-02-11,Tammie Rivers,07334,Standard,Credit card,No,Keyboard,3,44,128.04,3,Delivered,4,2026-02-19,tammie.rivers@example.net,404-555-0131,App,Deliver in the afternoon
+000300,2026-03-08,Johnny Wolf,73485,Business,Bank transfer,Yes,Keyboard,4,75,237.00,21,Delivered,3,2026-03-14,johnny.wolf@correo.test,613-555-0168,Web,Inspect the package on arrival
+000301,2025-12-17,Connie Crawford,03810,Premium,Credit card,Yes,Chair,2,229,412.20,10,Delivered,1,2025-12-24,connie.crawford@correo.test,604-555-0152,Web,Inspect the package on arrival
+000302,2025-12-06,Micheal Moreno,60924,Standard,Cash,No,Laptop,2,1192,2360.16,1,Delivered,4,2025-12-10,micheal.moreno@example.org,718-555-0158,Web,
+000303,2025-12-09,Tommy Brooks,36487,Premium,Credit card,Yes,Mouse,3,38,98.04,14,Delivered,3,2025-12-12,tommy.brooks@example.com,808-555-0136,App,Deliver in the afternoon
+000304,2026-06-23,Fred Maxwell,99098,Premium,Credit card,Yes,Monitor,2,311,534.92,14,Delivered,5,2026-07-01,fred.maxwell@ejemplo.test,612-555-0107,App,Inspect the package on arrival
+000305,2026-06-09,Ricky Rice,20325,Standard,Debit card,No,Chair,1,366,347.70,5,Delivered,5,2026-06-16,ricky.rice@correo.test,804-555-0151,App,
+000306,2026-02-22,Jane Horton,81533,Standard,Credit card,No,Chair,1,137,137.00,0,Delivered,5,2026-03-04,jane.horton@ejemplo.test,905-555-0127,App,Call before delivery
+000307,2026-10-22,Parker Trujillo,92809,Standard,Credit card,No,Chair,1,301,288.96,4,Delivered,2,2026-10-26,parker.trujillo@example.com,404-555-0153,Web,Leave with the doorman
+000308,2026-06-03,Jesse Stevenson,05976,Premium,Credit card,Yes,Monitor,4,165,574.20,13,Delivered,4,2026-06-13,jesse.stevenson@example.org,813-555-0147,Web,Deliver in the afternoon
+000309,2026-11-23,Chad Beltran,87589,Standard,Debit card,No,Mouse,2,59,112.10,5,Shipped,,2026-11-29,chad.beltran@correo.test,780-555-0167,Store,Call before delivery
+000310,22.11.2026,Carolyn Salinas,49395,Premium,Credit card,Yes,Keyboard,2,140,240.80,14,Pending,,2026-11-23,carolyn.salinas@example.com,201-555-0104,App,Deliver in the afternoon
+000311,2026-05-01,Cristian Walls,46375,Standard,Credit card,No,Mouse,4,47,182.36,3,Delivered,1,2026-05-07,cristian.walls@correo.test,408-555-0180,App,"Gift wrap, please"
+000312,2026-11-20,Eugene Beasley,80523,Premium,Credit card,Yes,Keyboard,4,27,97.20,10,Pending,,2026-11-21,eugene.beasley@correo.test,617-555-0190,Web,Leave with the doorman
+000313,2026-07-03,Tammy Mata,11278,Premium,Debit card,Yes,Keyboard,2,36,61.20,15,Delivered,4,2026-07-12,tammy.mata@example.org,301-555-0159,Web,Inspect the package on arrival
+000314,2026-11-19,Maxwell Knapp,85090,Standard,Credit card,No,Monitor,1,450,450.00,0,Pending,,2026-11-22,maxwell.knapp@correo.test,604-555-0135,Web,"Gift wrap, please"
+000315,2026-06-12,Fred Russell,16214,Premium,Credit card,Yes,Laptop,2,1231,2215.80,10,Delivered,2,2026-06-21,fred.russell@example.org,512-555-0135,App,Leave with the doorman
+
+000316,2026-08-23,Greg Huerta,54749,Standard,Debit card,No,Mouse,1,45,44.10,2,Delivered,1,2026-08-30,greg.huerta@example.com,404-555-0112,Store,
+000317,2026-05-23,Megan Moody,63530,Premium,Credit card,Yes,Monitor,4,347,1249.20,10,Delivered,4,2026-05-30,megan.moody@example.net,514-555-0167,Phone,
+000318,2026-07-18,Kayla Montoya,46749,Standard,Cash,No,Chair,2,394,748.60,5,Delivered,5,2026-07-25,kayla.montoya@example.net,778-555-0116,App,
+000319,2026-07-26,Vincent Wilson,29039,Premium,Credit card,Yes,Monitor,2,446,776.04,13,Delivered,5,2026-08-01,vincent.wilson@correo.test,613-555-0142,Web,
+000320,08/11/2026,Derrick Finley,98155,Standard,Cash,No,Laptop,2,661,1282.34,3,Cancelled,,2026-11-10,derrick.finley@example.org,312-555-0124,Store,Leave with the doorman
+000321,2026-08-04,Roberto Cole,88160,Premium,Debit card,Yes,Chair,2,255,459.00,10,Delivered,3,2026-08-14,roberto.cole@example.com,214-555-0165,Web,Inspect the package on arrival
+000322,2026-08-24,Juan Warren,61453,Standard,Cash,No,Laptop,1,705,697.95,1,Delivered,4,2026-08-28,juan.warren@example.net,780-555-0184,Web,"Gift wrap, please"
+000323,2026-06-07,Clinton Allison,26517,Standard,Debit card,No,Mouse,3,43,129.00,0,Delivered,4,2026-06-12,clinton.allison@example.com,720-555-0164,Store,Leave at reception
+000324,2026-08-13,Connor Miles,79497,Standard,Credit card,No,Monitor,1,235,235.00,0,Delivered,4,2026-08-21,connor.miles@example.org,502-555-0173,Web,"Gift wrap, please"
+000325,2026-03-22,Abigail West,45337,Business,Bank transfer,Yes,Keyboard,4,140,476.00,15,Delivered,1,2026-03-28,abigail.west@correo.test,612-555-0145,Store,Deliver in the afternoon
+000326,2026-09-26,Jane Stafford,23716,Standard,Credit card,Yes,Keyboard,1,119,115.43,3,Delivered,3,2026-10-03,jane.stafford@example.com,205-555-0194,App,Call before delivery
+000327,2026-09-10,Jean Buck,24011,Standard,Credit card,No,Chair,1,106,104.94,1,Delivered,2,2026-09-15,jean.buck@example.com,647-555-0159,App,
+000328,02/11/2026,Chloe Bartlett,66975,Standard,Credit card,No,Chair,2,397,754.30,5,Delivered,,2026-11-07,chloe.bartlett@correo.test,503-555-0194,App,
+000329,2026-08-09,Caroline Bernard,37503,Standard,Cash,Yes,Chair,2,370,725.20,2,Delivered,5,2026-08-17,caroline.bernard@correo.test,713-555-0142,Web,Call before delivery
+000330,2026-06-02,Stacey Wilkins,58668,Business,Bank transfer,Yes,Keyboard,2,143,231.66,19,Delivered,1,2026-06-11,stacey.wilkins@ejemplo.test,412-555-0163,Store,Deliver in the afternoon
+000331,2026-08-02,Roy Reeves,47080,Standard,Debit card,No,Monitor,3,283,849.00,0,Delivered,5,2026-08-05,roy.reeves@example.net,619-555-0180,App,Leave with the doorman
+000332,2026-08-25,Terrance Suarez,19950,Standard,Credit card,No,Mouse,1,13,13.00,0,Delivered,5,2026-08-29,terrance.suarez@correo.test,602-555-0138,Web,
+000333,2026-08-17,Lorraine Garcia,89491,Premium,Credit card,Yes,Laptop,2,877,1578.60,10,Delivered,5,2026-08-26,lorraine.garcia@example.org,214-555-0188,Store,"Gift wrap, please"
+000334,2026-11-24,Lynn Jacobs,02956,Standard,Credit card,No,Laptop,2,855,1658.70,3,Shipped,,2026-11-26,lynn.jacobs@correo.test,804-555-0130,Web,
+000335,2026-02-27,Randall Hale,39378,Standard,Debit card,No,Laptop,1,1093,1071.14,2,Delivered,3,2026-03-04,randall.hale@example.org,916-555-0125,Web,Call before delivery
+000336,2025-12-31,Jasmin Craig,20797,Premium,Credit card,Yes,Monitor,3,243,641.52,12,Delivered,1,2026-01-04,jasmin.craig@ejemplo.test,305-555-0138,Web,Leave with the doorman
+000337,2026-04-22,Chad Yoder,58792,Premium,Credit card,Yes,Mouse,4,56,192.64,14,Delivered,3,2026-04-24,chad.yoder@example.net,613-555-0155,App,Deliver in the afternoon
+000338,2026-08-01,Billy Cain,11384,Standard,Credit card,No,Chair,2,396,776.16,2,Delivered,5,2026-08-10,billy.cain@example.com,216-555-0107,Store,Call before delivery
+000339,2026-10-29,Nathan Anderson,16324,Premium,Credit card,Yes,Chair,2,359,631.84,12,Delivered,,2026-11-01,nathan.anderson@ejemplo.test,203-555-0108,Store,Call before delivery
+000340,2026-01-12,Tara Lozano,18776,Standard,Credit card,No,Mouse,1,46,46.00,0,Delivered,2,2026-01-18,tara.lozano@example.com,808-555-0138,Web,
+000341,2026-11-16,Evelyn Peters,16097,Premium,Debit card,Yes,Laptop,1,924,803.88,13,Cancelled,,2026-11-19,evelyn.peters@correo.test,305-555-0195,App,Inspect the package on arrival
+000342,2026-11-18,Hayley Barajas,47987,Standard,Debit card,No,Monitor,3,316,938.52,1,Pending,,2026-11-21,hayley.barajas@example.net,205-555-0156,Web,"Gift wrap, please"
+000343,2026-11-20,Theresa Coffey,72382,Standard,Debit card,No,Chair,2,168,325.92,3,Pending,,2026-11-21,theresa.coffey@correo.test,215-555-0175,App,"Gift wrap, please"
+000344,2025-11-26,Rickey Alexander,36002,Standard,Debit card,No,Mouse,3,26,76.44,2,Delivered,2,2025-12-06,rickey.alexander@correo.test,206-555-0110,Store,Leave with the doorman
+000345,2026-06-29,Dylan Atkins,56829,Standard,Credit card,No,Laptop,2,1356,2712.00,0,Delivered,5,2026-07-04,dylan.atkins@example.com,301-555-0130,Phone,Leave with the doorman
+000346,2026-08-03,Shelby Gibson,66101,Premium,Credit card,Yes,Monitor,3,152,396.72,13,Delivered,2,2026-08-12,shelby.gibson@ejemplo.test,212-555-0192,Web,Leave with the doorman
+000347,2026-05-12,James Nichols,47689,Premium,Credit card,Yes,Mouse,2,29,51.62,11,Delivered,3,2026-05-18,james.nichols@correo.test,212-555-0177,Web,Leave with the doorman
+000348,23/02/2026,Kaitlyn Ware,04728,Premium,Credit card,Yes,Keyboard,1,42,36.12,14,Delivered,5,2026-03-04,kaitlyn.ware@ejemplo.test,416-555-0189,Web,
+000349,2026-05-07,Luis Velazquez,19856,Premium,Credit card,Yes,Laptop,1,1302,1132.74,13,Delivered,2,2026-05-14,luis.velazquez@ejemplo.test,702-555-0195,App,Call before delivery
+000350,2026-02-07,Dan Becker,11732,Standard,Credit card,No,Mouse,1,11,10.78,2,Delivered,2,2026-02-17,dan.becker@example.com,808-555-0176,App,Deliver in the afternoon
+000351,2025-12-20,Lori Mccall,77798,Premium,Credit card,Yes,Chair,2,89,156.64,12,Delivered,2,2025-12-24,lori.mccall@correo.test,217-555-0199,Web,
+000352,2025-12-19,Joshua Browning,45421,Standard,Cash,No,Monitor,4,326,1277.92,2,Delivered,4,2025-12-28,joshua.browning@correo.test,418-555-0152,Web,
+000353,2026-10-23,Elaine Wheeler,24148,Standard,Credit card,No,Keyboard,1,112,112.00,0,Delivered,2,2026-10-25,elaine.wheeler@example.net,604-555-0192,Web,Call before delivery
+000354,2026-07-16,Deanna Petersen,05204,Premium,Credit card,Yes,Keyboard,3,84,224.28,11,Delivered,4,2026-07-25,deanna.petersen@example.org,404-555-0156,Web,
+000355,2026-11-17,Andrea Schneider,38085,Standard,Cash,Yes,Keyboard,2,102,193.80,5,Delivered,,2026-11-23,andrea.schneider@correo.test,214-555-0195,Web,
+000356,2026-10-04,Brett Thomas,49418,Standard,Cash,Yes,Laptop,1,1434,1419.66,1,Delivered,3,2026-10-10,brett.thomas@ejemplo.test,718-555-0142,App,"Gift wrap, please"
+000357,2026-03-24,Frederick Harris,94331,Premium,Debit card,Yes,Keyboard,2,76,136.80,10,Delivered,3,2026-03-30,frederick.harris@example.net,713-555-0175,Web,Call before delivery
+000358,2026-01-11,Nancy Graves,71698,Standard,Cash,No,Keyboard,2,28,54.32,3,Delivered,1,2026-01-14,nancy.graves@example.org,647-555-0154,Web,
+000359,2026-11-06,Jillian West,31805,Premium,Debit card,Yes,Monitor,1,400,340.00,15,Cancelled,,2026-11-10,jillian.west@correo.test,312-555-0148,Web,
+000360,2026-09-05,Ian Stewart,99389,Standard,Debit card,No,Chair,1,384,372.48,3,Delivered,2,2026-09-11,ian.stewart@correo.test,917-555-0143,Web,Call before delivery
+000361,2026-08-20,Debra Glass,71651,Standard,Cash,No,Mouse,3,23,67.62,2,Delivered,3,2026-08-22,debra.glass@example.com,202-555-0195,Web,
+000227,2026-01-13,Hayley Abbott,18927,Standard,Credit card,Yes,Keyboard,3,139,400.32,4,Delivered,3,2026-01-16,hayley.abbott@ejemplo.test,303-555-0193,App,
+000363,2026-11-22,Brett Ortega,77004,Standard,Credit card,Yes,Mouse,3,35,101.85,3,Pending,,2026-11-29,brett.ortega@example.com,,Web,Inspect the package on arrival
+000364,2026-07-17,Rita Palmer,41515,Standard,Cash,No,Laptop,2,621,1179.90,5,Delivered,5,2026-07-27,rita.palmer@example.com,303-555-0119,App,Inspect the package on arrival
+000365,2026-07-14,Hector Eaton,36304,Standard,Cash,No,Laptop,2,1246,2467.08,1,Delivered,1,2026-07-23,hector.eaton@example.net,214-555-0190,Web,Deliver in the afternoon
+000366,2026-01-09,Marcia Massey,54052,Standard,Credit card,Yes,Monitor,4,141,564.00,0,Delivered,3,2026-01-17,marcia.massey@example.com,313-555-0173,Phone,
+000367,2026-09-16,Colin Owen,48691,Premium,Credit card,Yes,Monitor,2,424,754.72,11,Delivered,5,2026-09-22,colin.owen@example.com,514-555-0193,Web,Call before delivery
+000368,2025-12-26,Henry Stokes,66035,Premium,Credit card,Yes,Mouse,2,56,95.20,15,Delivered,4,2026-01-04,henry.stokes@example.org,916-555-0186,Web,
+000369,2026-01-23,Sheryl Lyons  ,45361,Standard,Debit card,Yes,Monitor,2,216,423.36,2,Delivered,3,2026-02-02,sheryl.lyons@correo.test,514-555-0143,Store,"Gift wrap, please"
+000370,2026-11-14,Duane Castaneda,17922,Standard,Cash,No,Mouse,4,11,43.56,1,Delivered,,2026-11-21,duane.castaneda@correo.test,619-555-0101,App,Leave at reception
+000371,2026-04-23,Kristen Yu,10404,Standard,Debit card,No,Mouse,3,52,149.76,4,Delivered,2,2026-04-26,kristen.yu@example.org,,Store,Call before delivery
+000372,2025-12-17,Cheyenne Blackburn,79564,Standard,Credit card,Yes,Mouse,2,29,56.26,3,Delivered,1,2025-12-20,cheyenne.blackburn@example.net,202-555-0109,App,
+000373,2026-09-07,Jenna Romero,52986,Standard,Cash,No,Chair,2,369,730.62,1,Delivered,3,2026-09-11,jenna.romero@correo.test,916-555-0121,Store,Leave with the doorman
+000374,2026-10-31,Darlene Benitez,70136,Standard,Cash,Yes,Laptop,2,1149,2183.10,5,Delivered,,2026-11-06,darlene.benitez@example.net,702-555-0155,App,Leave at reception
+000375,2026-10-18,Isabel Parrish,11384,Standard,Credit card,No,Laptop,2,1362,2587.80,5,Delivered,4,2026-10-25,isabel.parrish@correo.test,502-555-0110,App,Leave with the doorman
+000376,2026-11-02,Calvin Mclaughlin,39668,Premium,Credit card,Yes,Monitor,1,395,343.65,13,Delivered,,2026-11-04,calvin.mclaughlin@example.org,203-555-0194,Store,Call before delivery
+000377,2026-01-13,Julie Morrison,19451,Standard,Cash,No,Chair,2,120,230.40,4,Delivered,3,2026-01-17,julie.morrison@example.net,310-555-0175,Store,Leave with the doorman
+000378,2026-10-29,Mathew Hood,57412,Standard,Debit card,No,Laptop,1,958,919.68,4,Delivered,,2026-11-05,mathew.hood@example.net,905-555-0149,App,"Gift wrap, please"
+000379,2026-09-24,Norma Newton,89786,Standard,Credit card,Yes,Chair,1,264,258.72,2,Delivered,2,2026-09-28,norma.newton@ejemplo.test,216-555-0192,App,Call before delivery
+000380,2026-10-08,Devin Middleton,47466,Premium,Credit card,Yes,Keyboard,1,50,43.00,14,Delivered,3,2026-10-18,devin.middleton@example.com,314-555-0190,Web,"Gift wrap, please"
+000381,2026-08-16,chase griffith,29956,Standard,Credit card,No,Chair,1,64,63.36,1,Delivered,3,2026-08-25,chase.griffith@example.net,201-555-0164,Store,Leave at reception
+000382,2026-09-22,Marco Nixon,08659,Premium,Debit card,Yes,Keyboard,2,32,57.60,10,Delivered,2,2026-09-30,marco.nixon@example.org,205-555-0149,Web,
+000383,2026-04-01,Kimberly Mcknight,36835,Standard,Credit card,Yes,Mouse,2,51,102.00,0,Delivered,1,2026-04-09,kimberly.mcknight@example.com,612-555-0163,App,Leave at reception
+000340,2026-01-12,Tara Lozano,18776,Standard,Credit card,No,Mouse,1,46,46.00,0,Delivered,2,2026-01-18,tara.lozano@example.com,808-555-0138,Web,
+000385,2026-11-16,Tricia Ponce,03710,Standard,Cash,No,Laptop,3,766,727.70,5,Delivered,,2026-11-18,tricia.ponce@example.net,217-555-0138,Web,Call before delivery
+000386,2026-10-21,Dominic Ward,37385,Standard,Debit card,No,Keyboard,1,118,114.46,3,Delivered,1,2026-10-26,dominic.ward@example.net,418-555-0178,Store,Call before delivery
+000387,2026-11-10,Carol Escobar,27351,Standard,Debit card,No,Monitor,3,368,1059.84,4,Delivered,,2026-11-12,carol.escobar@correo.test,415-555-0111,Web,Inspect the package on arrival
+000388,2026-11-11,Clarence Garrett,17692,Standard,Credit card,No,Laptop,1,1371,1357.29,1,Delivered,,2026-11-14,clarence.garrett@example.org,469-555-0109,Store,
+000389,2026-08-21,Tommy Mata,32972,Standard,Cash,No,Keyboard,2,45,87.30,3,Delivered,4,2026-08-29,tommy.mata@example.com,217-555-0124,App,Call before delivery
+000390,2026-11-11,Howard Moyer,10584,Premium,Credit card,Yes,Laptop,2,1270,2209.80,13,Cancelled,,2026-11-18,howard.moyer@example.com,203-555-0134,Web,
+000391,2026-08-01,Marie Barron,52296,Standard,Credit card,Yes,Chair,2,68,131.92,3,Delivered,2,2026-08-03,marie.barron@ejemplo.test,301-555-0170,Web,
+000392,2026-11-19,Franklin Stein,41161,Standard,Credit card,No,Laptop,1,939,939.00,0,Pending,,2026-11-21,franklin.stein@correo.test,503-555-0180,Web,"Gift wrap, please"
+000393,2026-06-28,Mathew Blair,28417,Premium,Credit card,Yes,Keyboard,2,102,181.56,11,Delivered,3,2026-07-04,mathew.blair@example.net,203-555-0157,Web,Leave with the doorman
+000394,2026-11-05,Kylie Duffy,02872,Standard,Cash,Yes,Mouse,4,17,64.60,5,Delivered,,2026-11-09,kylie.duffy@correo.test,917-555-0142,Store,Inspect the package on arrival
+000395,2026-03-28,Mikayla Johnson,91769,Standard,Credit card,No,Mouse,1,27,26.19,3,Delivered,4,2026-04-02,mikayla.johnson@example.com,412-555-0133,Phone,Deliver in the afternoon
+000396,2026-06-19,Natalie Cabrera  ,26496,Standard,Cash,No,Mouse,4,37,148.00,0,Delivered,3,2026-06-24,natalie.cabrera@example.org,415-555-0123,App,Leave at reception
+000397,2026-05-05,Brandon Irwin,68451,Standard,Credit card,Yes,Chair,1,304,297.92,2,Delivered,4,2026-05-12,brandon.irwin@example.com,310-555-0118,Phone,
+000398,2026-11-13,Xavier Sweeney,66781,Standard,Debit card,No,Mouse,4,21,83.16,1,Delivered,,2026-11-19,xavier.sweeney@example.net,212-555-0145,App,"Gift wrap, please"
+000399,2026-04-11,Amy Mathis,66809,Standard,Cash,No,Mouse,4,54,205.20,5,Delivered,4,2026-04-19,amy.mathis@example.net,916-555-0119,App,
+000400,2026-11-22,Vanessa Humphrey,36766,Standard,Credit card,No,Chair,2,354,693.84,2,Shipped,,2026-11-28,vanessa.humphrey@ejemplo.test,314-555-0183,Web,Call before delivery
+000401,2026-01-07,Scott Zimmerman,70599,Premium,Credit card,Yes,Mouse,3,42,109.62,13,Delivered,5,2026-01-10,scott.zimmerman@example.org,212-555-0158,Web,Call before delivery
+000402,2026-07-29,Summer Mays,00461,Standard,Cash,No,Mouse,2,59,115.64,2,Delivered,3,2026-08-03,summer.mays@example.org,415-555-0191,App,Leave at reception
+000403,2026-04-10,Mary James,25830,Standard,Credit card,No,Monitor,4,333,1265.40,5,Delivered,1,2026-04-20,mary.james@example.net,404-555-0152,Store,
+000404,2026-11-06,Jamie Arroyo,08000,Premium,Credit card,Yes,Keyboard,4,97,333.68,14,Delivered,,2026-11-12,jamie.arroyo@example.com,613-555-0180,App,"Gift wrap, please"
+000405,2026-02-08,Darin Fitzpatrick,72618,Standard,Cash,No,Chair,2,395,750.50,5,Delivered,2,2026-02-14,darin.fitzpatrick@example.org,404-555-0152,App,Leave with the doorman
+000406,2026-04-18,  Bridget Ho,51689,Business,Bank transfer,Yes,Chair,1,224,176.96,21,Delivered,4,2026-04-22,bridget.ho@correo.test,612-555-0159,App,Call before delivery
+000407,2026-02-18,Jose Hurley,41531,Standard,Credit card,No,Laptop,2,864,1710.72,1,Delivered,1,2026-02-24,jose.hurley@example.org,416-555-0106,App,Inspect the package on arrival
+000408,2026-11-01,Cheyenne Carpenter,69332,Premium,Credit card,Yes,Chair,2,274,493.20,10,Delivered,,2026-11-03,cheyenne.carpenter@example.com,808-555-0190,Store,
+000409,2026-05-06,Chase Sutton,66306,Standard,Credit card,No,Chair,2,265,530.00,0,Delivered,2,2026-05-11,chase.sutton@ejemplo.test,212-555-0162,Store,"Gift wrap, please"
+000410,2025-11-28,Claudia Wolf,55643,Standard,Cash,No,Laptop,2,621,1217.16,2,Delivered,3,2025-12-08,claudia.wolf@example.org,212-555-0139,App,
+000411,2026-06-17,Steve Chaney,95934,Standard,Debit card,No,Chair,1,73,69.35,5,Delivered,5,2026-06-24,steve.chaney@ejemplo.test,303-555-0107,Web,Leave at reception
+000412,2026-10-14,Hayden Bentley,25158,Standard,Cash,No,Mouse,1,54,52.92,2,Delivered,4,2026-10-17,hayden.bentley@example.org,450-555-0108,Web,Leave with the doorman
+000330,2026-06-02,Stacey Wilkins,58668,Business,Bank transfer,Yes,Keyboard,2,143,231.66,19,Delivered,1,2026-06-11,stacey.wilkins@ejemplo.test,412-555-0163,Store,Deliver in the afternoon
+000414,2026-11-25,Robin Small,42486,Standard,Credit card,No,Chair,1,161,156.17,3,Shipped,,2026-12-02,robin.small@ejemplo.test,647-555-0170,App,Inspect the package on arrival
+000415,2026-06-11,Billy Liu,91078,Standard,Credit card,Yes,Chair,1,148,148.00,0,Delivered,4,2026-06-18,billy.liu@correo.test,314-555-0152,App,Leave with the doorman
+
+000416,2026-04-01,Candice Macdonald,89368,Business,Bank transfer,Yes,Monitor,1,291,218.25,25,Delivered,3,2026-04-09,candice.macdonald@example.com,408-555-0106,App,
+000417,2026-11-02,Norman Pollard,68967,Standard,Debit card,No,Chair,2,256,496.64,3,Delivered,,2026-11-06,norman.pollard@example.org,217-555-0136,Store,
+000274,2026-01-20,Kristin Miles,86845,Standard,Cash,No,Chair,2,349,670.08,4,Delivered,2,2026-01-27,kristin.miles@ejemplo.test,213-555-0141,Web,Inspect the package on arrival
+000419,2026-11-08,   Craig Nelson,48179,Standard,Credit card,No,Monitor,4,213,817.92,4,Delivered,,2026-11-11,craig.nelson@ejemplo.test,469-555-0172,Web,Leave at reception
+000420,2025-11-25,Marcia Kelly,09882,Standard,Debit card,No,Mouse,1,50,49.50,1,Delivered,1,2025-12-05,marcia.kelly@example.net,214-555-0109,App,Inspect the package on arrival
+000421,2026-01-29,Bob Mayo,48412,Standard,Cash,No,Chair,2,397,778.12,2,Delivered,5,2026-02-03,bob.mayo@example.net,408-555-0174,App,
+000422,2026-11-21,Margaret Simpson,44699,Standard,Credit card,No,Monitor,3,451,1339.47,1,Shipped,,2026-12-01,margaret.simpson@example.com,201-555-0123,Web,Inspect the package on arrival
+000423,2026-07-18,Sheena Bird,40355,Standard,Cash,No,Keyboard,2,138,262.20,5,Delivered,3,2026-07-22,sheena.bird@example.com,512-555-0120,Store,Inspect the package on arrival
+000424,2026-10-30,Bradley Mcmahon,32924,Standard,Cash,No,Laptop,2,790,1532.60,3,Cancelled,,2026-11-02,bradley.mcmahon@example.net,916-555-0184,Web,Deliver in the afternoon
+000425,2026/04/19,Phillip Mendoza,47115,Standard,Debit card,No,Chair,1,294,279.30,5,Delivered,2,2026-04-26,phillip.mendoza@example.net,,Store,
+000426,2026-03-25,Shaun Berg,47456,Premium,Credit card,Yes,Keyboard,3,71,185.31,13,Delivered,3,2026-03-30,shaun.berg@example.com,720-555-0191,Web,Deliver in the afternoon
+000427,2026-06-25,Andrew Frederick,26710,Standard,Credit card,No,Mouse,3,44,129.36,2,Delivered,3,2026-07-01,andrew.frederick@example.net,418-555-0105,Store,
+000428,2026-02-21,Miranda Ross,39081,Standard,Credit card,No,Mouse,1,53,51.41,3,Delivered,3,2026-02-24,miranda.ross@correo.test,720-555-0137,Web,Inspect the package on arrival
+000429,2026-03-01,Courtney Summers,50984,Standard,Credit card,No,Keyboard,3,40,117.60,2,Delivered,4,2026-03-11,courtney.summers@ejemplo.test,408-555-0112,App,"Gift wrap, please"
+000430,2026-01-27,Helen Garza,91138,Standard,Debit card,No,Laptop,2,1035,2070.00,0,Delivered,2,2026-02-01,helen.garza@correo.test,619-555-0143,Web,
+000431,2026-03-03,Kayla Sweeney,74167,Standard,Credit card,No,Laptop,1,1092,1048.32,4,Delivered,4,2026-03-09,kayla.sweeney@ejemplo.test,503-555-0169,Web,Inspect the package on arrival
+000432,2026-09-05,Allen Benjamin,13179,Business,Bank transfer,Yes,Monitor,3,446,1043.64,22,Delivered,4,2026-09-14,allen.benjamin@example.net,215-555-0178,Web,"Gift wrap, please"
+000433,29.10.2026,Dillon Brown,37739,Standard,Credit card,No,Monitor,2,149,289.06,3,Delivered,,2026-11-03,dillon.brown@ejemplo.test,702-555-0109,App,
+000434,2026-11-16,Melvin Walls,12149,Standard,Cash,Yes,Keyboard,1,33,32.01,3,Delivered,,2026-11-18,melvin.walls@example.com,313-555-0117,App,Leave at reception
+000425,2026/04/19,Phillip Mendoza,47115,Standard,Debit card,No,Chair,1,294,279.30,5,Delivered,2,2026-04-26,phillip.mendoza@example.net,,Store,
+000436,2026-08-26,Miguel Rosales,62199,Business,Bank transfer,Yes,Laptop,2,866,1299.00,25,Delivered,1,2026-09-03,miguel.rosales@ejemplo.test,617-555-0170,Web,Call before delivery
+000437,2026-11-14,Jillian Bush,44623,Standard,Credit card,No,Laptop,1,1173,1161.27,1,Delivered,,2026-11-20,jillian.bush@example.org,720-555-0102,Web,Inspect the package on arrival
+000438,2026-08-12,Kathryn Blanchard,50938,Standard,Credit card,No,Keyboard,4,70,268.80,4,Delivered,5,2026-08-16,kathryn.blanchard@example.com,450-555-0110,Store,"Gift wrap, please"
+000439,07/21/2026,   Jeanne Stephenson,88278,Premium,Credit card,Yes,Monitor,1,392,337.12,14,Delivered,5,2026-07-29,jeanne.stephenson@example.org,450-555-0164,App,Inspect the package on arrival
+000440,2026-06-15,Alicia George,90418,Standard,Cash,Yes,Monitor,4,419,1625.72,3,Delivered,5,2026-06-19,alicia.george@example.org,502-555-0153,Phone,Deliver in the afternoon
+000441,2026-11-13,Danny Mercado,06933,Standard,Debit card,No,Mouse,2,14,27.72,1,Delivered,,2026-11-19,danny.mercado@example.org,216-555-0152,Web,Call before delivery
+000442,2026-10-31,Mitchell Eaton,13469,Standard,Credit card,Yes,Monitor,2,154,292.60,5,Cancelled,,2026-11-07,mitchell.eaton@correo.test,503-555-0174,App,Deliver in the afternoon
+000443,2026-11-03,Fred Cross,79250,Standard,Credit card,No,Keyboard,3,41,116.85,5,Delivered,,2026-11-05,fred.cross@example.net,215-555-0141,Web,Inspect the package on arrival
+000444,2026-09-01,Mike Huff,79925,Premium,Debit card,Yes,Keyboard,4,91,327.60,10,Delivered,5,2026-09-10,mike.huff@ejemplo.test,804-555-0199,Web,Call before delivery
+000445,2026-11-13,Joseph Howard,09153,Premium,Credit card,Yes,Chair,1,181,153.85,15,Delivered,,2026-11-17,joseph.howard@example.org,905-555-0142,Store,Leave with the doorman
+000446,2026-08-08,Micheal Baldwin,11045,Premium,Credit card,Yes,Mouse,2,15,26.10,13,Delivered,3,2026-08-17,micheal.baldwin@correo.test,215-555-0119,Web,
+000447,2026-11-25,Lance Randall,64684,Standard,Credit card,No,Keyboard,3,64,188.16,2,Shipped,,2026-11-26,lance.randall@correo.test,702-555-0108,Store,Leave at reception
+000448,2026-11-18,Kristopher Oneal,66882,Premium,Credit card,Yes,Laptop,1,687,618.30,10,Pending,,2026-11-21,kristopher.oneal@example.org,450-555-0141,App,
+000449,2026-06-03,Connor Phelps,70379,Standard,Debit card,No,Monitor,1,376,368.48,2,Delivered,4,2026-06-05,connor.phelps@example.net,502-555-0114,Store,Call before delivery
+000450,2026-11-21,Alexis Glass,63385,Standard,Cash,No,Keyboard,1,130,130.00,0,Pending,,2026-11-23,alexis.glass@example.com,303-555-0173,Web,Inspect the package on arrival
+000451,2026-11-01,Cheryl Stark,83215,Standard,Cash,No,Chair,2,358,687.36,4,Cancelled,,2026-11-07,cheryl.stark@ejemplo.test,718-555-0183,Web,Leave with the doorman
+000315,2026-06-12,Fred Russell,16214,Premium,Credit card,Yes,Laptop,2,1231,2215.80,10,Delivered,2,2026-06-21,fred.russell@example.org,512-555-0135,App,Leave with the doorman,extra964
+000453,2026-11-21,Katrina Logan,41228,Standard,Credit card,No,Mouse,4,54,216.00,0,Pending,,2026-11-25,katrina.logan@example.net,216-555-0101,App,
+
+000454,2026-07-27,Tamara Nolan,03435,Premium,Credit card,Yes,Laptop,1,1098,988.20,10,Delivered,5,2026-08-05,tamara.nolan@example.com,469-555-0164,Web,Leave with the doorman
+000455,2026-11-20,Nichole Ruiz,47803,Standard,Credit card,Yes,Monitor,1,165,161.70,2,Pending,,2026-11-22,nichole.ruiz@ejemplo.test,602-555-0157,Web,Deliver in the afternoon
+000246,2026-11-11,Stacie Mahoney,53939,Standard,Credit card,No,Chair,1,372,360.84,3,Delivered,,2026-11-14,stacie.mahoney@example.org,502-555-0105,Store,
+000457,2026-08-23,Cheyenne Hobbs,28859,Premium,Credit card,Yes,Monitor,3,454,1171.32,14,Delivered,1,2026-08-27,cheyenne.hobbs@example.com,,Web,"Gift wrap, please"
+000458,2026-07-21,Wyatt Middleton,94741,Premium,Credit card,Yes,Mouse,2,17,28.90,15,Delivered,1,2026-07-30,wyatt.middleton@example.org,412-555-0179,App
+000459,2026-11-15,Manuel Randall,15254,Standard,Cash,Yes,Keyboard,2,126,252.00,0,Delivered,,2026-11-17,manuel.randall@correo.test,512-555-0184,Web,Deliver in the afternoon
+000460,2026-06-30,Traci Walsh,00685,Standard,Cash,Yes,Monitor,2,288,558.72,3,Delivered,2,2026-07-04,traci.walsh@correo.test,313-555-0102,App,Leave with the doorman
+000461,2026-11-05,Hayden Mcfarland,68480,Premium,Debit card,Yes,Laptop,1,1134,975.24,14,Delivered,,2026-11-11,hayden.mcfarland@correo.test,,Web,Leave at reception
+000462,2026-07-03,Randall Guerrero,80387,Standard,Credit card,No,Keyboard,4,136,538.56,1,Delivered,2,2026-07-10,randall.guerrero@example.net,,Web,Leave at reception
+000463,2026-01-28,Edward Krueger,86037,Standard,Cash,Yes,Keyboard,2,99,198.00,0,Delivered,3,2026-01-30,edward.krueger@example.org,512-555-0171,Web,Call before delivery
+000464,2026-05-08,Nicholas Garrett,32458,Business,Bank transfer,Yes,Keyboard,4,56,170.24,24,Delivered,2,2026-05-10,nicholas.garrett@example.net,212-555-0191,Web,"Gift wrap, please"
+000465,2026-04-04,Adam Calhoun,55694,Standard,Credit card,No,Mouse,2,44,83.60,5,Delivered,3,2026-04-09,adam.calhoun@example.com,,Phone,Leave with the doorman
+000466,2026-11-17,Alexandra Mercer,61037,Premium,Credit card,Yes,Monitor,1,209,179.74,14,Delivered,,2026-11-23,alexandra.mercer@ejemplo.test,504-555-0124,App,Deliver in the afternoon
+000467,2026-11-01,Tabitha Davies,95015,Standard,Debit card,No,Keyboard,2,147,288.12,2,Delivered,,2026-11-08,tabitha.davies@example.com,416-555-0128,App,Leave at reception
+000468,2026-11-23,Allen Peck,36162,Standard,Cash,No,Mouse,1,44,43.12,2,Shipped,,2026-11-29,allen.peck@correo.test,312-555-0147,Web,Leave with the doorman
+000469,2026-11-11,Ariana Mcguire,09328,Standard,Cash,No,Keyboard,1,88,86.24,2,Delivered,,2026-11-13,ariana.mcguire@ejemplo.test,916-555-0125,App,Deliver in the afternoon
+000470,2026-01-24,Jeffrey Campbell,30770,Premium,Credit card,Yes,Chair,2,398,684.56,14,Delivered,1,2026-01-30,jeffrey.campbell@ejemplo.test,780-555-0195,Web,Call before delivery
+000471,2026-01-26,Earl Sutton,08083,Standard,Cash,No,Mouse,1,56,54.32,3,Delivered,4,2026-02-01,earl.sutton@ejemplo.test,780-555-0114,Web,Inspect the package on arrival
+000472,2026-11-08,Logan Castro,82698,Standard,Credit card,No,Keyboard,1,100,98.00,2,Delivered,,2026-11-15,logan.castro@example.com,214-555-0160,App,Inspect the package on arrival
+000473,2026-07-20,Tracy Noble,40632,Premium,Debit card,Yes,Monitor,2,215,382.70,11,Delivered,3,2026-07-25,tracy.noble@correo.test,469-555-0126,App,Inspect the package on arrival
+000474,2026-04-15,NATHAN CAREY,70069,Standard,Debit card,No,Keyboard,2,143,280.28,2,Delivered,4,2026-04-21,nathan.carey@example.net,408-555-0114,Store
+000475,2026-11-25,Danielle Evans,60023,Standard,Credit card,No,Mouse,4,34,131.92,3,Shipped,,2026-12-03,danielle.evans@correo.test,713-555-0161,Web,
+000476,2026-10-28,Clinton Doyle,44207,Business,Bank transfer,Yes,Laptop,1,844,717.40,15,Delivered,,2026-11-02,clinton.doyle@correo.test,206-555-0141,Web,
+000477,2026-09-12,Brady Gill,65743,Standard,Debit card,Yes,Chair,1,299,293.02,2,Delivered,1,2026-09-21,brady.gill@example.net,604-555-0169,App,Inspect the package on arrival
+000478,2026-01-25,Donna Mccoy,76415,Business,Bank transfer,Yes,Monitor,1,446,379.10,15,Delivered,1,2026-02-04,donna.mccoy@example.net,310-555-0138,Web,
+000479,2025-12-07,Brenda Austin,58987,Standard,Debit card,No,Mouse,3,55,160.05,3,Delivered,5,2025-12-09,brenda.austin@example.net,503-555-0144,App,Inspect the package on arrival
+000480,2026-11-21,Erik Newton,68468,Standard,Cash,No,Mouse,1,21,20.79,1,Pending,,2026-11-28,erik.newton@ejemplo.test,214-555-0143,Web,Leave with the doorman
+000481,2025-12-15,Kaylee Maxwell,72905,Premium,Debit card,Yes,Chair,2,150,264.00,12,Delivered,3,2025-12-18,kaylee.maxwell@example.net,216-555-0113,Phone,Leave with the doorman
+000482,2026-09-18,Dominic Hooper,44527,Standard,Credit card,No,Monitor,4,372,1458.24,2,Delivered,2,2026-09-27,dominic.hooper@example.net,212-555-0169,App,Call before delivery
+000135,2026-07-02,Gary Arias,06855,Premium,Credit card,Yes,Keyboard,6,130,111.80,14,Delivered,4,2026-07-05,gary.arias@correo.test,450-555-0140,App,"Gift wrap, please"
+000484,2026-02-24,Patty Gross,38326,Premium,Credit card,Yes,Mouse,4,30,105.60,12,Delivered,2,2026-03-06,patty.gross@ejemplo.test,416-555-0195,Web,Leave at reception
+000485,2026-11-24,Jamie Webster,70018,Standard,Credit card,No,Mouse,2,59,115.64,2,Shipped,,2026-11-30,jamie.webster@ejemplo.test,201-555-0196,App,Leave with the doorman
+000486,2025-11-27,Mitchell Duncan,14715,Standard,Credit card,No,Keyboard,3,55,156.75,5,Delivered,3,2025-12-06,mitchell.duncan@correo.test,,Web,
+000487,2026-11-23,Daisy Mcintosh,27176,Standard,Debit card,No,Keyboard,3,106,305.28,4,Pending,,2026-12-02,daisy.mcintosh@example.org,213-555-0180,Web,Call before delivery
+000488,2026-11-19,Cesar Costa,33828,Standard,Debit card,No,Laptop,1,954,934.92,2,Shipped,,2026-11-24,cesar.costa@example.org,702-555-0131,Web,Leave with the doorman
+000489,2026-09-17,Kristine Morse,87112,Standard,Debit card,No,Monitor,3,265,779.10,2,Delivered,1,2026-09-20,kristine.morse@example.com,619-555-0152,App,Inspect the package on arrival
+
+000490,2026-07-19,Lawrence Huang,77295,Standard,Credit card,Yes,Keyboard,2,83,162.68,2,Delivered,1,2026-07-27,lawrence.huang@example.com,917-555-0129,App,
+000491,2026-03-01,Jose Le,36690,Standard,Credit card,No,Laptop,2,1384,2657.28,4,Delivered,3,2026-03-03,jose.le@ejemplo.test,808-555-0136,Web,
+000492,2026-08-11,tRACEY gIBSON,11412,Standard,Cash,No,Laptop,2,1015,2009.70,1,Delivered,3,2026-08-21,tracey.gibson@ejemplo.test,617-555-0126,Web,Inspect the package on arrival
+000493,2026-06-29,Leslie Russell,24078,Standard,Credit card,No,Monitor,4,296,1160.32,2,Delivered,5,2026-07-06,leslie.russell@example.net,202-555-0155,Web,
+000494,2026-06-02,Brooke Summers,63426,Standard,Cash,No,Chair,2,65,123.50,5,Delivered,3,2026-06-04,brooke.summers@example.net,504-555-0109,Web,Deliver in the afternoon
+000495,2026-11-23,Chelsey Butler,91272,Premium,Credit card,Yes,Keyboard,2,147,258.72,12,Shipped,,2026-12-02,chelsey.butler@example.net,301-555-0188,App,Leave with the doorman
+000496,2026-06-16,Joe Leon,08675,Standard,Cash,Yes,Laptop,2,1099,2132.06,3,Delivered,3,2026-06-25,joe.leon@example.org,718-555-0104,App,
+000497,2026-10-10,Michelle Brennan,52096,Standard,Credit card,No,Keyboard,1,30,29.40,2,Delivered,1,2026-10-19,michelle.brennan@example.org,778-555-0179,Web,Deliver in the afternoon
+000498,2025-11-30,Justin Garrett,59773,Standard,Cash,Yes,Keyboard,1,72,71.28,1,Delivered,1,2025-12-05,justin.garrett@ejemplo.test,408-555-0104,App,Deliver in the afternoon
+000499,2026-11-16,Alfred Shelton,64299,Premium,Credit card,Yes,Monitor,1,396,344.52,13,Cancelled,,2026-11-18,alfred.shelton@correo.test,450-555-0128,Store,Inspect the package on arrival
+000500,2026-01-13,Nicholas Alvarado,65612,Standard,Cash,No,Keyboard,1,66,62.70,5,Delivered,5,2026-01-17,nicholas.alvarado@ejemplo.test,214-555-0102,App,
+000501,2026-08-13,Kelli Holloway,22121,Premium,Credit card,Yes,Monitor,1,444,377.40,15,Delivered,1,2026-08-18,kelli.holloway@ejemplo.test,303-555-0153,App,
+000502,2026-11-23, Christina Lindsey ,04689,Premium,Credit card,Yes,Chair,2,234,397.80,15,Shipped,,2026-12-01,christina.lindsey@ejemplo.test,305-555-0168,Web,Call before delivery
+000503,2026-03-13,Ricky Chen,25203,Premium,Credit card,Yes,Mouse,3,34,91.80,10,Delivered,3,2026-03-23,ricky.chen@example.net,312-555-0136,Web,Deliver in the afternoon
+000504,2026-05-13,Karla Hughes,65041,Standard,Credit card,Yes,Laptop,1,966,937.02,3,Delivered,1,2026-05-16,karla.hughes@ejemplo.test,617-555-0111,Store,"Gift wrap, please"
+000505,2026-09-27,Kristen Weeks,15403,Standard,Credit card,No,Laptop,2,1480,2812.00,5,Delivered,1,2026-09-29,kristen.weeks@example.com,215-555-0171,Web,Deliver in the afternoon
+000506,2026-03-08,Jimmy Esparza,02086,Standard,Credit card,No,Chair,2,386,748.84,3,Delivered,3,2026-03-17,jimmy.esparza@example.net,514-555-0108,Store,Call before delivery
+000507,2026-02-09,Larry Espinoza,38118,Standard,Credit card,Yes,Chair,2,138,267.72,3,Delivered,4,2026-02-11,larry.espinoza@example.com,310-555-0134,Web,Deliver in the afternoon
+000508,22/11/2026,Robin Bird,93149,Standard,Credit card,Yes,Mouse,1,35,34.65,1,Shipped,,2026-11-28,robin.bird@example.org,310-555-0182,App,
+000509,2026-11-13,Terri Webster,95904,Standard,Debit card,No,Chair,1,72,69.12,4,Delivered,,2026-11-20,terri.webster@example.net,412-555-0193,Web,Leave with the doorman
+
+000510,2026-11-22,Herbert Moss,51996,Standard,Cash,No,Chair,2,191,366.72,4,Shipped,,2026-12-01,herbert.moss@ejemplo.test,303-555-0164,Web,
+000511,2025-11-26,Jesse Downs,94147,Standard,Debit card,No,Monitor,2,286,560.56,2,Delivered,3,2025-12-02,jesse.downs@example.net,905-555-0152,App,Leave at reception
+000512,2026-11-06,Melanie Durham,76083,Standard,Debit card,No,Chair,2,254,502.92,1,Delivered,,2026-11-09,melanie.durham@example.net,602-555-0149,Web,Leave with the doorman
+000513,2026-04-08,Lydia Hensley,00473,Standard,Credit card,No,Keyboard,4,30,114.00,5,Delivered,5,2026-04-11,lydia.hensley@correo.test,408-555-0121,App
+000514,2026-06-08,Adrienne Peterson,26990,Standard,Debit card,Yes,Chair,2,239,468.44,2,Delivered,1,2026-06-14,adrienne.peterson@example.org,213-555-0179,App,
+000515,2026-11-12,Elizabeth Mcguire,55231,Premium,Credit card,Yes,Chair,2,233,400.76,14,Cancelled,,2026-11-15,elizabeth.mcguire@ejemplo.test,313-555-0108,Store,Call before delivery,extra388,extra241
+000516,2026-05-30,Darren Mayo,47420,Premium,Credit card,Yes,Keyboard,1,96,86.40,10,Delivered,2,2026-06-07,darren.mayo@example.com,450-555-0129,App,
+000517,2026-10-10,Tracie Nguyen,25492,Premium,Credit card,Yes,Keyboard,3,136,363.12,11,Delivered,5,2026-10-16,tracie.nguyen@example.net,808-555-0101,Web,
+000518,2025-11-29,Sheryl Fleming,52482,Standard,Cash,No,Mouse,2,11,21.34,3,Delivered,3,2025-12-07,sheryl.fleming@example.org,415-555-0129,Store,Call before delivery
+000519,2026-02-22,Mandy Leblanc,70639,Standard,Debit card,No,Laptop,1,1154,1154.00,0,Delivered,1,2026-03-03,mandy.leblanc@example.net,212-555-0139,App,Inspect the package on arrival
+000520,2026-10-23,Joel Mckee,99609,Standard,Debit card,No,Chair,1,62,61.38,1,Delivered,5,2026-11-01,joel.mckee@example.org,778-555-0112,App,
+000521,2025-12-08,Kristine Patrick,88040,Standard,Debit card,No,Laptop,2,797,1530.24,4,Delivered,3,2025-12-16,kristine.patrick@example.net,215-555-0182,Web,Leave at reception
+000522,2026-02-09,Faith Zavala,65750,Standard,Credit card,No,Monitor,1,429,420.42,2,Delivered,2,2026-02-19,faith.zavala@example.com,503-555-0148,Web
+000523,2026-11-21,Tricia Hinton,99308,Standard,Credit card,Yes,Mouse,4,18,68.40,5,Shipped,,2026-11-27,tricia.hinton@example.org,310-555-0179,Phone,
+000524,2026-07-09,Sara Shah,24514,Standard,Cash,No,Monitor,2,331,648.76,2,Delivered,4,2026-07-16,sara.shah@example.net,212-555-0187,Web,
+000525,2026-09-03,Shelly Livingston,19599,Standard,Cash,No,Keyboard,2,150,294.00,2,Delivered,1,2026-09-11,shelly.livingston@example.org,214-555-0158,Web,Leave at reception
+000526,2026-05-10,Jackson Gross,32848,Standard,Cash,No,Chair,1,123,119.31,3,Delivered,1,2026-05-14,jackson.gross@correo.test,647-555-0110,App,,extra772
+000527,2026-10-17,Norma Fisher,17663,Standard,Cash,No,Keyboard,3,132,392.04,1,Delivered,2,2026-10-27,norma.fisher@example.org,201-555-0117,App,"Gift wrap, please"
+000528,2026-02-04,Cassie Orozco,91226,Standard,Credit card,No,Mouse,3,15,42.75,5,Delivered,5,2026-02-12,cassie.orozco@example.net,,Web,Leave at reception,extra296,extra727
+000529,2026-04-28,Aimee Bass,54082,Standard,Debit card,No,Monitor,3,344,1021.68,1,Delivered,4,2026-05-01,aimee.bass@correo.test,310-555-0160,App,
+000530,2026-11-21,Jared Lambert,01265,Standard,Debit card,No,Keyboard,2,102,204.00,0,Shipped,,2026-11-30,jared.lambert@example.com,217-555-0188,Web,Inspect the package on arrival
+000531,2026-05-12,Brenda Gordon,21022,Standard,Debit card,No,Mouse,4,51,193.80,5,Delivered,3,2026-05-14,brenda.gordon@correo.test,205-555-0107,App,Leave with the doorman
+000532,2026-11-06,Damon Morris,03221,Premium,Debit card,Yes,Keyboard,2,107,192.60,10,Delivered,,2026-11-12,damon.morris@correo.test,205-555-0116,Web,
+000533,2026-07-20,Joe Mccall,07687,Standard,Cash,No,Keyboard,1,46,44.16,4,Delivered,5,2026-07-24,joe.mccall@correo.test,916-555-0183,App,Call before delivery
+000534,2026-02-24,Cassandra Mays,40502,Premium,Credit card,Yes,Keyboard,4,36,129.60,10,Delivered,1,2026-02-26,cassandra.mays@ejemplo.test,512-555-0127,Store,Inspect the package on arrival
+000474,2026-04-15,NATHAN CAREY,70069,Standard,Debit card,No,Keyboard,2,143,280.28,2,Delivered,4,2026-04-21,nathan.carey@example.net,408-555-0114,Store,
+000536,2026-10-01,Paula Mcmahon,13533,Premium,Credit card,Yes,Laptop,1,666,586.08,12,Delivered,5,2026-10-06,paula.mcmahon@example.com,780-555-0132,App,
+000537,2025-12-01,Grant Solomon,01361,Standard,Credit card,No,Chair,1,250,247.50,1,Delivered,1,2025-12-05,grant.solomon@example.org,778-555-0162,Store,Deliver in the afternoon
+000538,2026-10-14,Ralph Leonard,78935,Premium,Credit card,Yes,Monitor,3,366,988.20,10,Delivered,3,2026-10-18,ralph.leonard@example.net,310-555-0101,Web,
+000539,2026-07-25,Thomas Ryan,43723,Standard,Cash,No,Chair,1,295,280.25,5,Delivered,4,2026-08-02,thomas.ryan@ejemplo.test,469-555-0112,Web,Inspect the package on arrival,extra461,extra102
+000540,2026-11-25,Frederick Sampson,08432,Standard,Credit card,Yes,Laptop,1,654,621.30,5,Pending,,2026-11-30,frederick.sampson@example.com,415-555-0149,Web,Leave with the doorman
+000541,2026-10-05,Dave Le,46556,Standard,Debit card,Yes,Chair,1,325,321.75,1,Delivered,4,2026-10-09,dave.le@example.org,205-555-0122,Web,Call before delivery
+000542,2026-09-19,Stanley Lane,09474,Standard,Debit card,No,Mouse,3,53,157.41,1,Delivered,4,2026-09-21,stanley.lane@correo.test,503-555-0146,Store,Leave with the doorman
+000543,2026-11-21,Jody Allison,87763,Standard,Cash,No,Keyboard,1,107,103.79,3,Pending,,2026-11-23,jody.allison@ejemplo.test,303-555-0134,App,Deliver in the afternoon
+000544,2026-11-13,Ricardo Townsend,40400,Standard,Debit card,No,Laptop,2,829,1641.42,1,Delivered,,2026-11-15,ricardo.townsend@example.org,415-555-0161,Web,Call before delivery
+000545,2025-12-09,Pedro Woods,77788,Standard,Credit card,Yes,Laptop,2,1283,2463.36,4,Delivered,5,2025-12-18,pedro.woods@example.org,203-555-0197,Web,
+000546,2026-04-22,Haley Perkins,22831,Standard,Cash,No,Keyboard,3,70,199.50,5,Delivered,1,2026-04-25,haley.perkins@correo.test,206-555-0165,Store,Leave at reception
+000547,2026-08-31,Daisy Nielsen,38100,Standard,Debit card,Yes,Monitor,1,325,325.00,0,Delivered,3,2026-09-08,daisy.nielsen@example.net,450-555-0167,App,
+000548,2026-06-27,Wesley Gross,70292,Premium,Debit card,Yes,Keyboard,2,103,177.16,14,Delivered,4,2026-06-30,wesley.gross@ejemplo.test,612-555-0154,App,Call before delivery
+000549,2026-11-20,Cory Castaneda,72232,Standard,Credit card,No,Monitor,4,357,1413.72,1,Shipped,,2026-11-21,cory.castaneda@example.org,647-555-0136,Web,
+000550,2026-05-14,Corey Reyes,62965,Premium,Credit card,Yes,Chair,2,253,450.34,11,Delivered,1,2026-05-19,corey.reyes@example.com,720-555-0184,Web,
+000551,2026-02-18,Shawna Green,34356,Premium,Credit card,Yes,Monitor,4,224,806.40,10,Delivered,2,2026-02-20,shawna.green@ejemplo.test,602-555-0177,App
+000552,2026-11-21,Jeffrey Anderson,73146,Standard,Credit card,No,Chair,3,93,90.21,3,Shipped,,2026-11-25,jeffrey.anderson@ejemplo.test,617-555-0102,App,
+000553,2026-11-20,Maria Orr,30158,Standard,Credit card,No,Mouse,3,28,81.48,3,Shipped,,2026-11-26,maria.orr@example.com,469-555-0188,Web,Deliver in the afternoon
+000554,2026-05-27,Ronald Glover,36610,Standard,Credit card,No,Keyboard,1,67,64.32,4,Delivered,5,2026-06-06,ronald.glover@example.com,916-555-0114,Web,Leave with the doorman
+000555,2026-10-30,Malik Mercado,63023,Standard,Credit card,No,Laptop,2,1398,2684.16,4,Delivered,,2026-11-06,malik.mercado@example.com,808-555-0103,Web,Leave with the doorman
+000556,2026-11-20,Sheila Daniels,07742,Standard,Credit card,No,Laptop,2,700,1372.00,2,Pending,,2026-11-30,sheila.daniels@example.org,813-555-0154,Web,
+000557,2026-11-25,Aaron Hawkins,89025,Standard,Debit card,No,Laptop,2,1207,2365.72,2,Pending,,2026-11-30,aaron.hawkins@example.org,212-555-0118,Web,Deliver in the afternoon,extra657,extra923
+000558,2026-11-09,Spencer Waters,59497,Premium,Debit card,Yes,Monitor,3,356,939.84,12,Delivered,,2026-11-15,spencer.waters@example.com,216-555-0180,App,
+000559,2026-07-20,Edgar Burgess,41795,Standard,Credit card,No,Keyboard,4,25,99.00,1,Delivered,3,2026-07-25,edgar.burgess@example.com,416-555-0188,Web,
+000560,2026-01-08,Susan Spears,69820,Standard,Cash,No,Monitor,1,421,412.58,2,Delivered,5,2026-01-18,susan.spears@example.net,408-555-0152,Web,Leave with the doorman
+000561,2026-04-04,Ian Parrish,58069,Business,Bank transfer,Yes,Keyboard,2,130,205.40,21,Delivered,5,2026-04-09,ian.parrish@correo.test,720-555-0122,Store,Leave with the doorman
+000562,2026-07-09,Cassidy Mcmahon,12610,Standard,Credit card,Yes,Monitor,2,256,491.52,4,Delivered,3,2026-07-16,cassidy.mcmahon@example.com,212-555-0187,Web,
+000563,2026-08-19,Stephanie Ritter,61147,Premium,Credit card,Yes,Monitor,3,322,840.42,13,Delivered,5,2026-08-28,stephanie.ritter@example.net,205-555-0136,Web,"Gift wrap, please"
+000564,2026-09-01,Evelyn Anderson,27790,Standard,Cash,No,Chair,2,336,665.28,1,Delivered,3,2026-09-10,evelyn.anderson@example.com,702-555-0124,Web,
+000565,2026-10-21,Cory York,30919,Standard,Debit card,No,Monitor,2,315,611.10,3,Delivered,5,2026-10-26,cory.york@example.com,780-555-0111,App,
+000566,2026-02-08,Shannon Atkins,68887,Premium,Credit card,Yes,Laptop,1,835,751.50,10,Delivered,5,2026-02-10,shannon.atkins@example.net,215-555-0146,App,Inspect the package on arrival
+000567,2026-05-23,Pedro Keith,67146,Standard,Credit card,No,Chair,2,322,644.00,0,Delivered,5,2026-05-30,pedro.keith@ejemplo.test,450-555-0134,Web,Inspect the package on arrival
+000568,2026-11-04,Bernard Terrell,59938,Premium,Credit card,Yes,Laptop,2,1231,2141.94,13,Delivered,,2026-11-10,bernard.terrell@ejemplo.test,718-555-0142,App,Inspect the package on arrival
+000569,2026-10-31,Ariel Hendricks,30447,Standard,Cash,No,Chair,2,121,237.16,2,Cancelled,,2026-11-07,ariel.hendricks@example.net,905-555-0109,App,"Gift wrap, please"
+000570,2026-11-08,Sherri Hancock,43398,Standard,Debit card,No,Laptop,1,1153,1106.88,4,Delivered,,2026-11-12,sherri.hancock@ejemplo.test,213-555-0115,Web,Leave at reception
+000571,2026-11-20,Isaiah Giles,07351,Premium,Credit card,Yes,Mouse,4,29,104.40,10,Pending,,2026-11-26,isaiah.giles@example.net,808-555-0193,Store,Leave at reception
+000572,2026-06-02,Betty Gallagher,78004,Premium,Credit card,Yes,Keyboard,1,132,112.20,15,Delivered,1,2026-06-09,betty.gallagher@ejemplo.test,,Web,
+000573,2026-10-30,Robin Nunez,71802,Standard,Debit card,No,Mouse,1,42,41.16,2,Delivered,,2026-11-01,robin.nunez@ejemplo.test,418-555-0167,App,Leave at reception
+000574,2026-08-21,Nathaniel Raymond,73542,Business,Bank transfer,Yes,Chair,3,61,92.72,24,Delivered,4,2026-08-23,nathaniel.raymond@example.org,917-555-0174,Web,
+000575,2026-04-14,Eduardo Doyle,99152,Standard,Cash,No,Laptop,2,628,1218.32,3,Delivered,3,2026-04-20,eduardo.doyle@example.org,612-555-0104,Store,Call before delivery
+000576,2026-10-10,Brooke Cordova,20708,Standard,Debit card,No,Keyboard,4,37,143.56,3,Delivered,4,2026-10-17,brooke.cordova@correo.test,617-555-0122,App,Deliver in the afternoon
+000577,2026-11-22,Lorraine Horton,99214,Standard,Cash,No,Chair,0,268,514.56,4,Shipped,,2026-11-23,lorraine.horton@example.org,647-555-0162,App,Leave with the doorman
+000578,2026-09-21,Wayne Carey,90604,Standard,Credit card,No,Monitor,2,389,778.00,0,Delivered,3,2026-09-25,wayne.carey@example.net,,App,Inspect the package on arrival
+000579,2026-09-23,Barbara Branch,74610,Standard,Credit card,No,Mouse,3,14,42.00,0,Delivered,2,2026-09-25,barbara.branch@example.org,808-555-0131,Web,
+000580,2026-10-27,Erin Hooper,59920,Premium,Credit card,Yes,Laptop,1,624,555.36,11,Cancelled,,2026-10-29,erin.hooper@example.net,312-555-0131,Store,Leave at reception
+000581,2026-07-08,Christine Ellis,05810,Standard,Credit card,No,Laptop,2,727,1381.30,5,Delivered,4,2026-07-11,christine.ellis@example.org,215-555-0124,Store,Leave at reception
+000582,2026-03-02,Mason Rhodes,79289,Premium,Credit card,Yes,Monitor,4,412,1433.76,13,Delivered,5,2026-03-06,mason.rhodes@ejemplo.test,617-555-0147,App,Leave at reception
+000583,2026-09-03,Jamie Gates,48737,Standard,Credit card,Yes,Chair,2,166,318.72,4,Delivered,1,2026-09-07,jamie.gates@example.org,416-555-0156,App,"Gift wrap, please"
+000584,2026-06-06,Alvin Byrd,16947,Standard,Debit card,No,Laptop,1,673,659.54,2,Delivered,5,2026-06-13,alvin.byrd@example.net,215-555-0161,Web,
+000585,2026-02-18,Tyrone Blankenship,93823,Standard,Credit card,No,Keyboard,2,79,150.10,5,Delivered,1,2026-02-23,tyrone.blankenship@correo.test,713-555-0170,Web,"Gift wrap, please"
+000586,2026-11-23,Hector Foster,47511,Standard,Credit card,No,Mouse,3,39,113.49,3,Pending,,2026-11-29,hector.foster@example.org,,Web,"Gift wrap, please"
+000587,2026-05-12,Sara Curtis,74377,Standard,Debit card,No,Monitor,2,241,467.54,3,Delivered,2,2026-05-18,sara.curtis@example.net,216-555-0188,App,
+000588,2026-11-23,Gilbert Moran,78249,Business,Bank transfer,Yes,Chair,2,330,554.40,16,Shipped,,2026-11-29,gilbert.moran@example.com,778-555-0113,Store,Leave at reception
+000589,2026-10-24,Carol Thornton,22983,Premium,Credit card,Yes,Laptop,1,742,630.70,15,Delivered,5,2026-10-30,carol.thornton@example.com,,Web,"Gift wrap, please"
+000590,2026-08-15,Levi Weiss,55286,Standard,Credit card,No,Laptop,1,1274,1235.78,3,Delivered,1,2026-08-25,levi.weiss@example.com,713-555-0154,Web,Leave with the doorman
+000591,2026-03-21,Marissa Stevens,83767,Standard,Credit card,No,Keyboard,4,128,506.88,1,Delivered,2,2026-03-31,marissa.stevens@example.net,613-555-0192,Store,
+000592,2026-02-20,Evelyn Dixon,21346,Standard,Credit card,No,Keyboard,1,101,97.97,3,Delivered,2,2026-02-28,evelyn.dixon@example.org,313-555-0145,Web,Deliver in the afternoon
+000593,2026-11-24,Jacob Riddle,90072,Standard,Debit card,No,Laptop,1,1237,1187.52,4,Pending,,2026-11-25,jacob.riddle@example.net,647-555-0128,Web,
+000594,2026-11-19,Vincent Hutchinson,90645,Standard,Credit card,No,Mouse,1,52,50.44,3,Pending,,2026-11-20,vincent.hutchinson@example.com,780-555-0165,App,Call before delivery
+000595,2026-05-18,Todd Mcknight,14556,Premium,Credit card,Yes,Monitor,4,463,1592.72,14,Delivered,2,2026-05-20,todd.mcknight@ejemplo.test,450-555-0108,Web,Call before delivery
+000596,2026-01-02,Johnathan Jennings,31575,Premium,Credit card,Yes,Monitor,2,324,576.72,11,Delivered,1,2026-01-12,johnathan.jennings@example.org,408-555-0126,Web,
+000597,2026-05-22,Kara Rivera,86157,Standard,Credit card,Yes,Keyboard,3,114,338.58,1,Delivered,2,2026-05-25,kara.rivera@correo.test,214-555-0199,Web,
+000598,2026-09-14,Teresa Taylor,92880,Premium,Credit card,Yes,Laptop,1,1218,1035.30,15,Delivered,5,2026-09-18,teresa.taylor@example.com,303-555-0121,App,"Gift wrap, please"
+000599,2026-02-08,Trevor Hahn,46359,Standard,Debit card,No,Laptop,2,701,1373.96,2,Delivered,1,2026-02-17,trevor.hahn@ejemplo.test,203-555-0175,Store,"Gift wrap, please"
+000600,2026-01-19,Mackenzie Blackwell,85117,Premium,Credit card,Yes,Laptop,2,738,1269.36,14,Delivered,3,2026-01-22,mackenzie.blackwell@example.net,203-555-0181,App,Leave with the doorman
+000601,2026-05-13,Nathan Pacheco,95641,Standard,Debit card,No,Laptop,2,715,1415.70,1,Delivered,4,2026-05-19,nathan.pacheco@example.com,450-555-0174,Web,
+000602,21-03-2026,Sonia Rojas,37988,Standard,Credit card,No,Laptop,1,1418,1361.28,4,Delivered,3,2026-03-25,sonia.rojas@ejemplo.test,415-555-0159,Web,Call before delivery
+000603,2026-08-14,Phyllis Morgan,09312,Business,Bank transfer,Yes,Monitor,2,397,635.20,20,Delivered,3,2026-08-22,phyllis.morgan@example.net,450-555-0145,App,"Gift wrap, please"
+000604,2026-11-20,Morgan Everett,72618,Standard,Credit card,No,Chair,1,90,86.40,4,Shipped,,2026-11-22,morgan.everett@example.com,206-555-0173,App,Call before delivery
+000605,2026-08-10,Tracie Lamb,04846,Standard,Credit card,No,Laptop,2,960,1920.00,0,Delivered,3,2026-08-12,tracie.lamb@example.com,202-555-0167,App,Deliver in the afternoon
+000606,2026-03-25,Damon Massey,59146,Standard,Debit card,No,Chair,1,83,82.17,1,Delivered,2,2026-03-27,damon.massey@example.com,778-555-0190,Web,"Gift wrap, please"
+000607,2026-05-06,Brad Schneider,08795,Standard,Credit card,No,Chair,2,311,597.12,4,Delivered,4,2026-05-09,brad.schneider@example.org,202-555-0102,Web,Leave with the doorman
+000608,2026-10-15,Levi Gross,31150,Standard,Cash,No,Monitor,1,247,244.53,1,Delivered,1,2026-10-21,levi.gross@example.net,602-555-0153,Web,Leave at reception
+000609,2026-10-29,Mckenzie Melton,38980,Standard,Credit card,Yes,Keyboard,1,67,64.32,4,Delivered,,2026-11-04,mckenzie.melton@example.net,303-555-0112,Web,"Gift wrap, please"
+000610,2026-05-15,Gilbert Herrera,38863,Standard,Debit card,No,Mouse,4,11,43.12,2,Delivered,4,2026-05-21,gilbert.herrera@example.com,713-555-0186,App,Inspect the package on arrival
+000611,2026-01-23,Nina Odom,29346,Premium,Credit card,Yes,Chair,2,150,261.00,13,Delivered,4,2026-01-28,nina.odom@ejemplo.test,201-555-0137,Store,Call before delivery
+000612,2026-11-04,Raven Griffin,43706,Premium,Credit card,Yes,Chair,1,157,133.45,15,Cancelled,,2026-11-08,raven.griffin@ejemplo.test,604-555-0114,Web,Deliver in the afternoon
+000613,2026-06-25,Martin Duke,94436,Standard,Cash,Yes,Chair,1,359,348.23,3,Delivered,2,2026-06-30,martin.duke@example.net,778-555-0166,App,Deliver in the afternoon
+000614,2026-02-18,Kurt Petty,01539,Standard,Credit card,No,Chair,2,379,750.42,1,Delivered,2,2026-02-23,kurt.petty@example.com,916-555-0198,Store,
+000615,2026-09-03,Summer Larson,88465,Standard,Cash,No,Chair,2,189,374.22,1,Delivered,1,2026-09-12,summer.larson@correo.test,202-555-0101,Store,"Gift wrap, please"
+000616,2026-06-10,Sara Dickson,80688,Premium,Credit card,Yes,Mouse,2,43,73.10,15,Delivered,2,2026-06-15,sara.dickson@ejemplo.test,203-555-0106,App,Leave with the doorman
+000617,2026-01-23,Rhonda Le,94099,Premium,Credit card,Yes,Monitor,1,252,226.80,10,Delivered,5,2026-01-25,rhonda.le@correo.test,804-555-0125,Web,
+000618,2026-10-28,Shannon Olsen,81735,Standard,Cash,No,Laptop,1,671,650.87,3,Cancelled,,2026-10-30,shannon.olsen@ejemplo.test,502-555-0134,Store,Inspect the package on arrival
+000619,15/10/2026,Phyllis Valentine,67036,Premium,Credit card,Yes,Monitor,1,416,357.76,14,Delivered,1,2026-10-19,phyllis.valentine@ejemplo.test,203-555-0193,App,"Gift wrap, please"
+000620,2026-08-04,Olivia Yates,52416,Standard,Debit card,No,Monitor,1,362,343.90,5,Delivered,4,2026-08-09,olivia.yates@example.net,,App,"Gift wrap, please"
+000621,2026-04-16,Carlos Hancock,14430,Standard,Debit card,No,Laptop,1,730,715.40,2,Delivered,4,2026-04-24,carlos.hancock@ejemplo.test,214-555-0113,Web,Deliver in the afternoon
+000622,2026-11-15,Mathew Pham,09006,Standard,Credit card,No,Keyboard,1,91,86.45,5,Delivered,,2026-11-21,mathew.pham@example.com,780-555-0103,Web,Inspect the package on arrival
+000623,2025-12-11,Carol Casey,35899,Standard,Cash,No,Keyboard,3,71,204.48,4,Delivered,1,2025-12-13,carol.casey@example.com,619-555-0194,App,Leave at reception
+000624,2026-01-24,Toni Perkins,53057,Standard,Credit card,No,Monitor,2,158,312.84,1,Delivered,2,2026-01-31,toni.perkins@example.com,,Web,"Gift wrap, please"
+
+000625,2026-10-29,Haley Sherman,17384,Standard,Debit card,No,Monitor,2,295,572.30,3,Cancelled,,2026-11-04,haley.sherman@example.com
+000626,2026-02-07,Claire Delacruz,69333,Standard,Credit card,No,Keyboard,3,64,192.00,0,Delivered,2,2026-02-14,claire.delacruz@correo.test,404-555-0128,Phone,"Gift wrap, please"
+000627,2026-07-06,Judith Hanna,34104,Premium,Debit card,Yes,Laptop,1,1203,1070.67,11,Delivered,4,2026-07-08,judith.hanna@example.com,416-555-0191,Web,
+000628,2026-11-18,Abigail Benson,24648,Standard,Cash,No,Monitor,2,320,608.00,5,Shipped,,2026-11-27,abigail.benson@correo.test,,Web,"Gift wrap, please"
+000629,2026-11-19,Betty Mueller,29324,Standard,Cash,Yes,Keyboard,2,103,203.94,1,Pending,,2026-11-28,betty.mueller@example.com,203-555-0189,App,Leave with the doorman
+000630,2026-10-27,Stacey Mclean,30482,Standard,Credit card,No,Monitor,2,185,351.50,5,Cancelled,,2026-10-29,stacey.mclean@correo.test,504-555-0116,Web,Deliver in the afternoon
+000631,2026-09-04,Dustin Watts,03861,Standard,Credit card,No,Mouse,2,36,68.40,5,Delivered,4,2026-09-10,dustin.watts@example.com,203-555-0106,Web,Deliver in the afternoon
+000632,2026-01-14,Brandy Wu,23038,Premium,Credit card,Yes,Keyboard,2,80,142.40,11,Delivered,2,2026-01-22,brandy.wu@ejemplo.test,,Web,Call before delivery
+000633,2026-05-22,Gilbert Curry,97115,Standard,Cash,No,Mouse,2,38,75.24,1,Delivered,4,2026-05-30,gilbert.curry@example.org,404-555-0166,App,Call before delivery
+000634,2026-11-21,Emily Harrison,78748,Standard,Cash,No,Keyboard,3,29,86.13,1,Pending,,2026-11-24,emily.harrison@example.com,718-555-0138,Web,Deliver in the afternoon
+000635,01/27/2026,Krystal Moran,94011,Standard,Credit card,Yes,Mouse,3,38,112.86,1,Delivered,4,2026-02-03,krystal.moran@example.net,303-555-0183,Store,Inspect the package on arrival
+000636,2026-04-12,Natalie Gordon,98270,Standard,Cash,No,Mouse,1,25,24.25,3,Delivered,5,2026-04-21,natalie.gordon@example.org,206-555-0198,Web,Leave with the doorman
+000637,2026-04-23,Joann Soto,97111,Premium,Credit card,Yes,Chair,2,399,710.22,11,Delivered,4,2026-05-03,joann.soto@example.net,,Web,
+000638,2026-01-22,Russell Vaughan,62237,Standard,Debit card,No,Monitor,1,470,465.30,1,Delivered,4,2026-01-28,russell.vaughan@example.com,808-555-0161,Web,Leave with the doorman
+000639,2026-09-30,Pam Rosales,06847,Standard,Credit card,No,Laptop,1,1339,1298.83,3,Delivered,1,2026-10-05,pam.rosales@ejemplo.test,408-555-0143,Web,
+000640,2026-08-14,Gabriella Walton,44954,Standard,Cash,Yes,Monitor,1,496,486.08,2,Delivered,4,2026-08-17,gabriella.walton@ejemplo.test,512-555-0189,App,
+000641,2026-10-26,Stephen Fritz,01761,Standard,Cash,No,Mouse,3,46,133.86,3,Delivered,,2026-11-01,stephen.fritz@correo.test,305-555-0189,App,"Gift wrap, please"
+000642,2026-11-05,Bethany Clements,82409,Standard,Cash,Yes,Laptop,2,755,1510.00,0,Delivered,,2026-11-10,bethany.clements@ejemplo.test,415-555-0170,Web,Deliver in the afternoon
+000643,2026-10-27,Vernon Graham,61800,Premium,Credit card,Yes,Keyboard,3,65,167.70,14,Delivered,,2026-11-01,vernon.graham@example.net,804-555-0125,Web,
+000644,2026-01-14,Dustin Matthews,68876,Standard,Credit card,No,Laptop,2,1373,2663.62,3,Delivered,4,2026-01-19,dustin.matthews@example.com,305-555-0114,Web,Call before delivery
+000645,2026-07-19,Colin Stuart,17815,Standard,Debit card,Yes,Laptop,2,734,1453.32,1,Delivered,2,2026-07-29,colin.stuart@example.com,702-555-0127,Web,
+000646,2026-11-18,Gwendolyn Taylor,85461,Standard,Debit card,No,Chair,1,311,307.89,1,Pending,,2026-11-23,gwendolyn.taylor@example.net,404-555-0170,Store,Call before delivery
+
+000647,2026-10-31,Caroline Rojas,03566,Premium,Credit card,Yes,Laptop,2,706,1242.56,12,Delivered,,2026-11-07,caroline.rojas@example.net,450-555-0108,App,Leave at reception,extra919
+000648,2026-09-27,Kathryn Moses,08060,Standard,Cash,No,Laptop,1,1466,1436.68,2,Delivered,1,2026-10-05,kathryn.moses@example.org,212-555-0135,Web,"Gift wrap, please"
+000649,2026-08-13,Vernon Santiago,69811,Standard,Cash,No,Chair,2,293,580.14,1,Delivered,1,2026-08-19,vernon.santiago@correo.test,617-555-0147,Phone,Inspect the package on arrival
+000650,2026-02-16,Brad Levine,51900,Standard,Debit card,No,Mouse,4,55,209.00,5,Delivered,2,2026-02-18,brad.levine@correo.test,602-555-0121,Store,"Gift wrap, please"
+000651,2026-11-24,Alec Bolton,72801,Standard,Debit card,No,Mouse,1,44,43.12,2,Pending,,2026-11-27,alec.bolton@example.com,917-555-0134,Web,Leave with the doorman
+000652,2025-12-14,Summer Silva,13932,Standard,Credit card,No,Laptop,2,1058,2073.68,2,Delivered,2,2025-12-24,summer.silva@example.org,813-555-0148,App,"Gift wrap, please"
+000653,2026-05-03,Claudia Strong,45532,Standard,Credit card,Yes,Monitor,4,280,1086.40,3,Delivered,4,2026-05-10,claudia.strong@example.org,450-555-0166,Web,Inspect the package on arrival
+000654,2026-11-21,Carolyn Castro,12499,Standard,Cash,Yes,Chair,1,145,145.00,0,Shipped,,2026-11-23,carolyn.castro@correo.test,702-555-0187,Web,"Gift wrap, please"
+000655,10-08-2026,Selena Guzman,96223,Standard,Debit card,Yes,Keyboard,3,48,144.00,0,Delivered,2,2026-08-18,selena.guzman@correo.test,720-555-0124,Web,"Gift wrap, please"
+000656,2026-06-16,Elijah Finley,64052,Standard,Debit card,No,Laptop,2,1024,2027.52,1,Delivered,4,2026-06-21,elijah.finley@example.com,301-555-0103,App,Leave at reception
+000657,2026-11-14,Brett Morales,60572,Standard,Debit card,No,Laptop,1,1493,1418.35,5,Delivered,,2026-11-19,brett.morales@example.net,412-555-0186,App,Leave at reception
+000658,2026-04-17,Sarah Baird,74732,Premium,Credit card,Yes,Chair,2,389,669.08,14,Delivered,1,2026-04-19,sarah.baird@example.com,808-555-0108,Web,Deliver in the afternoon
+000659,2025-12-23,Cheyenne Fisher,16888,Standard,Cash,No,Chair,2,395,790.00,0,Delivered,5,2026-01-01,cheyenne.fisher@correo.test,916-555-0148,App,Inspect the package on arrival
+000660,2026-06-03,Tracey Villanueva,34632,Standard,Debit card,Yes,Monitor,4,380,1489.60,2,Delivered,5,2026-06-12,tracey.villanueva@example.org,206-555-0148,Web,
+000661,2026-05-17,Alexandria Williams,28571,Premium,Credit card,Yes,Monitor,3,276,745.20,10,Delivered,3,2026-05-22,alexandria.williams@ejemplo.test,778-555-0130,Web,Leave with the doorman
+000662,2025-12-22,Luis Velasquez,38414,Standard,Cash,No,Laptop,1,629,622.71,1,Delivered,5,2025-12-27,luis.velasquez@example.org
+000663,2026-11-11,Kayla Morton,64390,Premium,Credit card,Yes,Monitor,2,382,657.04,14,Delivered,,2026-11-15,kayla.morton@correo.test,613-555-0141,App,
+000664,2026-01-09,Alexis Harvey,14633,Premium,Credit card,Yes,Keyboard,4,132,454.08,14,Delivered,3,2026-01-12,alexis.harvey@example.org,469-555-0165,Web,Call before delivery,extra623
+000665,2026-11-21,Henry Hobbs,64611,Premium,Debit card,Yes,Chair,2,198,344.52,13,Shipped,,2026-11-22,henry.hobbs@example.org,617-555-0182,App,Leave with the doorman
+000666,2026-09-21,Deborah Macias,08895,Standard,Cash,No,Mouse,4,56,215.04,4,Delivered,4,2026-10-01,deborah.macias@correo.test,216-555-0157,App,Leave at reception
+000667,2026-01-05,Theresa Clements,41793,Standard,Credit card,No,Laptop,2,1348,2588.16,4,Delivered,4,2026-01-09,theresa.clements@example.net,780-555-0139,Web,Leave with the doorman
+000668,05/16/2026,Glen Freeman,67697,Standard,Cash,No,Mouse,1,47,46.06,2,Delivered,3,2026-05-26,glen.freeman@correo.test,813-555-0133,Web,Inspect the package on arrival
+000669,2026-11-20,Gail Cole,69009,Standard,Credit card,No,Monitor,2,260,514.80,1,Pending,,2026-11-24,gail.cole@ejemplo.test,217-555-0185,Web,
+000670,2026-10-30,Gregory Duffy,71247,Premium,Credit card,Yes,Monitor,3,305,777.75,15,Cancelled,,2026-11-03,gregory.duffy@example.com,312-555-0189,App,Inspect the package on arrival
+000671,2026-07-17,Ray Santos,04453,Standard,Debit card,No,Laptop,2,1313,2547.22,3,Delivered,4,2026-07-22,ray.santos@ejemplo.test,314-555-0145,Web,Call before delivery
+000672,2026-04-25,Hector Roy,23868,Standard,Debit card,No,Chair,2,175,346.50,1,Delivered,2,2026-04-29,hector.roy@example.net,613-555-0167,App,
+000673,2026-09-10,Victoria Bryan,95058,Standard,Cash,No,Mouse,4,26,99.84,4,Delivered,2,2026-09-19,victoria.bryan@example.org,217-555-0165,Web,
+000674,2026-09-25,Hannah Barry,29178,Standard,Credit card,No,Laptop,1,1373,1359.27,1,Delivered,4,2026-10-03,hannah.barry@correo.test,808-555-0114,Phone,
+000675,2026-11-24,Gregory Ponce,99714,Standard,Credit card,No,Mouse,3,29,85.26,2,Pending,,2026-11-30,gregory.ponce@example.com,503-555-0140,Web,Call before delivery
+000676,2026-05-18,Chad Delgado,57646,Standard,Cash,Yes,Mouse,3,40,120.00,0,Delivered,1,2026-05-28,chad.delgado@example.org,217-555-0115,Web,
+000677,2026-11-18,Paige Skinner,47635,Business,Bank transfer,Yes,Keyboard,1,24,19.44,19,Pending,,2026-11-20,paige.skinner@example.com,617-555-0175,Phone,Inspect the package on arrival
+000678,2026-11-24,Clayton Madden,00731,Standard,Credit card,No,Keyboard,2,148,290.08,2,Shipped,,2026-11-26,clayton.madden@correo.test,813-555-0161,Web,"Gift wrap, please"
+000679,2026-01-10,Jon Bowen,69246,Standard,Credit card,No,Laptop,2,752,1473.92,2,Delivered,2,2026-01-14,jon.bowen@correo.test,303-555-0146,App,
+000680,2026-04-23,   Sheila Avila   ,65915,Standard,Credit card,No,Chair,1,296,290.08,2,Delivered,2,2026-05-01,sheila.avila@example.org,502-555-0103,App,
+000681,2025-12-16,Phyllis Higgins,48226,Standard,Credit card,Yes,Keyboard,3,103,305.91,1,Delivered,1,2025-12-21,phyllis.higgins@example.com,514-555-0133,App,Leave with the doorman
+000682,2026-10-27,Anne Vargas,91372,Standard,Cash,No,Monitor,3,178,528.66,1,Delivered,,2026-11-03,anne.vargas@example.net,215-555-0171,Web,
+000683,2026-09-07,Arthur Vargas,80437,Premium,Debit card,Yes,Laptop,2,863,1536.14,11,Delivered,3,2026-09-12,arthur.vargas@correo.test,314-555-0100,App,Call before delivery
+000684,2026-01-28,Tristan Humphrey,07063,Standard,Credit card,No,Monitor,1,482,467.54,3,Delivered,3,2026-02-07,tristan.humphrey@ejemplo.test,205-555-0119,Web,Leave with the doorman
+000685,2026-02-26,Ariel Anthony,25585,Premium,Credit card,Yes,Monitor,4,155,539.40,13,Delivered,4,2026-03-05,ariel.anthony@example.org,415-555-0195,App,Call before delivery
+000686,2026-03-19,Kendra Cannon,65037,Standard,Cash,No,Keyboard,4,117,468.00,0,Delivered,5,2026-03-27,kendra.cannon@ejemplo.test,612-555-0132,Web,Leave at reception
+000687,2026-04-10,Amanda Moore,07738,Standard,Debit card,No,Mouse,1,56,56.00,0,Delivered,1,2026-04-13,amanda.moore@correo.test,612-555-0197,Store,Deliver in the afternoon
+000688,2026-07-01,Jodi Morton,27668,Standard,Credit card,No,Monitor,4,129,516.00,0,Delivered,1,2026-07-05,jodi.morton@example.com,504-555-0186,Web,Leave with the doorman
+000689,2026-05-14,Isabella Gillespie,25954,Premium,Credit card,Yes,Mouse,4,45,158.40,12,Delivered,4,2026-05-23,isabella.gillespie@ejemplo.test,905-555-0131,Store,Inspect the package on arrival
+000690,2026-10-21,Yesenia Knight,38644,Standard,Credit card,No,Keyboard,3,51,145.35,5,Delivered,5,2026-10-26,yesenia.knight@ejemplo.test,502-555-0100,Web,"Gift wrap, please"
+000691,2026-06-16,Carly Palmer,87368,Standard,Credit card,No,Laptop,3,1408,1379.84,2,Delivered,1,2026-06-25,carly.palmer@correo.test,647-555-0177,App,"Gift wrap, please"
+000692,2026-11-21,Summer Adkins,35861,Premium,Credit card,Yes,Keyboard,3,61,155.55,15,Shipped,,2026-11-28,summer.adkins@ejemplo.test,,Web,Leave at reception
+000693,2026-11-20,Dale Good,58999,Premium,Credit card,Yes,Mouse,1,33,29.37,11,Pending,,2026-11-21,dale.good@correo.test,217-555-0101,App,Leave at reception
+000694,2026-10-17,Krystal Bowen,21291,Standard,Credit card,No,Chair,1,274,263.04,4,Delivered,1,2026-10-21,krystal.bowen@correo.test,416-555-0156,Web,Leave at reception
+000695,2026-09-13,Jeff Torres,75713,Business,Bank transfer,Yes,Chair,1,184,149.04,19,Delivered,2,2026-09-16,jeff.torres@example.net,917-555-0168,Web,Deliver in the afternoon
+000696,2026-01-07,Shannon Boyd,99523,Premium,Debit card,Yes,Laptop,1,1098,944.28,14,Delivered,1,2026-01-17,shannon.boyd@ejemplo.test,,Web,
+000697,2026-11-25,Hannah Ritter,31965,Standard,Debit card,No,Monitor,1,164,157.44,4,Shipped,,2026-12-02,hannah.ritter@example.com,702-555-0119,App,Leave at reception,extra356
+000698,2026-04-25,Christopher Velasquez,99224,Standard,Credit card,No,Chair,2,345,655.50,5,Delivered,2,2026-04-30,christopher.velasquez@ejemplo.test,,Store,Leave at reception
+000699,2026-06-09,Marco Ware,47204,Standard,Credit card,No,Keyboard,4,22,88.00,0,Delivered,5,2026-06-14,marco.ware@example.com,702-555-0185,Web,
+000700,2026-03-02,Eileen Clark,98997,Business,Bank transfer,Yes,Chair,1,320,246.40,23,Delivered,5,2026-03-04,eileen.clark@example.com,313-555-0127,Web,
+000701,2026-11-22,Shawn Gates,17903,Premium,Credit card,Yes,Mouse,4,37,133.20,10,Shipped,,2026-11-28,shawn.gates@example.com,713-555-0192,Web,Leave at reception
+000702,2026-05-29,Patty Fry,90480,Standard,Cash,No,Laptop,2,1356,2576.40,5,Delivered,3,2026-06-02,patty.fry@ejemplo.test,404-555-0111,Web,"Gift wrap, please"
+000703,2026-04-29,Gary Lozano,92274,Standard,Cash,Yes,Laptop,1,755,747.45,1,Delivered,3,2026-05-02,gary.lozano@example.org,,Web,Deliver in the afternoon
+000704,2026-10-30,Roger Dillon,10081,Standard,Credit card,No,Monitor,3,227,674.19,1,Cancelled,,2026-11-03,roger.dillon@example.net,503-555-0132,App,
+000705,2026-08-29,Frederick Cannon,60279,Premium,Credit card,Yes,Monitor,3,165,435.60,12,Delivered,2,2026-09-05,frederick.cannon@example.com,813-555-0154,Store,
+000706,2026-11-07,Laura Cameron,15228,Standard,Cash,No,Laptop,1,1039,987.05,5,Cancelled,,2026-11-11,laura.cameron@example.net,415-555-0155,Web,Leave with the doorman
+000707,2026-08-27,Arthur Burns,38725,Premium,Credit card,Yes,Monitor,4,483,1700.16,12,Delivered,2,2026-09-04,arthur.burns@example.net,808-555-0155,Web,Leave with the doorman
+000708,2026-11-05,Monica Campos,98134,Premium,Credit card,Yes,Monitor,1,289,245.65,15,Delivered,,2026-11-09,monica.campos@ejemplo.test,512-555-0122,Web,Deliver in the afternoon
+000709,2026-08-04,Suzanne Day,86436,Standard,Cash,No,Monitor,4,266,1064.00,0,Delivered,1,2026-08-06,suzanne.day@correo.test,408-555-0192,Store,
+000710,2026-11-18,Katie Roy,46895,Standard,Credit card,No,Keyboard,1,90,90.00,0,Shipped,,2026-11-19,katie.roy@correo.test,502-555-0126,App,Call before delivery
+000711,2026-05-10,Ralph Benitez,33055,Standard,Credit card,No,Laptop,2,930,1767.00,5,Delivered,1,2026-05-19,ralph.benitez@correo.test,404-555-0144,App,Inspect the package on arrival
+000712,2026-09-13,Carla Lucas,71953,Standard,Debit card,No,Keyboard,3,41,120.54,2,Delivered,2,2026-09-19,carla.lucas@example.net,602-555-0140,App,Leave at reception
+000713,2025-12-25,Raven Sexton,77325,Standard,Debit card,No,Mouse,2,41,81.18,1,Delivered,3,2026-01-03,raven.sexton@ejemplo.test,201-555-0122,Phone,
+000714,2026-11-08,Gloria Wilkins,39718,Premium,Credit card,Yes,Chair,1,116,99.76,14,Delivered,,2026-11-13,gloria.wilkins@example.net,713-555-0150,Store,Call before delivery
+000715,2026-04-27,Candace Barajas,69363,Standard,Credit card,No,Monitor,2,202,387.84,4,Delivered,2,2026-05-06,candace.barajas@ejemplo.test,514-555-0134,Web,Inspect the package on arrival
+000716,2026-09-16,Tyler Palmer,82868,Standard,Debit card,No,Chair,2,371,712.32,4,Delivered,5,2026-09-26,tyler.palmer@ejemplo.test,214-555-0137,App,
+000307,2026-10-22,Parker Trujillo,92809,Standard,Credit card,No,Chair,1,301,288.96,4,Delivered,2,2026-10-26,parker.trujillo@example.com,404-555-0153,Web,Leave with the doorman
+000718,2026-04-21,Jane Gay,43820,Standard,Credit card,No,Monitor,2,170,326.40,4,Delivered,2,2026-04-29,jane.gay@example.org,718-555-0177,Web,Leave at reception
+000719,2026-01-05,Nina Hunt,97478,Premium,Credit card,Yes,Mouse,2,50,90.00,10,Delivered,5,2026-01-14,nina.hunt@correo.test,,Web,Inspect the package on arrival
+000720,2026-11-17,Terrence Gay,10657,Standard,Debit card,No,Monitor,4,239,927.32,3,Delivered,,2026-11-22,terrence.gay@ejemplo.test,212-555-0113,Store,Deliver in the afternoon
+000721,2026-07-31,Alan Gross,15688,Standard,Credit card,No,Laptop,1,1498,1498.00,0,Delivered,4,2026-08-05,alan.gross@example.com,813-555-0156,Phone,
+000722,2026-03-30,Carly Baldwin,75187,Premium,Credit card,Yes,Chair,2,220,391.60,11,Delivered,1,2026-04-08,carly.baldwin@example.org,702-555-0117,Web,Call before delivery
+000723,2026-05-30,Fred Navarro,83073,Standard,Cash,No,Mouse,1,59,57.23,3,Delivered,5,2026-06-08,fred.navarro@example.com,416-555-0158,Web,Inspect the package on arrival
+
+000724,2026-03-23,Alison Shepard,94327,Standard,Credit card,No,Chair,1,231,228.69,1,Delivered,2,2026-03-30,alison.shepard@example.org,303-555-0186,App,
+000725,2026-05-31,Drew Barnett,09553,Standard,Cash,No,Chair,2,299,580.06,3,Delivered,1,2026-06-04,drew.barnett@example.org,502-555-0163,Web,
+000726,2026-11-04,Linda Wilson,87346,Premium,Credit card,Yes,Laptop,2,1278,2223.72,13,Delivered,,2026-11-06,linda.wilson@example.net,450-555-0104,Web,Inspect the package on arrival
+000727,2026-02-22,Kayla Yang,39305,Premium,Credit card,Yes,Mouse,4,39,137.28,12,Delivered,2,2026-02-26,kayla.yang@correo.test,408-555-0195,App,Call before delivery
+000728,2026-11-24,Holly Shea,93673,Premium,Debit card,Yes,Keyboard,2,135,229.50,15,Shipped,,2026-12-02,holly.shea@example.net,612-555-0115,Web,
+000729,2026-04-13,Ricky Griffith,36488,Standard,Cash,No,Keyboard,4,143,549.12,4,Delivered,4,2026-04-15,ricky.griffith@example.com,720-555-0146,Web,"Gift wrap, please"
+000730,2026-06-27,Clarence Goodman,30948,Standard,Debit card,No,Keyboard,4,46,174.80,5,Delivered,1,2026-07-01,clarence.goodman@example.com,408-555-0150,Web,Leave with the doorman
+000731,2026-07-26,Angie Hinton,19913,Standard,Debit card,No,Keyboard,4,72,279.36,3,Delivered,1,2026-07-31,angie.hinton@example.com,214-555-0193,Store,Leave with the doorman
+000732,2025-12-12,Deborah Carrillo,32413,Premium,Credit card,Yes,Laptop,1,1360,1183.20,13,Delivered,4,2025-12-22,deborah.carrillo@example.net,310-555-0165,App,Leave with the doorman
+000733,2026-01-24,Kevin Wade,67332,Business,Bank transfer,Yes,Chair,1,121,98.01,19,Delivered,1,2026-01-30,kevin.wade@example.net,201-555-0174,Web,Deliver in the afternoon
+000734,2026-11-08,Dana Haas,00331,Premium,Credit card,Yes,Chair,1,230,200.10,13,Cancelled,,2026-11-13,dana.haas@example.org,613-555-0151,App,Call before delivery
+000735,2026-08-14,Haley Suarez,51283,Business,Bank transfer,Yes,Laptop,1,1483,1112.25,25,Delivered,2,2026-08-18,haley.suarez@example.com,469-555-0151,Web,Inspect the package on arrival
+000736,2026-04-29,Jeanne Hoffman,33978,Premium,Credit card,Yes,Chair,1,228,196.08,14,Delivered,4,2026-05-05,jeanne.hoffman@ejemplo.test,702-555-0113,Store,Call before delivery
+000737,2026-06-30,Dennis Larsen,54680,Premium,Credit card,Yes,Mouse,2,58,103.24,11,Delivered,4,2026-07-08,dennis.larsen@example.org,613-555-0169,Phone,Call before delivery
+000738,2026-10-29,Gene Winters,02688,Standard,Cash,No,Laptop,1,1460,1416.20,3,Delivered,,2026-11-04,gene.winters@ejemplo.test,718-555-0163,Web,
+000739,2026-11-03,Allen Lara,54336,Premium,Credit card,Yes,Mouse,4,39,140.40,10,Delivered,,2026-11-07,allen.lara@correo.test,503-555-0147,App,
+000740,2026-11-01,Selena Andrews,69172,Standard,Debit card,No,Keyboard,2,66,132.00,0,Delivered,,2026-11-04,selena.andrews@example.com,917-555-0181,Store,Leave at reception
+000741,2026-11-16,Allen Foley,21119,Standard,Credit card,No,Chair,1,112,108.64,3,Cancelled,,2026-11-20,allen.foley@example.com,916-555-0169,App,Leave with the doorman
+000742,2026-11-18,Adrian Duncan,47417,Standard,Credit card,No,Monitor,2,249,473.10,5,Pending,,2026-11-26,adrian.duncan@example.org,,App,Leave at reception
+000743,2026-11-17,Ross Cruz,74169,Standard,Credit card,No,Laptop,2,639,1214.10,5,Delivered,,2026-11-21,ross.cruz@ejemplo.test,905-555-0176,App,Leave at reception
+
+000744,2026-11-22,Gregory Norris,64565,Premium,Credit card,Yes,Keyboard,1,140,126.00,10,Shipped,,2026-12-01,gregory.norris@example.org,808-555-0174,Phone,"Gift wrap, please"
+000745,2026-04-21,Megan Dougherty,75215,Standard,Debit card,Yes,Laptop,1,1186,1150.42,3,Delivered,5,2026-05-01,megan.dougherty@example.com,303-555-0122,Web,"Gift wrap, please"
+000746,2026-11-24,Joel Bond,51248,Standard,Credit card,No,Chair,1,348,334.08,4,Shipped,,2026-11-26,joel.bond@example.net,404-555-0136,Store,
+000747,2026-02-24,Robyn Camacho,47529,Standard,Credit card,No,Mouse,2,34,67.32,1,Delivered,5,2026-02-26,robyn.camacho@correo.test,203-555-0193,Store,
+000748,2026-04-21,Claire Bolton,73801,Standard,Debit card,Yes,Monitor,4,220,871.20,1,Delivered,2,2026-05-01,claire.bolton@example.org,313-555-0122,App,"Gift wrap, please"
+000749,2026-11-24,Jasmine Holt,19284,Premium,Debit card,Yes,Monitor,4,210,714.00,15,Pending,,2026-11-26,jasmine.holt@ejemplo.test,702-555-0160,Store,Inspect the package on arrival
+000750,2026-06-28,Jon Macdonald,09441,Standard,Credit card,No,Mouse,3,45,135.00,0,Delivered,3,2026-07-08,jon.macdonald@example.com,602-555-0128,Store,Deliver in the afternoon
+000751,2025-12-12,Autumn Frye,29293,Standard,Cash,Yes,Chair,1,351,333.45,5,Delivered,1,2025-12-22,autumn.frye@ejemplo.test,313-555-0125,Web,Deliver in the afternoon
+000752,2026-11-16,Stephanie Richard,20174,Standard,Cash,No,Mouse,3,52,149.76,4,Delivered,,2026-11-18,stephanie.richard@ejemplo.test,617-555-0122,App,
+000753,2026-09-21,Tammie Cook,30881,Business,Bank transfer,Yes,Monitor,1,380,292.60,23,Delivered,4,2026-09-28,tammie.cook@ejemplo.test,,Web,"Gift wrap, please"
+000754,2026-02-11,Darius Nash,06497,Premium,Debit card,Yes,Chair,2,111,193.14,13,Delivered,3,2026-02-20,darius.nash@ejemplo.test,778-555-0147,Web,Deliver in the afternoon
+000755,2026-01-10,Henry Klein,03222,Premium,Debit card,Yes,Laptop,2,1093,1879.96,14,Delivered,2,2026-01-20,henry.klein@ejemplo.test,,Web,Deliver in the afternoon
+000756,2026-11-15,Jaime Frost,67244,Standard,Credit card,No,Laptop,1,1184,1136.64,4,Delivered,,2026-11-17,jaime.frost@example.net,602-555-0156,Web,Call before delivery
+000757,2026-09-11,Kurt Levy,90704,Standard,Cash,No,Laptop,2,607,1165.44,4,Delivered,5,2026-09-18,kurt.levy@example.org,305-555-0169,App,"Gift wrap, please"
+000758,2026-06-16,Kayla Alvarez,72540,Standard,Cash,No,Monitor,2,445,881.10,1,Delivered,1,2026-06-26,kayla.alvarez@example.org,216-555-0138,Web,Inspect the package on arrival
+000759,2026-09-24,Tamara Barber,73898,Standard,Credit card,No,Mouse,2,27,51.84,4,Delivered,5,2026-09-28,tamara.barber@ejemplo.test,702-555-0166,Web,"Gift wrap, please"
+000760,2026-05-03,Barbara Little,71546,Premium,Credit card,Yes,Laptop,1,1355,1151.75,15,Delivered,5,2026-05-13,barbara.little@ejemplo.test,415-555-0114,App,"Gift wrap, please"
+000761,2026-06-05,Felicia Burnett,28030,Business,Bank transfer,Yes,Monitor,1,445,347.10,22,Delivered,3,2026-06-11,felicia.burnett@ejemplo.test,216-555-0112,App,Leave with the doorman
+000762,2026-11-10,Teresa Hansen,01496,Standard,Credit card,Yes,Mouse,3,37,109.89,1,Delivered,,2026-11-12,teresa.hansen@example.com,415-555-0167,Web,Deliver in the afternoon
+000619,15/10/2026,Phyllis Valentine,67036,Premium,Credit card,Yes,Monitor,1,416,357.76,14,Delivered,1,2026-10-19,phyllis.valentine@ejemplo.test,203-555-0193,App,"Gift wrap, please"
+000764,2026-07-03,Ross Pruitt,35786,Standard,Debit card,Yes,Laptop,1,1421,1406.79,1,Delivered,2,2026-07-11,ross.pruitt@ejemplo.test,512-555-0123,App,
+000765,2026-01-18,Mario Campbell,94265,Premium,Credit card,Yes,Laptop,1,611,543.79,11,Delivered,2,2026-01-28,mario.campbell@example.net,613-555-0169,Web,
+000766,2026-11-20,Miguel Fox,24190,Premium,Credit card,Yes,Laptop,2,1099,1956.22,11,Shipped,,2026-11-28,miguel.fox@example.net,613-555-0131,App,Deliver in the afternoon
+000767,2025-12-23,Bobby Knight,02744,Standard,Debit card,No,Chair,1,214,205.44,4,Delivered,4,2025-12-27,bobby.knight@example.net,503-555-0192,Web,Deliver in the afternoon
+000768,2026-07-20,Karina Gibbs,90249,Standard,Credit card,No,Mouse,2,17,32.30,5,Delivered,2,2026-07-27,karina.gibbs@correo.test,808-555-0179,Web,Leave at reception
+000769,2026-11-25,Jaime Skinner,55302,Standard,Credit card,No,Chair,1,210,205.80,2,Pending,,2026-11-29,jaime.skinner@example.net,808-555-0125,Web,"Gift wrap, please",extra618,extra100
+000770,2026-06-29,Cassidy Sparks,26542,Standard,Cash,No,Laptop,1,671,637.45,5,Delivered,4,2026-07-03,cassidy.sparks@correo.test,201-555-0188,App,
+000771,2026-01-13,Darin Bush,94753,Standard,Credit card,Yes,Chair,2,378,725.76,4,Delivered,1,2026-01-17,darin.bush@ejemplo.test,504-555-0121,Web,Leave at reception
+000772,2025-12-15,Cassidy Padilla,43751,Standard,Credit card,No,Laptop,1,1277,1251.46,2,Delivered,5,2025-12-23,cassidy.padilla@correo.test,305-555-0109,App,Deliver in the afternoon
+000773,2026-10-28,Ashley Salazar,48534,Business,Bank transfer,Yes,Keyboard,2,86,139.32,19,Delivered,,2026-11-01,ashley.salazar@example.net,778-555-0136,App,Leave at reception
+000774,2026-11-18,Alex Zavala,60241,Premium,Credit card,Yes,Keyboard,4,61,207.40,15,Shipped,,2026-11-28,alex.zavala@example.org,612-555-0166,Web,Leave at reception
+000775,2025-11-27,Aimee Park,55852,Standard,Cash,Yes,Mouse,1,53,51.41,3,Delivered,3,2025-12-02,aimee.park@example.org,604-555-0186,Web,
+000776,2026-04-09,Joshua Warren,50072,Standard,Debit card,No,Keyboard,4,82,321.44,2,Delivered,5,2026-04-12,joshua.warren@example.com,202-555-0127,App,"Gift wrap, please"
+000777,2026-08-14,Hayden Dyer,11731,Standard,Credit card,No,Mouse,3,18,53.46,1,Delivered,5,2026-08-22,hayden.dyer@ejemplo.test,612-555-0176,Store,Leave at reception
+000778,2026-11-18,Jamie Conley,51682,Standard,Credit card,No,Monitor,2,296,574.24,3,Shipped,,2026-11-27,jamie.conley@example.com,,Web,Leave with the doorman
+000779,2026-01-02,James Hurst,81843,Standard,Cash,No,Laptop,1,1347,1279.65,5,Delivered,1,2026-01-11,james.hurst@example.com,917-555-0161,App,
+000780,2026-09-14,Isaac Avila,29514,Standard,Debit card,No,Monitor,3,412,1223.64,1,Delivered,1,2026-09-18,isaac.avila@example.com,217-555-0171,Web,Call before delivery
+000781,2026-01-18,Mary Gaines,01266,Standard,Credit card,No,Chair,2,147,279.30,5,Delivered,3,2026-01-28,mary.gaines@example.net,404-555-0198,Web,Leave with the doorman
+000782,2025-12-01,Erik Ortega,94934,Standard,Credit card,No,Laptop,1,1308,1255.68,4,Delivered,1,2025-12-03,erik.ortega@ejemplo.test,217-555-0191,App,"Gift wrap, please"
+000783,2026-05-21,Helen Ewing,39900,Premium,Credit card,Yes,Keyboard,3,86,221.88,14,Delivered,2,2026-05-29,helen.ewing@example.org,201-555-0175,App,
+000784,2026-11-08,Belinda Holder,97329,Premium,Credit card,Yes,Laptop,1,861,774.90,10,Delivered,,2026-11-14,belinda.holder@example.com,647-555-0184,Phone,
+000785,2026-11-13,Greg Humphrey,61688,Standard,Credit card,Yes,Keyboard,3,120,342.00,5,Delivered,,2026-11-20,greg.humphrey@example.net,206-555-0139,App,
+000786,2026-04-11, Kyle Sanford,45298,Premium,Credit card,Yes,Mouse,4,58,206.48,11,Delivered,2,2026-04-20,kyle.sanford@correo.test,804-555-0160,Web,"Gift wrap, please"
+000787,2026-09-21,Reginald Rosales,46023,Standard,Credit card,No,Laptop,2,1275,2448.00,4,Delivered,3,2026-09-29,reginald.rosales@example.net,720-555-0126,Web,
+000788,2026-02-17,Alexis Eaton,42330,Standard,Credit card,No,Keyboard,1,136,133.28,2,Delivered,4,2026-02-24,alexis.eaton@correo.test,214-555-0113,Web,
+000789,2026-08-22,Amanda Roach,83854,Standard,Credit card,No,Monitor,4,407,1611.72,1,Delivered,3,2026-08-28,amanda.roach@example.com,216-555-0144,App,Leave at reception
+000790,2026-10-07,Whitney Mooney,57819,Standard,Cash,Yes,Mouse,2,30,58.80,2,Delivered,4,2026-10-09,whitney.mooney@example.org,917-555-0185,App,"Gift wrap, please"
+000791,2026-06-07,Angel Sanford,58086,Premium,Credit card,Yes,Monitor,3,451,1204.17,11,Delivered,2,2026-06-17,angel.sanford@example.org,217-555-0167,App,Leave with the doorman
+000792,2026-01-22,Mark Terry,03069,Business,Bank transfer,Yes,Mouse,3,56,132.72,21,Delivered,5,2026-01-26,mark.terry@example.org,502-555-0172,App,
+000793,2026-04-30,Levi Wood,04367,Business,Bank transfer,Yes,Monitor,2,329,493.50,25,Delivered,1,2026-05-02,levi.wood@example.org,502-555-0176,App,
+000794,2026-04-30,Beth Holmes,81085,Standard,Cash,No,Mouse,2,44,86.24,2,Delivered,4,2026-05-03,beth.holmes@example.net,917-555-0107,Web,Leave with the doorman
+000795,2026-06-11,Ariana Buck,44890,Premium,Credit card,Yes,Monitor,3,313,826.32,12,Delivered,3,2026-06-20,ariana.buck@ejemplo.test,404-555-0196,Web,Leave with the doorman
+000796,2026-09-09,Yvette Hendrix,63280,Standard,Debit card,No,Mouse,2,37,73.26,1,Delivered,3,2026-09-15,yvette.hendrix@ejemplo.test,604-555-0121,Store,
+000797,2026-02-28,Joy Nichols,43380,Standard,Debit card,No,Mouse,1,15,14.40,4,Delivered,2,2026-03-08,joy.nichols@correo.test,778-555-0186,Web,Deliver in the afternoon
+000798,2026-03-28,Emily Dodson,68383,Standard,Credit card,Yes,Keyboard,1,38,36.86,3,Delivered,5,2026-04-06,emily.dodson@example.net,313-555-0116,Web,Inspect the package on arrival
+000799,2026-03-26,Cole Boyd,62499,Standard,Credit card,No,Mouse,1,19,18.81,1,Delivered,1,2026-04-01,cole.boyd@example.org,450-555-0109,App,
+000800,2026-11-17,Katrina Patton,42866,Premium,Credit card,Yes,Mouse,3,34,86.70,15,Cancelled,,2026-11-20,katrina.patton@example.org,303-555-0104,Web,Leave at reception
+000801,2026-07-14,Dustin Patrick,74235,Business,Bank transfer,Yes,Mouse,2,28,44.80,20,Delivered,5,2026-07-20,dustin.patrick@ejemplo.test,305-555-0158,Web,Call before delivery
+000802,2026-02-05,Kenneth Hobbs,94279,Standard,Cash,Yes,Laptop,1,1468,1409.28,4,Delivered,5,2026-02-13,kenneth.hobbs@example.net,201-555-0141,Store,Inspect the package on arrival
+000803,2026-06-27,Anita Gay,56341,Standard,Credit card,No,Keyboard,3,33,95.04,4,Delivered,2,2026-07-02,anita.gay@example.net,617-555-0165,Phone,Deliver in the afternoon
+000804,2026-11-25,Sherry Mcintyre,74061,Premium,Credit card,Yes,Keyboard,1,51,44.37,13,Pending,,2026-11-26,sherry.mcintyre@example.net,203-555-0165,Web,Deliver in the afternoon
+000805,2026-10-31,Andres Jarvis,40634,Standard,Cash,No,Keyboard,2,25,49.00,2,Delivered,,2026-11-03,andres.jarvis@example.com,216-555-0150,App,
+000806,2026-06-07,Melissa Gomez,70369,Standard,Debit card,No,Laptop,1,1443,1370.85,5,Delivered,1,2026-06-14,melissa.gomez@ejemplo.test,469-555-0196,App,
+000740,2026-11-01,Selena Andrews,69172,Standard,Debit card,No,Keyboard,2,66,132.00,0,Delivered,,2026-11-04,selena.andrews@example.com,917-555-0181,Store,Leave at reception
+000808,2026-05-13,Dean Kane,22879,Standard,Cash,No,Monitor,3,300,882.00,2,Delivered,1,2026-05-22,dean.kane@ejemplo.test,312-555-0193,Store,Leave with the doorman
+000809,2026-07-10,Tracey Kaufman,34106,Premium,Debit card,Yes,Monitor,2,451,811.80,10,Delivered,2,2026-07-14,tracey.kaufman@example.net,416-555-0106,Web,"Gift wrap, please"
+000810,2026-09-14,Sonya Solis,98081,Standard,Cash,No,Chair,1,146,141.62,3,Delivered,2,2026-09-16,sonya.solis@correo.test,418-555-0182,App,Call before delivery
+000811,2026-06-13,Nicolas Montes,29075,Standard,Cash,Yes,Keyboard,3,132,396.00,0,Delivered,2,2026-06-18,nicolas.montes@correo.test,202-555-0168,Web,"Gift wrap, please"
+000812,2026-05-19,Howard Carpenter,99934,Standard,Credit card,No,Mouse,2,39,74.10,5,Delivered,3,2026-05-28,howard.carpenter@example.org,778-555-0147,Web,Leave at reception
+000813,2026-11-24,Austin Barajas,82485,Standard,Credit card,No,Mouse,-1,33,132.00,0,Shipped,,2026-11-27,austin.barajas@example.com,917-555-0191,Web,Call before delivery
+000814,2025-12-16,Alvin Shaw,34837,Standard,Debit card,No,Chair,2,337,647.04,4,Delivered,5,2025-12-22,alvin.shaw@example.org,512-555-0167,App,Leave with the doorman
+000815,2026-03-17,Lisa Rivers,46062,Standard,Credit card,No,Chair,1,285,285.00,0,Delivered,2,2026-03-20,lisa.rivers@example.net,905-555-0156,Web,Leave with the doorman
+000816,2026-08-14,Jonathan Kemp,38534,Standard,Debit card,Yes,Keyboard,3,137,398.67,3,Delivered,2,2026-08-20,jonathan.kemp@example.org,780-555-0112,Web,
+000817,2026-05-21,Matthew Mccall,23113,Standard,Cash,No,Chair,2,395,766.30,3,Delivered,2,2026-05-28,matthew.mccall@correo.test,408-555-0141,Store,"Gift wrap, please"
+000818,2026-05-31,Derek Vasquez,70368,Standard,Cash,No,Chair,1,100,96.00,4,Delivered,5,2026-06-03,derek.vasquez@example.org,512-555-0110,App,Call before delivery
+000819,2026-05-27,Tabitha Stone,01442,Standard,Credit card,No,Laptop,1,775,736.25,5,Delivered,3,2026-06-02,tabitha.stone@example.com,512-555-0171,App,Inspect the package on arrival
+000820,2026-11-06,Destiny Mccullough,36540,Standard,Credit card,No,Monitor,2,450,855.00,5,Cancelled,,2026-11-13,destiny.mccullough@example.com,503-555-0182,App,
+000821,2026-05-02,Andres Terry,38182,Standard,Debit card,No,Laptop,1,780,780.00,0,Delivered,4,2026-05-04,andres.terry@example.org,804-555-0157,Store,Call before delivery
+000822,2026-03-10,Mark Downs,48118,Standard,Credit card,No,Laptop,1,1279,1279.00,0,Delivered,2,2026-03-15,mark.downs@example.org,808-555-0131,App,Call before delivery
+000823,2026-04-06,Harry Anthony,95579,Standard,Cash,Yes,Monitor,4,120,470.40,2,Delivered,3,2026-04-12,harry.anthony@ejemplo.test,602-555-0187,Store,Call before delivery
+000824,2026-01-09,Hayley Henry,78137,Standard,Cash,Yes,Mouse,4,24,92.16,4,Delivered,4,2026-01-15,hayley.henry@example.net,780-555-0106,App,Inspect the package on arrival
+000825,2026-08-11,Brady Clayton,94338,Standard,Credit card,No,Laptop,1,902,865.92,4,Delivered,3,2026-08-17,brady.clayton@correo.test,502-555-0143,Web,
+000826,2026-10-17,Devon Webster,79975,Standard,Credit card,No,Chair,1,247,234.65,5,Delivered,3,2026-10-19,devon.webster@example.net,604-555-0166,App,Leave with the doorman
+000827,08/09/2026,Tracy Brown,95460,Standard,Debit card,No,Laptop,2,1240,2430.40,2,Delivered,1,2026-09-12,tracy.brown@example.org,,App,Inspect the package on arrival
+000828,2026-07-01,Ronald Reilly,27050,Standard,Debit card,No,Keyboard,4,32,122.88,4,Delivered,2,2026-07-09,ronald.reilly@ejemplo.test,778-555-0134,App,Deliver in the afternoon
+000829,2026-03-16,Jose Nelson,85660,Standard,Credit card,No,Mouse,2,45,89.10,1,Delivered,3,2026-03-23,jose.nelson@example.org,216-555-0133,App,
+000830,2026-01-28,Mason Peters,75987,Premium,Debit card,Yes,Keyboard,2,85,151.30,11,Delivered,5,2026-01-31,mason.peters@example.com,917-555-0115,Web,
+000831,2026-01-18,Ariel Pace,95768,Business,Bank transfer,Yes,Keyboard,3,32,72.96,24,Delivered,4,2026-01-26,ariel.pace@correo.test,416-555-0111,Store,Deliver in the afternoon
+000832,2026-07-06,Theresa Lawrence,73078,Business,Bank transfer,Yes,Laptop,2,1133,1903.44,16,Delivered,3,2026-07-12,theresa.lawrence@example.net,214-555-0136,Web,"Gift wrap, please"
+000833,2026-11-24,Penny Conley,10275,Standard,Debit card,Yes,Mouse,2,48,96.00,0,Pending,,2026-12-03,penny.conley@example.com,310-555-0101,Web,
+000834,2026-03-20,Carlos Powell,89118,Premium,Credit card,Yes,Keyboard,1,129,110.94,14,Delivered,1,2026-03-26,carlos.powell@example.com,213-555-0189,App,Inspect the package on arrival
+000835,2026-05-20,Laurie Ray,84664,Premium,Credit card,Yes,Laptop,1,1055,928.40,12,Delivered,3,2026-05-26,laurie.ray@correo.test,504-555-0199,Web,Leave with the doorman
+000836,2026-02-24,Lee Howe,09116,Standard,Credit card,Yes,Laptop,1,897,879.06,2,Delivered,2,2026-02-27,lee.howe@example.net,206-555-0144,App,"Gift wrap, please"
+000837,2025-12-19,Terry Faulkner,17879,Standard,Cash,No,Mouse,1,48,45.60,5,Delivered,2,2025-12-28,terry.faulkner@example.com,408-555-0166,Web,
+000838,2026-06-02,Connor Gill,10939,Standard,Cash,Yes,Chair,1,81,77.76,4,Delivered,1,2026-06-04,connor.gill@ejemplo.test,602-555-0185,App,"Gift wrap, please"
+000839,2026-11-20,Robyn Ingram,72000,Standard,Credit card,Yes,Laptop,1,1035,983.25,5,Pending,,2026-11-29,robyn.ingram@example.org,702-555-0148,App,Call before delivery
+000840,2026-11-20,Regina Weaver,41690,Standard,Debit card,No,Laptop,1,717,702.66,2,Shipped,,2026-11-25,regina.weaver@correo.test,,Web,Call before delivery
+000841,2025-11-27,Todd Huff,04231,Standard,Debit card,No,Mouse,4,54,216.00,0,Delivered,1,2025-12-04,todd.huff@example.com,201-555-0101,Web,Deliver in the afternoon
+000842,2026-06-26,Penny Ho,80360,Business,Bank transfer,Yes,Chair,1,145,120.35,17,Delivered,1,2026-07-02,penny.ho@example.org,,Store,Call before delivery
+000843,2026-10-17,Damon Quinn,10763,Premium,Credit card,Yes,Keyboard,2,49,83.30,15,Delivered,5,2026-10-25,damon.quinn@example.org,617-555-0172,Store,Leave with the doorman
+000844,2026-01-01,Diana Bean,27628,Standard,Credit card,No,Mouse,3,47,135.36,4,Delivered,5,2026-01-11,diana.bean@example.net,916-555-0121,Phone,
+000845,2026-10-25,Miranda Atkinson,09963,Standard,Cash,Yes,Mouse,2,37,72.52,2,Delivered,3,2026-10-30,miranda.atkinson@example.net,619-555-0105,Web,
+000846,2026-05-30,Eddie Webster,82840,Standard,Cash,No,Keyboard,4,82,328.00,0,Delivered,4,2026-06-07,eddie.webster@example.org,612-555-0162,Web,Deliver in the afternoon
+000847,2026-11-12,Arthur Patterson,07620,Standard,Cash,No,Mouse,1,21,20.58,2,Cancelled,,2026-11-19,arthur.patterson@example.org,504-555-0101,App,Inspect the package on arrival
+000848,2026-06-27,Tricia Myers,34704,Premium,Credit card,Yes,Keyboard,2,104,176.80,15,Delivered,4,2026-06-29,tricia.myers@example.org,,Web,
+000849,2026-11-25,Chelsey Flowers,25717,Standard,Cash,No,Mouse,4,14,53.76,4,Shipped,,2026-11-29,chelsey.flowers@correo.test,212-555-0197,Web,
+000850,2026-11-23,Sydney Hess,38915,Standard,Cash,No,Mouse,2,50,99.00,1,Shipped,,2026-12-03,sydney.hess@ejemplo.test,808-555-0160,Store,Call before delivery
+000851,2026-11-12,Christopher Webb,71787,Standard,Credit card,No,Chair,1,61,57.95,5,Cancelled,,2026-11-14,christopher.webb@example.com,450-555-0173,Web,"Gift wrap, please"
+000852,2026-05-29,Latoya Landry,31119,Standard,Debit card,Yes,Chair,2,124,243.04,2,Delivered,4,2026-06-06,latoya.landry@correo.test,718-555-0157,Store,Deliver in the afternoon
+000853,2026-11-14,  Tom Dunlap  ,40381,Standard,Cash,No,Monitor,3,290,861.30,1,Cancelled,,2026-11-16,tom.dunlap@example.net,512-555-0166,App,Inspect the package on arrival
+000854,2026-11-08,Ellen Prince,86570,Standard,Credit card,No,Monitor,1,352,334.40,5,Cancelled,,2026-11-10,ellen.prince@correo.test,205-555-0110,App,"Gift wrap, please"
+000855,2026-05-30,Latasha Peterson,36936,Standard,Debit card,No,Chair,2,62,122.76,1,Delivered,2,2026-06-03,latasha.peterson@ejemplo.test,512-555-0171,Web,"Gift wrap, please"
+000856,2026-06-18,Rodney Kirk,52618,Premium,Credit card,Yes,Mouse,1,32,27.20,15,Delivered,5,2026-06-23,rodney.kirk@example.net,647-555-0196,Web,Inspect the package on arrival
+000857,2026-08-09,Molly Summers,16144,Standard,Credit card,Yes,Keyboard,2,67,134.00,0,Delivered,3,2026-08-14,molly.summers@example.org,412-555-0155,Web,"Gift wrap, please"
+000858,2026-08-14,Julian Ruiz,09312,Premium,Credit card,Yes,Chair,2,258,443.76,14,Delivered,2,2026-08-22,julian.ruiz@correo.test,303-555-0141,Store,
+000859,2026-09-16,Anna Crosby,75599,Standard,Debit card,No,Laptop,1,675,675.00,0,Delivered,2,2026-09-24,anna.crosby@example.net,404-555-0190,Store,
+000860,2026-08-07,Stacey Harmon,27134,Premium,Debit card,Yes,Chair,1,323,274.55,15,Delivered,4,2026-08-12,stacey.harmon@example.org,613-555-0156,App,
+000861,2026-11-24,Gina Ashley,92705,Business,Bank transfer,Yes,Chair,2,67,101.84,24,Shipped,,2026-11-30,gina.ashley@example.com,512-555-0155,Store,
+000862,2026-11-04,Isaiah Frye,04719,Standard,Cash,No,Mouse,1,41,40.59,1,Delivered,,2026-11-08,isaiah.frye@example.net,412-555-0107,Web,
+000863,2026-11-24,Cristian Ware,27729,Standard,Credit card,No,Keyboard,3,34,100.98,1,Shipped,,2026-12-01,cristian.ware@example.org,415-555-0105,Phone,Call before delivery
+000864,2026-11-13,Aaron Sharp,46645,Premium,Credit card,Yes,Monitor,3,247,652.08,12,Delivered,,2026-11-18,aaron.sharp@example.org,312-555-0107,App,
+000865,2026-02-05,Charlotte Greer,41760,Standard,Credit card,No,Chair,1,355,337.25,5,Delivered,3,2026-02-15,charlotte.greer@example.com,301-555-0144,Web,"Gift wrap, please"
+000866,2026/03/30,Ariana Carr,92045,Standard,Cash,No,Chair,1,119,115.43,3,Delivered,2,2026-04-03,ariana.carr@example.com,504-555-0118,App,
+000867,2026-01-27,Spencer Galloway,95354,Standard,Debit card,No,Keyboard,4,80,320.00,0,Delivered,1,2026-02-04,spencer.galloway@ejemplo.test,720-555-0117,Web,Inspect the package on arrival
+000868,2026-08-20,Shawna Washington,31167,Standard,Credit card,No,Mouse,1,36,35.28,2,Delivered,2,2026-08-29,shawna.washington@example.net,604-555-0137,App,Leave with the doorman
+000869,2026-11-23,Kim Roberts,72291,Standard,Credit card,No,Monitor,1,148,146.52,1,Shipped,,2026-12-02,kim.roberts@example.net,916-555-0195,Phone,
+000870,2026-06-28,Travis Palmer,02398,Standard,Cash,No,Laptop,1,1257,1219.29,3,Delivered,1,2026-07-07,travis.palmer@example.com,214-555-0154,Store,"Gift wrap, please"
+000871,2026-11-10,Cindy Pearson,77002,Standard,Credit card,Yes,Monitor,4,488,1893.44,3,Delivered,,2026-11-12,cindy.pearson@example.com,613-555-0143,Web,Leave with the doorman
+000872,2026-09-02,Neil Clarke,47350,Standard,Cash,No,Keyboard,1,34,32.64,4,Delivered,4,2026-09-08,neil.clarke@example.net,415-555-0109,Web,Deliver in the afternoon
+000873,2026-07-18,dALTON bURCH,21737,Standard,Cash,No,Laptop,1,660,633.60,4,Delivered,2,2026-07-24,dalton.burch@example.org,213-555-0102,Web,
+000874,2026-02-24,Nicholas Le,87098,Standard,Credit card,No,Mouse,4,47,180.48,4,Delivered,3,2026-03-02,nicholas.le@example.com,503-555-0188,App,Leave with the doorman
+000875,2026-11-20,Jason Willis,30411,Standard,Cash,No,Chair,1,147,147.00,0,Shipped,,2026-11-26,jason.willis@example.com,416-555-0174,Web,Leave at reception
+000876,2026-10-15,Joanna Sanchez,69423,Premium,Debit card,Yes,Mouse,2,19,32.68,14,Delivered,3,2026-10-24,joanna.sanchez@correo.test,206-555-0142,Web,Leave at reception
+000877,2026-10-29,Brittany Rice,82838,Standard,Credit card,Yes,Mouse,4,41,162.36,1,Delivered,,2026-11-05,brittany.rice@example.com,202-555-0125,Phone,"Gift wrap, please"
+000878,2026-07-24,Allen Dickerson,71372,Premium,Credit card,Yes,Laptop,1,845,718.25,15,Delivered,4,2026-07-27,allen.dickerson@correo.test,206-555-0152,Web,"Gift wrap, please"
+000879,2026-06-23,Traci Webb,75001,Premium,Credit card,Yes,Monitor,3,191,515.70,10,Delivered,2,2026-06-26,traci.webb@example.org,408-555-0142,Web,Deliver in the afternoon
+000880,2026-05-29,Justin Heath,82493,Standard,Credit card,No,Keyboard,2,87,170.52,2,Delivered,5,2026-06-03,justin.heath@correo.test,702-555-0113,Web,"Gift wrap, please"
+000881,2026-02-20,Tina Frye,49251,Premium,Credit card,Yes,Keyboard,2,90,160.20,11,Delivered,3,2026-02-24,tina.frye@ejemplo.test,,Web,Deliver in the afternoon
+000882,2026-08-24,Jaime Gonzalez,23696,Premium,Credit card,Yes,Keyboard,4,33,112.20,15,Delivered,5,2026-08-29,jaime.gonzalez@example.org,415-555-0189,Web,Leave with the doorman
+000883,2026-11-20,Ruben Hayes,05766,Business,Bank transfer,Yes,Keyboard,1,141,107.16,24,Shipped,,2026-11-29,ruben.hayes@ejemplo.test,312-555-0148,Web,"Gift wrap, please"
+000884,2026-06-11,Brett French,76956,Standard,Cash,Yes,Keyboard,3,31,92.07,1,Delivered,5,2026-06-13,brett.french@example.net,202-555-0132,Store,Call before delivery
+000885,2025-12-20,Kimberly Watson,28425,Standard,Credit card,No,Monitor,2,262,518.76,1,Delivered,5,2025-12-27,kimberly.watson@correo.test,602-555-0150,Web,Leave at reception
+000886,2026-09-08,Abigail Chapman,89412,Premium,Credit card,Yes,Laptop,2,1199,2134.22,11,Delivered,4,2026-09-15,abigail.chapman@example.com,720-555-0143,Store,Leave at reception
+000887,2026-11-23,Samuel Holt,45008,Premium,Credit card,Yes,Keyboard,2,49,87.22,11,Pending,,2026-12-02,samuel.holt@example.net,,Web,Deliver in the afternoon
+000888,2026-01-02,Tim Love,64486,Premium,Credit card,Yes,Chair,1,200,170.00,15,Delivered,1,2026-01-10,tim.love@example.net,808-555-0108,Web,Call before delivery
+000889,2026-05-24,Kerri Jarvis,99916,Standard,Debit card,No,Chair,1,232,227.36,2,Delivered,3,2026-05-26,kerri.jarvis@example.net,514-555-0105,Store,"Gift wrap, please"
+000890,2026-11-24,Selena Mcdonald,98815,Premium,Credit card,Yes,Chair,2,384,691.20,10,Shipped,,2026-11-27,selena.mcdonald@example.net,203-555-0152,Store,"Gift wrap, please"
+000891,2026-05-19,Nina Walker,95392,Standard,Cash,Yes,Keyboard,4,95,372.40,2,Delivered,5,2026-05-21,nina.walker@ejemplo.test,216-555-0126,Web,Deliver in the afternoon
+000892,2025-12-30,Guy Sexton,56613,Standard,Credit card,No,Chair,1,358,354.42,1,Delivered,4,2026-01-06,guy.sexton@ejemplo.test,212-555-0121,App,Inspect the package on arrival
+000893,2026-11-23,Donald Howell,72967,Standard,Cash,No,Chair,1,277,277.00,0,Shipped,,2026-12-02,donald.howell@example.org,215-555-0106,App,
+000894,2025-12-19,Kaitlin Mercado,40545,Premium,Credit card,Yes,Laptop,2,1283,2309.40,10,Delivered,1,2025-12-25,kaitlin.mercado@example.com,512-555-0179,Web,Leave at reception
+000895,2026-08-23,Anita Barron,31068,Standard,Cash,No,Chair,1,340,336.60,1,Delivered,3,2026-08-31,anita.barron@correo.test,216-555-0195,Web,"Gift wrap, please"
+000896,2026-07-01,Destiny Boyer,14076,Standard,Cash,No,Chair,1,320,320.00,0,Delivered,1,2026-07-03,destiny.boyer@example.net,416-555-0124,Web,
+000897,2026-05-06,Briana Morales,29560,Premium,Credit card,Yes,Mouse,2,31,52.70,15,Delivered,1,2026-05-15,briana.morales@example.com,916-555-0183,Web,"Gift wrap, please"
+000898,2026-02-28,Leslie Douglas,30755,Standard,Debit card,No,Mouse,2,31,60.76,2,Delivered,2,2026-03-02,leslie.douglas@ejemplo.test,,Web,
+000899,2026-03-14,Ian Dalton,83933,Standard,Debit card,No,Chair,2,170,336.60,1,Delivered,1,2026-03-17,ian.dalton@example.org,415-555-0120,Web,Leave at reception
+000900,2026-10-15,Angela Bradshaw,67759,Standard,Credit card,No,Chair,2,207,397.44,4,Delivered,2,2026-10-19,angela.bradshaw@example.net,619-555-0123,App,
+000901,2026-10-22,Alexa Prince,15340,Premium,Credit card,Yes,Monitor,2,173,297.56,14,Delivered,1,2026-10-26,alexa.prince@correo.test,415-555-0192,App,Leave with the doorman
+000902,2026-01-18,Eddie Mora,31683,Premium,Debit card,Yes,Monitor,4,354,1260.24,11,Delivered,1,2026-01-27,eddie.mora@example.org,780-555-0134,Phone,"Gift wrap, please"
+000903,2026-02-28,Bailey Aguirre,50160,Standard,Cash,No,Keyboard,1,129,126.42,2,Delivered,1,2026-03-10,bailey.aguirre@example.org,780-555-0110,Store,Deliver in the afternoon
+000904,2026-11-22,Scott Goodman,89425,Standard,Credit card,No,Laptop,2,904,1753.76,3,Pending,,2026-12-02,scott.goodman@example.org,201-555-0149,App,
+000905,2026-11-22,Kelsey Duncan,52891,Standard,Debit card,No,Chair,1,217,214.83,1,Shipped,,2026-12-01,kelsey.duncan@example.org,206-555-0137,Web,
+000906,2026-08-08,Eric Suarez,00885,Standard,Debit card,No,Mouse,4,57,221.16,3,Delivered,1,2026-08-13,eric.suarez@example.com,612-555-0156,Store,Leave at reception
+000907,2025-11-26,Kerry Griffin,94850,Standard,Cash,No,Keyboard,3,45,132.30,2,Delivered,5,2025-12-03,kerry.griffin@correo.test,813-555-0124,Phone,Leave at reception
+000908,2026-09-30,Melinda Carter,28333,Business,Bank transfer,Yes,Monitor,3,307,699.96,24,Delivered,1,2026-10-02,melinda.carter@example.com,217-555-0166,Web,"Gift wrap, please"
+000909,2026-02-03,Blake Gray,53336,Business,Bank transfer,Yes,Monitor,4,355,1136.00,20,Delivered,3,2026-02-05,blake.gray@ejemplo.test,205-555-0170,Web,Leave with the doorman
+000910,2026-11-10,Jenny Cruz,82582,Standard,Debit card,No,Mouse,4,25,98.00,2,Delivered,,2026-11-12,jenny.cruz@example.org,613-555-0171,Web,Inspect the package on arrival
+000911,2026-03-11,Kristina Acosta,39543,Premium,Credit card,Yes,Keyboard,2,77,135.52,12,Delivered,1,2026-03-17,kristina.acosta@example.com,416-555-0103,Web,
+000912,2026-10-17,tracy foster,23436,Premium,Credit card,Yes,Mouse,4,51,183.60,10,Delivered,5,2026-10-24,tracy.foster@example.com,303-555-0115,Web,"Gift wrap, please"
+000913,2026-08-08,Austin Duncan,67162,Premium,Credit card,Yes,Keyboard,3,58,149.64,14,Delivered,4,2026-08-18,austin.duncan@ejemplo.test,314-555-0192,Phone,
+000914,2026-05-23,Shirley Mays,16252,Standard,Credit card,No,Chair,1,398,394.02,1,Delivered,2,2026-05-27,shirley.mays@ejemplo.test,780-555-0134,Web,Leave with the doorman
+000915,2026-11-19,Calvin Melton,20414,Standard,Credit card,No,Chair,2,317,627.66,1,Shipped,,2026-11-24,calvin.melton@example.net,450-555-0130,Web,
+000916,2026-07-12,Joseph Walls,59737,Standard,Debit card,No,Monitor,2,311,603.34,3,Delivered,5,2026-07-18,joseph.walls@example.com,202-555-0109,Web,
+000917,2026-02-04,Meghan Rice,14768,Premium,Credit card,Yes,Laptop,2,718,1249.32,13,Delivered,4,2026-02-11,meghan.rice@example.net,504-555-0134,Web,Leave at reception
+000918,2026-08-15,Aimee Hawkins,67031,Standard,Cash,No,Chair,1,61,60.39,1,Delivered,3,2026-08-25,aimee.hawkins@example.org,404-555-0163,App,Leave with the doorman
+000919,2026-07-18,Francisco Mccarthy,21323,Standard,Credit card,No,Monitor,3,258,758.52,2,Delivered,2,2026-07-28,francisco.mccarthy@example.net,415-555-0142,Web,Leave at reception
+000920,2026/02/03,Kenneth Malone,06773,Premium,Credit card,Yes,Monitor,4,477,1659.96,13,Delivered,4,2026-02-08,kenneth.malone@example.net,303-555-0157,Web,Leave with the doorman
+000921,2026-04-23,Monica Holden,19281,Premium,Credit card,Yes,Monitor,3,135,352.35,13,Delivered,2,2026-04-29,monica.holden@ejemplo.test,216-555-0144,Web,
+000922,2026-11-04,Lindsey Dodson,09662,Standard,Cash,Yes,Chair,2,152,288.80,5,Delivered,,2026-11-10,lindsey.dodson@ejemplo.test,602-555-0185,App,
+000923,2026-11-22,Edward Escobar,31171,Standard,Credit card,No,Mouse,2,47,90.24,4,Pending,,2026-11-27,edward.escobar@example.net,808-555-0125,App,Leave at reception
+000924,2026-02-28,Robin Norton,39313,Business,Bank transfer,Yes,Monitor,3,318,791.82,17,Delivered,1,2026-03-09,robin.norton@example.org,778-555-0133,Web,Leave at reception
+000925,2026-06-18,Shelia Guzman,61511,Standard,Credit card,No,Keyboard,4,64,245.76,4,Delivered,5,2026-06-20,shelia.guzman@correo.test,,Web,
+000926,2026-01-02,Earl Bennett,47472,Standard,Credit card,Yes,Laptop,2,885,1681.50,5,Delivered,2,2026-01-09,earl.bennett@example.net,808-555-0181,Phone,
+000927,2026-11-07,Chase Henderson,11545,Standard,Debit card,Yes,Laptop,2,736,1413.12,4,Delivered,,2026-11-11,chase.henderson@example.org,212-555-0145,Web,
+000928,2026-07-12,Katrina Pacheco,47239,Standard,Debit card,No,Laptop,2,1278,2504.88,2,Delivered,2,2026-07-16,katrina.pacheco@example.net,450-555-0146,App,
+000929,2025-12-31,Frank Webster,14926,Premium,Debit card,Yes,Chair,1,73,64.24,12,Delivered,5,2026-01-05,frank.webster@correo.test,,App,Leave at reception
+000930,2026-06-25,Makayla Conway,16193,Premium,Credit card,Yes,Laptop,2,1452,2497.44,14,Delivered,3,2026-06-27,makayla.conway@example.net,613-555-0131,Web,Call before delivery
+000931,2026-06-13,Jeanette Massey,96164,Standard,Credit card,No,Keyboard,3,37,111.00,0,Delivered,2,2026-06-20,jeanette.massey@correo.test,619-555-0101,Web,
+000932,2026-07-02,Mason Guerrero,33267,Standard,Debit card,No,Laptop,2,1437,2845.26,1,Delivered,4,2026-07-11,mason.guerrero@example.net,514-555-0115,App,Leave with the doorman
+000933,2025-12-17,Reginald Boyle,94478,Standard,Credit card,Yes,Laptop,1,712,690.64,3,Delivered,3,2025-12-19,reginald.boyle@example.net,303-555-0186,Store,"Gift wrap, please"
+000934,2026-07-15,Perry Eaton,95905,Premium,Credit card,Yes,Monitor,1,223,194.01,13,Delivered,1,2026-07-24,perry.eaton@example.org,206-555-0110,Web,
+000935,2026-01-17,Julian Sullivan,58896,Standard,Debit card,Yes,Chair,1,123,120.54,2,Delivered,4,2026-01-20,julian.sullivan@example.net,206-555-0154,Web,
+000936,2026-04-12,Alice Kennedy,43827,Standard,Credit card,No,Mouse,4,48,192.00,0,Delivered,4,2026-04-18,alice.kennedy@example.com,905-555-0191,Web,Deliver in the afternoon
+000937,2026-09-15,Brandon Rivera,82568,Standard,Cash,No,Laptop,2,640,1254.40,2,Delivered,5,2026-09-24,brandon.rivera@example.com,469-555-0122,Web,
+000938,2026-09-13,Warren Mcintosh,43548,Standard,Cash,No,Chair,2,161,309.12,4,Delivered,1,2026-09-18,warren.mcintosh@example.net,612-555-0193,Web
+000939,2025-12-13,Jason Stark,91062,Standard,Credit card,Yes,Laptop,2,940,1861.20,1,Delivered,2,2025-12-16,jason.stark@correo.test,808-555-0145,Web,Call before delivery
+000940,2026-03-03,Gina Vaughan,21745,Standard,Credit card,No,Mouse,3,34,100.98,1,Delivered,5,2026-03-12,gina.vaughan@ejemplo.test,202-555-0113,App,
+000941,2026-11-21,Shawn Hooper,67684,Premium,Credit card,Yes,Monitor,2,409,719.84,12,Pending,,2026-12-01,shawn.hooper@example.org,916-555-0161,App,Leave at reception
+000942,2026-11-25,Erica Mcclain,49999,Standard,Debit card,No,Keyboard,4,97,388.00,0,Shipped,,2026-11-28,erica.mcclain@example.com,808-555-0115,Web,
+000943,2026-04-07,Benjamin Allen,67609,Standard,Debit card,No,Chair,2,132,258.72,2,Delivered,3,2026-04-13,benjamin.allen@example.net,502-555-0179,App,Deliver in the afternoon
+000944,2026-06-30,Peggy Barnett,14603,Standard,Cash,No,Keyboard,3,57,165.87,3,Delivered,3,2026-07-07,peggy.barnett@ejemplo.test,214-555-0197,Web,Call before delivery
+000945,2026-04-25,Kathryn Carr,01629,Standard,Credit card,No,Mouse,4,34,136.00,0,Delivered,4,2026-05-01,kathryn.carr@example.com,416-555-0156,App,Leave with the doorman
+000424,2026-10-30,Bradley Mcmahon,32924,Standard,Cash,No,Laptop,2,790,1532.60,3,Cancelled,,2026-11-02,bradley.mcmahon@example.net,916-555-0184,Web,Deliver in the afternoon
+000425,2026/04/19,Phillip Mendoza,47115,Standard,Debit card,No,Chair,1,294,279.30,5,Delivered,2,2026-04-26,phillip.mendoza@example.net,,Store,
+000948,2026-11-20,Timothy Hudson,67988,Standard,Credit card,No,Monitor,1,310,303.80,2,Pending,,2026-11-22,timothy.hudson@example.org,203-555-0167,Web,"Gift wrap, please"
+000949,06/17/2026,William Key,67606,Premium,Credit card,Yes,Laptop,1,773,687.97,11,Delivered,5,2026-06-25,william.key@example.com,301-555-0147,Web,Leave with the doorman
+000950,2026-02-08,Lisa Glass,54088,Standard,Cash,Yes,Mouse,1,22,21.56,2,Delivered,2,2026-02-16,lisa.glass@correo.test,617-555-0173,App,Leave with the doorman
+000951,2026-08-09,Brandy Pacheco,89473,Business,Bank transfer,Yes,Mouse,3,21,47.25,25,Delivered,4,2026-08-11,brandy.pacheco@ejemplo.test,313-555-0149,Web,Inspect the package on arrival
+000952,2026-11-18,Nina Frey,31427,Standard,Debit card,No,Keyboard,1,140,137.20,2,Shipped,,2026-11-22,nina.frey@example.net,305-555-0103,Web,
+000953,2026-09-23,Jordan Orr,72239,Standard,Debit card,No,Mouse,2,26,50.96,2,Delivered,4,2026-09-28,jordan.orr@example.org,450-555-0146,App,
+000954,2025-11-26,Ivan Bentley,78747,Standard,Credit card,No,Mouse,4,36,142.56,1,Delivered,2,2025-12-02,ivan.bentley@correo.test,416-555-0114,App,"Gift wrap, please"
+000955,2026-11-21,Ross Stuart,58774,Premium,Credit card,Yes,Laptop,2,708,1246.08,12,Pending,,2026-11-29,ross.stuart@example.org,612-555-0166,Web,Leave at reception
+000956,2026-02-21,Amber Morales,12617,Standard,Credit card,No,Laptop,1,760,744.80,2,Delivered,2,2026-02-24,amber.morales@example.com,808-555-0141,App,Deliver in the afternoon
+000957,2026-06-28,Barbara Wang,60260,Standard,Debit card,No,Keyboard,4,31,120.28,3,Delivered,4,2026-07-03,barbara.wang@ejemplo.test,702-555-0113,Web,Deliver in the afternoon
+000958,2026-07-20,Paula Raymond,80568,Standard,Credit card,Yes,Mouse,1,46,46.00,0,Delivered,4,2026-07-27,paula.raymond@ejemplo.test,813-555-0166,Web,Leave with the doorman
+000959,2026-10-20,Jacob Cooper,87580,Premium,Credit card,Yes,Monitor,3,370,965.70,13,Delivered,3,2026-10-25,jacob.cooper@correo.test,312-555-0144,Web,Deliver in the afternoon
+000960,2026-11-24,Shelby Matthews,75506,Standard,Cash,No,Monitor,2,362,724.00,0,Shipped,,2026-12-03,shelby.matthews@example.org,203-555-0151,Web,Inspect the package on arrival
+000961,2026-05-29,Henry Warner,11142,Standard,Credit card,No,Monitor,4,285,1117.20,2,Delivered,1,2026-06-05,henry.warner@correo.test,303-555-0100,App,Leave at reception
+000962,2026-11-07,Shane Rush,47761,Premium,Credit card,Yes,Laptop,2,1477,2599.52,12,Delivered,,2026-11-11,shane.rush@example.net,813-555-0180,Store,Leave with the doorman
+000963,2026-11-24,Philip Webster,36119,Premium,Credit card,Yes,Laptop,1,1344,1142.40,15,Shipped,,2026-11-29,philip.webster@ejemplo.test,808-555-0121,Web,Leave at reception
+000964,2026-11-06,Francisco Gill,54489,Standard,Credit card,Yes,Chair,2,118,226.56,4,Cancelled,,2026-11-13,francisco.gill@example.org,469-555-0181,Web,Call before delivery
+000965,2026-05-06,Shane Farrell,29754,Standard,Credit card,No,Chair,1,233,233.00,0,Delivered,1,2026-05-08,shane.farrell@correo.test,503-555-0191,Web,
+000966,2026-11-22,Stacy Kane,50762,Standard,Credit card,No,Laptop,2,1253,2506.00,0,Shipped,,2026-11-29,stacy.kane@ejemplo.test,408-555-0180,App,
+000967,10/11/2026,Dustin Evans,72600,Premium,Credit card,Yes,Laptop,2,1031,1752.70,15,Delivered,,2026-11-15,dustin.evans@example.com,213-555-0117,App,
+000968,2026-02-02,Michele Brewer,62971,Standard,Cash,Yes,Chair,2,298,590.04,1,Delivered,2,2026-02-11,michele.brewer@example.org,450-555-0137,Web,Call before delivery
+000969,2026-05-25,Bryce Pope,01301,Premium,Credit card,Yes,Chair,1,363,312.18,14,Delivered,3,2026-05-29,bryce.pope@example.net,205-555-0158,Store,Deliver in the afternoon
+000970,2026/05/06,Noah Benson,00811,Premium,Credit card,Yes,Keyboard,3,45,121.50,10,Delivered,5,2026-05-09,noah.benson@ejemplo.test,778-555-0126,Web,
+000971,2025-11-27,Ian Barrett,06067,Premium,Credit card,Yes,Keyboard,1,55,47.30,14,Delivered,2,2025-12-06,ian.barrett@ejemplo.test,808-555-0171,App,Inspect the package on arrival
+000972,2026-04-02,Latoya Dalton,34197,Standard,Debit card,No,Monitor,2,218,427.28,2,Delivered,4,2026-04-09,latoya.dalton@example.com,503-555-0104,Web,
+000973,2026-10-21,Stuart Ortiz,32330,Standard,Credit card,No,Monitor,3,280,806.40,4,Delivered,4,2026-10-26,stuart.ortiz@example.net,813-555-0156,App,Leave with the doorman
+000974,2026/11/20,Noah Murray,36908,Standard,Credit card,No,Mouse,2,45,87.30,3,Shipped,,2026-11-26,noah.murray@example.org,778-555-0104,Web,Leave with the doorman
+000975,2026-02-09,Latoya Walker,97511,Premium,Credit card,Yes,Monitor,1,413,371.70,10,Delivered,5,2026-02-16,latoya.walker@correo.test,804-555-0124,App,
+000976,2026-10-04,Beth Newton,37801,Standard,Debit card,No,Monitor,3,435,1291.95,1,Delivered,5,2026-10-14,beth.newton@example.org,310-555-0183,Phone,Leave with the doorman
+000977,2026-07-05,Nathaniel Ibarra,54537,Standard,Cash,No,Keyboard,3,138,393.30,5,Delivered,5,2026-07-09,nathaniel.ibarra@example.net,469-555-0107,App,Deliver in the afternoon
+000978,2026-03-06,Jenna Meadows,53382,Standard,Credit card,No,Laptop,1,1094,1083.06,1,Delivered,3,2026-03-11,jenna.meadows@example.com,,Web,
+000979,2026-02-16,Terry Murillo,38251,Premium,Credit card,Yes,Keyboard,1,66,58.08,12,Delivered,4,2026-02-21,terry.murillo@correo.test,813-555-0144,Web,
+000980,2026-03-16,Colin Stafford,69319,Standard,Cash,No,Mouse,1,37,35.15,5,Delivered,4,2026-03-26,colin.stafford@example.net,212-555-0146,Web,
+000981,2026-03-12,Roger Stein,11364,Premium,Credit card,Yes,Laptop,2,861,1532.58,11,Delivered,2,2026-03-20,roger.stein@example.org,813-555-0130,App,"Gift wrap, please"
+000982,2026-11-21,Riley Chan,83510,Standard,Debit card,No,Mouse,1,37,35.15,5,Shipped,,2026-11-30,riley.chan@correo.test,205-555-0110,Web,Deliver in the afternoon
+000983,2026-01-23,Martin Osborne,70693,Standard,Debit card,Yes,Mouse,4,54,211.68,2,Delivered,2,2026-02-02,martin.osborne@example.org,713-555-0118,Web,"Gift wrap, please"
+000984,2026-11-09,Priscilla Barrett,85717,Standard,Credit card,No,Keyboard,3,61,173.85,5,Delivered,,2026-11-12,priscilla.barrett@ejemplo.test,214-555-0142,Store,Leave at reception
+000985,2026-02-18,Crystal Wyatt,82063,Standard,Credit card,No,Keyboard,2,53,106.00,0,Delivered,3,2026-02-22,crystal.wyatt@example.org,301-555-0105,App,Deliver in the afternoon
+000986,2026-01-07,Carl Carney,15771,Standard,Cash,No,Keyboard,3,61,183.00,0,Delivered,2,2026-01-15,carl.carney@example.com,502-555-0198,Web,
+000987,2026-11-21,Chris Becker,79587,Premium,Credit card,Yes,Monitor,4,229,778.60,15,Pending,,2026-11-26,chris.becker@correo.test,604-555-0117,Phone,
+000988,2026-11-12,Cindy Wilson,60087,Standard,Cash,No,Laptop,1,1057,1046.43,1,Delivered,,2026-11-19,cindy.wilson@example.com,312-555-0172,App,Deliver in the afternoon
+000989,2026-07-30,Laurie Hendricks,27147,Premium,Credit card,Yes,Monitor,1,291,256.08,12,Delivered,3,2026-08-04,laurie.hendricks@example.com,502-555-0116,App,Inspect the package on arrival
+000990,2025-12-13,Stacy Henderson,43527,Standard,Credit card,No,Mouse,4,55,213.40,3,Delivered,5,2025-12-23,stacy.henderson@example.com,612-555-0195,Web,
+000991,2026-10-09,Brandon Meadows,80611,Standard,Credit card,No,Laptop,1,1336,1295.92,3,Delivered,2,2026-10-16,brandon.meadows@correo.test,917-555-0151,App,
+000992,2026-06-12,Ariana Brooks,46621,Standard,Debit card,No,Chair,2,331,655.38,1,Delivered,2,2026-06-19,ariana.brooks@correo.test,314-555-0189,App,Leave at reception
+000993,2026-11-25,Faith Trujillo,12911,Standard,Credit card,No,Keyboard,3,79,232.26,2,Pending,,2026-11-28,faith.trujillo@example.net,213-555-0183,App,"Gift wrap, please"
+000994,2026-04-30,Alice Patrick,37783,Standard,Debit card,No,Chair,2,63,120.96,4,Delivered,5,2026-05-06,alice.patrick@example.com,214-555-0131,Web,,extra827,extra331
+000995,2026-02-14,Gabriela Dickerson,21274,Standard,Cash,Yes,Keyboard,4,101,391.88,3,Delivered,4,2026-02-24,gabriela.dickerson@correo.test,206-555-0192,Web,
+000996,2026-09-25,Ellen Obrien,88865,Premium,Credit card,Yes,Keyboard,4,73,256.96,12,Delivered,1,2026-09-29,ellen.obrien@example.com,,Store,
+000997,2026-01-14,Tristan Villarreal,31128,Standard,Credit card,No,Monitor,4,217,824.60,5,Delivered,1,2026-01-17,tristan.villarreal@ejemplo.test,312-555-0133,App,
+000998,2026-11-20,Phyllis Cross,49629,Standard,Debit card,No,Mouse,4,32,124.16,3,Shipped,,2026-11-29,phyllis.cross@example.net,217-555-0198,Web,Call before delivery
+000999,2026-01-10,Jocelyn Burns,54824,Premium,Credit card,Yes,Chair,2,240,432.00,10,Delivered,3,2026-01-13,jocelyn.burns@correo.test,504-555-0156,Store,Deliver in the afternoon
+001000,2026-07-13,Lance Mills,68987,Standard,Cash,No,Monitor,1,419,414.81,1,Delivered,1,2026-07-17,lance.mills@example.org,416-555-0110,Web,Leave with the doorman
+001001,2026-10-27,Jamie Shah,81463,Standard,Debit card,No,Monitor,3,250,742.50,1,Delivered,,2026-10-30,jamie.shah@example.net,312-555-0102,Phone,
+001002,2026-06-28,Eric Franco,07058,Premium,Credit card,Yes,Mouse,4,27,92.88,14,Delivered,3,2026-07-05,eric.franco@example.net,215-555-0191,Store,
+001003,2026-10-16,Jasmine Mcmahon,52865,Standard,Credit card,No,Chair,2,148,296.00,0,Delivered,2,2026-10-18,jasmine.mcmahon@example.net,504-555-0182,App,Leave with the doorman
+001004,2026-07-18,Gavin Barber,95974,Business,Bank transfer,Yes,Chair,1,297,225.72,24,Delivered,3,2026-07-26,gavin.barber@example.net,313-555-0130,App,Inspect the package on arrival
+001005,2026-10-26,Ian Herman,62404,Standard,Debit card,No,Chair,2,84,164.64,2,Delivered,,2026-10-30,ian.herman@example.org,217-555-0119,Web,Deliver in the afternoon
+001006,2026-11-22,Kristopher Meza,21198,Standard,Debit card,No,Monitor,2,441,837.90,5,Shipped,,2026-11-24,kristopher.meza@example.org,205-555-0182,Web,Leave with the doorman
+001007,2026-04-29,Vicki Norris,17492,Standard,Cash,No,Keyboard,2,131,251.52,4,Delivered,1,2026-05-05,vicki.norris@ejemplo.test,602-555-0155,Web,
+001008,2026-10-10,Theodore Whitaker,86713,Premium,Credit card,Yes,Keyboard,1,126,110.88,12,Delivered,3,2026-10-14,theodore.whitaker@ejemplo.test,206-555-0175,Web,Deliver in the afternoon
+001009,2026-01-01,Sally Gibbs,13550,Standard,Debit card,No,Mouse,2,28,54.88,2,Delivered,2,2026-01-11,sally.gibbs@example.com,619-555-0188,Phone,
+001010,2026-09-18,Gilbert Mendoza,65295,Standard,Credit card,No,Mouse,1,47,45.12,4,Delivered,1,2026-09-23,gilbert.mendoza@correo.test,514-555-0158,App,Call before delivery
+001011,2026-08-12,Cathy Cortez,70271,Business,Bank transfer,Yes,Monitor,1,121,98.01,19,Delivered,1,2026-08-14,cathy.cortez@correo.test,213-555-0125,Web,
+001012,2026-11-25,Tara Ellis,94690,Business,Bank transfer,Yes,Laptop,2,1140,1938.00,15,Shipped,,2026-11-30,tara.ellis@ejemplo.test,813-555-0118,Phone,Inspect the package on arrival
+001013,2026-04-04,Joe Myers,73271,Standard,Credit card,No,Monitor,4,391,1532.72,2,Delivered,5,2026-04-09,joe.myers@correo.test,216-555-0189,Web,
+001014,2026-10-19,Sonia Howe,75917,Standard,Debit card,No,Monitor,4,399,1516.20,5,Delivered,2,2026-10-28,sonia.howe@example.com,702-555-0130,Web,Deliver in the afternoon
+001015,2026-10-10,Melody Pace,11913,Standard,Cash,No,Keyboard,3,74,217.56,2,Delivered,4,2026-10-17,melody.pace@example.com,804-555-0111,App,
+001016,2025-12-12,Krystal Hunt,55548,Premium,Credit card,Yes,Keyboard,4,64,225.28,12,Delivered,3,2025-12-14,krystal.hunt@example.net,613-555-0143,Store,Deliver in the afternoon
+001017,2026-11-22,Selena Mathis,50728,Standard,Credit card,No,Monitor,3,333,969.03,3,Shipped,,2026-11-27,selena.mathis@correo.test,212-555-0114,Web,Leave at reception
+000431,2026-03-03,Kayla Sweeney,74167,Standard,Credit card,No,Laptop,1,1092,1048.32,4,Delivered,4,2026-03-09,kayla.sweeney@ejemplo.test,503-555-0169,Web,Inspect the package on arrival
+001019,2026-04-16,Karla Wright,08812,Standard,Cash,No,Mouse,1,15,14.85,1,Delivered,5,2026-04-21,karla.wright@example.com,512-555-0134,Store,Call before delivery
+001020,2026-02-25,Ronnie Irwin,79427,Standard,Debit card,Yes,Mouse,4,55,209.00,5,Delivered,5,2026-03-03,ronnie.irwin@ejemplo.test,412-555-0170,App,Deliver in the afternoon
+001021,2026-10-31,Ryan Mcfarland,56380,Standard,Credit card,No,Laptop,1,1236,1186.56,4,Delivered,,2026-11-02,ryan.mcfarland@example.com,916-555-0157,Web,"Gift wrap, please"
+000477,2026-09-12,Brady Gill,65743,Standard,Debit card,Yes,Chair,1,299,293.02,2,Delivered,1,2026-09-21,brady.gill@example.net,604-555-0169,App,Inspect the package on arrival
+001023,2025-12-15,Wayne Miller,53007,Standard,Cash,No,Laptop,1,1006,975.82,3,Delivered,1,2025-12-25,wayne.miller@example.org,312-555-0140,App,Deliver in the afternoon
+001024,2025-11-29,Becky Rogers,75049,Standard,Debit card,No,Chair,2,137,271.26,1,Delivered,1,2025-12-08,becky.rogers@example.org,408-555-0135,App,Inspect the package on arrival
+001025,2026-11-20,Jeffrey Reynolds,75056,Premium,Credit card,Yes,Monitor,1,168,147.84,12,Shipped,,2026-11-27,jeffrey.reynolds@ejemplo.test,917-555-0174,App,Leave at reception
+001026,2026-10-29,Brianna Love,42660,Standard,Cash,Yes,Mouse,4,25,97.00,3,Delivered,,2026-11-01,brianna.love@correo.test,412-555-0129,Store,Call before delivery
+001027,17.08.2026,Joe Mitchell,74640,Premium,Credit card,Yes,Laptop,2,677,1177.98,13,Delivered,1,2026-08-21,joe.mitchell@example.org,718-555-0198,Web,"Gift wrap, please"
+001028,2026-04-29,Alvin Lloyd,28357,Standard,Credit card,Yes,Chair,2,358,680.20,5,Delivered,3,2026-05-02,alvin.lloyd@example.net,310-555-0171,Web,Call before delivery
+001029,2026-03-29,Olivia Morales,65850,Standard,Debit card,No,Chair,2,62,124.00,0,Delivered,4,2026-04-06,olivia.morales@example.com,502-555-0176,Store,Deliver in the afternoon
+001030,2026-10-02,Caleb Lowe,57764,Standard,Cash,Yes,Laptop,1,851,808.45,5,Delivered,1,2026-10-11,caleb.lowe@example.org,450-555-0128,App,Call before delivery
+001031,2026-07-04,Ashlee Wolfe,39001,Standard,Debit card,No,Keyboard,1,115,110.40,4,Delivered,4,2026-07-09,ashlee.wolfe@example.net,305-555-0122,Web,
+001032,2026-08-04,Damon Allison,97110,Standard,Cash,No,Mouse,4,21,80.64,4,Delivered,4,2026-08-07,damon.allison@example.net,412-555-0174,Store,
+000492,2026-08-11,tRACEY gIBSON,11412,Standard,Cash,No,Laptop,2,1015,2009.70,1,Delivered,3,2026-08-21,tracey.gibson@ejemplo.test,617-555-0126,Web,Inspect the package on arrival
+001034,2026-11-19,Bill Calderon,41406,Standard,Cash,No,Keyboard,3,62,184.14,1,Shipped,,2026-11-21,bill.calderon@example.net,,Phone,
+001035,2026-07-23,Ray Curtis,42128,Standard,Cash,Yes,Laptop,2,1003,1925.76,4,Delivered,5,2026-07-27,ray.curtis@example.net,418-555-0168,Web,Leave with the doorman
+000391,2026-08-01,Marie Barron,52296,Standard,Credit card,Yes,Chair,2,68,131.92,3,Delivered,2,2026-08-03,marie.barron@ejemplo.test,301-555-0170,Web,
+001037,2026-02-26,Damon Yang,54253,Business,Bank transfer,Yes,Keyboard,4,149,506.60,15,Delivered,5,2026-02-28,damon.yang@correo.test,305-555-0150,Web,
+001038,2026-08-12,Michelle Ryan,04618,Standard,Cash,No,Keyboard,2,24,46.56,3,Delivered,2,2026-08-16,michelle.ryan@correo.test,310-555-0123,App,Deliver in the afternoon
+001039,2026-05-05,Betty Dickerson,62879,Standard,Debit card,Yes,Monitor,3,404,1199.88,1,Delivered,1,2026-05-09,betty.dickerson@ejemplo.test,502-555-0190
+001040,2026-11-17,Rose Stein,98053,Standard,Cash,No,Mouse,2,22,43.12,2,Delivered,,2026-11-24,rose.stein@example.com,502-555-0156,Web,Leave at reception
+001041,2026-04-08,Betty Andrews,67237,Standard,Credit card,No,Monitor,3,274,822.00,0,Delivered,3,2026-04-10,betty.andrews@example.net,201-555-0187,App,Leave with the doorman
+001042,2026-11-06,Anita Henry,54273,Standard,Cash,No,Mouse,1,26,25.74,1,Cancelled,,2026-11-09,anita.henry@correo.test,917-555-0124,Web,
+001043,2025-12-23,Christine Phillips,27343,Standard,Cash,No,Laptop,2,738,1431.72,3,Delivered,3,2025-12-26,christine.phillips@ejemplo.test,,App,Deliver in the afternoon
+001044,2026-03-17,Jeremy Mays,65385,Standard,Cash,No,Monitor,3,414,1204.74,3,Delivered,5,2026-03-25,jeremy.mays@example.net,412-555-0150,Web,Deliver in the afternoon
+001045,2026-04-23,Jasmin Mckenzie,97167,Standard,Credit card,Yes,Keyboard,4,128,496.64,3,Delivered,3,2026-04-27,jasmin.mckenzie@example.com,804-555-0103,App,"Gift wrap, please"
+001046,2026-05-21,Micheal Sims,26549,Standard,Cash,No,Keyboard,4,146,584.00,0,Delivered,4,2026-05-31,micheal.sims@ejemplo.test,602-555-0164,Web,Leave with the doorman
+001047,2026-06-03,Dominique Duncan,41642,Standard,Debit card,Yes,Mouse,4,43,168.56,2,Delivered,2,2026-06-09,dominique.duncan@ejemplo.test,647-555-0124,Store,Deliver in the afternoon
+001048,2026-05-27,Chloe Schmitt,69502,Standard,Cash,No,Laptop,2,1336,2672.00,0,Delivered,4,2026-06-02,chloe.schmitt@example.net,205-555-0121,Store,"Gift wrap, please"
+001049,2026-11-18,Corey Jefferson,35388,Standard,Debit card,No,Chair,2,107,214.00,0,Shipped,,2026-11-20,corey.jefferson@ejemplo.test,412-555-0111,Store,Inspect the package on arrival
+001050,2026-11-20,  Tiffany Salinas,42595,Standard,Debit card,Yes,Chair,1,309,293.55,5,Pending,,2026-11-28,tiffany.salinas@ejemplo.test,314-555-0150,Web,Leave at reception
+001051,2026-10-25,Toni Meyers,48234,Standard,Debit card,No,Chair,2,241,477.18,1,Delivered,4,2026-11-04,toni.meyers@example.net,647-555-0194,Store,,extra816
+001052,2026-04-12,Martin Hall,12901,Standard,Debit card,No,Keyboard,2,58,110.20,5,Delivered,3,2026-04-22,martin.hall@example.net,813-555-0150,Web,Deliver in the afternoon
+001053,2026-11-01,Ricky Wiley,00214,Standard,Debit card,No,Keyboard,1,66,65.34,1,Delivered,,2026-11-05,ricky.wiley@ejemplo.test,619-555-0140,App,Leave with the doorman
+001054,2026-10-29,Kyle Huffman,80224,Standard,Credit card,Yes,Mouse,1,17,16.32,4,Delivered,,2026-11-04,kyle.huffman@example.org,203-555-0134,Web,
+001055,2026-03-10,Jocelyn Burnett,46656,Standard,Credit card,Yes,Monitor,1,357,339.15,5,Delivered,3,2026-03-14,jocelyn.burnett@example.net,503-555-0163,Store,,extra229,extra708
+001056,2026-07-07,Theresa Pacheco,03142,Standard,Credit card,No,Chair,1,317,307.49,3,Delivered,3,2026-07-15,theresa.pacheco@ejemplo.test,416-555-0112,Web,
+001057,2026-03-12,Bryan Lynch,95503,Standard,Cash,Yes,Monitor,2,352,704.00,0,Delivered,5,2026-03-18,bryan.lynch@correo.test,502-555-0156,Phone,Leave with the doorman
+001058,2026-05-29,Isaiah Parks,81539,Business,Bank transfer,Yes,Keyboard,1,121,90.75,25,Delivered,2,2026-06-03,isaiah.parks@example.org,916-555-0110,Store,Deliver in the afternoon
+001059,2025-12-25,Norman Gardner,66352,Standard,Credit card,No,Monitor,4,296,1124.80,5,Delivered,5,2026-01-04,norman.gardner@example.org,310-555-0183,App,Inspect the package on arrival
+001060,2026-11-24,Earl James,26241,Business,Bank transfer,Yes,Monitor,3,153,358.02,22,Shipped,,2026-11-26,earl.james@correo.test,212-555-0159,Web,Leave at reception
+001061,2026-03-20,Caleb Ellis,53649,Standard,Credit card,No,Monitor,4,178,683.52,4,Delivered,3,2026-03-26,caleb.ellis@correo.test,206-555-0188,Web,Inspect the package on arrival
+001062,2026-06-01,Terry Wiggins,29277,Standard,Debit card,No,Laptop,2,1083,2057.70,5,Delivered,4,2026-06-08,terry.wiggins@example.org,205-555-0194,Web,
+001063,2026-05-01,Gina Finley,99374,Standard,Credit card,Yes,Mouse,2,16,30.40,5,Delivered,3,2026-05-07,gina.finley@example.net,313-555-0187,Store,Call before delivery
+001064,2026-09-16,Terri Hooper,40652,Standard,Debit card,No,Mouse,2,51,97.92,4,Delivered,4,2026-09-24,terri.hooper@example.net,201-555-0145,App,Leave at reception
+001065,2026-11-22,Luke Keith,61267,Premium,Credit card,Yes,Keyboard,3,46,117.30,15,Shipped,,2026-12-02,luke.keith@example.com,416-555-0103,App,Leave with the doorman
+001066,2026-11-25,Brittney Valencia,69878,Standard,Credit card,No,Laptop,2,1466,2873.36,2,Shipped,,2026-11-30,brittney.valencia@ejemplo.test,303-555-0195,Web,Leave with the doorman
+001067,2026-10-28,Dominic Bradford,60486,Standard,Cash,Yes,Chair,2,102,199.92,2,Delivered,,2026-10-30,dominic.bradford@example.org,804-555-0140,App,
+001068,2026-01-23,Paige Good,83806,Standard,Debit card,No,Mouse,4,16,63.36,1,Delivered,2,2026-02-02,paige.good@example.org,905-555-0174,Web,Call before delivery
+001069,2026-11-03,Kathryn Todd,54846,Standard,Debit card,No,Monitor,1,482,462.72,4,Delivered,,2026-11-06,kathryn.todd@example.org,313-555-0101,Web,Call before delivery
+001070,18-11-2026,Larry Cameron,85372,Premium,Credit card,Yes,Keyboard,1,149,128.14,14,Shipped,,2026-11-21,larry.cameron@correo.test,206-555-0118,App,
+001071,2026-07-27,Cole Nolan,14923,Premium,Credit card,Yes,Monitor,1,492,437.88,11,Delivered,3,2026-08-02,cole.nolan@example.com,313-555-0108,Store,Inspect the package on arrival
+001072,2026-11-23,Stacie Velazquez,80401,Standard,Credit card,No,Chair,2,324,615.60,5,Pending,,2026-11-28,stacie.velazquez@correo.test,312-555-0143,Web,Inspect the package on arrival
+001073,2026-11-24,Jeffery Estes,12846,Standard,Debit card,No,Laptop,2,1378,2618.20,5,Pending,,2026-12-02,jeffery.estes@example.org,408-555-0132,Store,Leave with the doorman
+001074,2026-05-26,Penny Haney,44428,Premium,Debit card,Yes,Mouse,1,12,10.32,14,Delivered,5,2026-05-30,penny.haney@example.com,217-555-0125,Web,Inspect the package on arrival
+001075,2026-11-01,Selena Bruce,22525,Standard,Cash,No,Mouse,4,56,221.76,1,Delivered,,2026-11-06,selena.bruce@ejemplo.test,412-555-0120,Store,Leave at reception
+001076,2026-04-10,Robin Valencia,21839,Standard,Cash,No,Keyboard,4,42,162.96,3,Delivered,4,2026-04-20,robin.valencia@example.net,503-555-0157,Web,Leave at reception
+001077,2026-01-21,Darin Nichols,80541,Standard,Debit card,Yes,Mouse,1,33,33.00,0,Delivered,4,2026-01-25,darin.nichols@example.com,202-555-0180,Web,Deliver in the afternoon
+001078,2026-07-03,Manuel Zhang,09210,Standard,Debit card,No,Mouse,3,32,94.08,2,Delivered,1,2026-07-12,manuel.zhang@ejemplo.test,415-555-0164,Web,Call before delivery
+001079,2026-02-05,Brandy Waters,41209,Business,Bank transfer,Yes,Mouse,1,15,11.70,22,Delivered,5,2026-02-12,brandy.waters@example.net,205-555-0107,Web,Deliver in the afternoon
+001080,2026-11-20,Aimee Hughes,65125,Business,Bank transfer,Yes,Laptop,2,1397,2207.26,21,Pending,,2026-11-25,aimee.hughes@example.net,217-555-0139,Web,"Gift wrap, please"
+001081,2026-10-31,Isabella Tran,80707,Standard,Debit card,No,Laptop,1,1375,1333.75,3,Delivered,,2026-11-05,isabella.tran@correo.test,217-555-0161,Web,
+001082,2026-03-29,Caleb Shepherd,42910,Business,Bank transfer,Yes,Mouse,1,24,19.68,18,Delivered,4,2026-04-04,caleb.shepherd@example.com,504-555-0141,Web,Call before delivery
+001083,2026-11-23,Reginald Sosa,98847,Business,Bank transfer,Yes,Chair,2,377,580.58,23,Shipped,,2026-12-03,reginald.sosa@example.org,612-555-0164,Web,Inspect the package on arrival
+001084,2026-07-06,Daryl Crosby,23292,Standard,Credit card,No,Laptop,1,1175,1151.50,2,Delivered,1,2026-07-08,daryl.crosby@example.org,469-555-0159,Web,Leave at reception
+001085,2025-12-26,Nicole Poole,66510,Business,Bank transfer,Yes,Laptop,1,1407,1125.60,20,Delivered,4,2026-01-04,nicole.poole@correo.test,612-555-0101,Web,
+001086,2025-12-29,sTANLEY jARVIS,29828,Standard,Debit card,No,Chair,2,132,250.80,5,Delivered,3,2026-01-04,stanley.jarvis@example.org,202-555-0167,Web,Deliver in the afternoon
+001087,2026-02-24,Trevor Gibson,02157,Standard,Credit card,No,Mouse,3,56,164.64,2,Delivered,2,2026-03-05,trevor.gibson@correo.test,216-555-0183,Web,
+000193,2026-07-30,David Miranda,81112,Standard,Debit card,No,Chair,2,183,355.02,3,Delivered,5,2026-08-08,david.miranda@ejemplo.test,613-555-0122,App,Leave at reception
+001089,2026-09-22,Marc Bentley,24714,Premium,Credit card,Yes,Monitor,4,342,1231.20,10,Delivered,3,2026-09-30,marc.bentley@example.net,203-555-0182,App,Deliver in the afternoon
+001090,2025-11-28,Charlene Dixon,89661,Premium,Credit card,Yes,Keyboard,1,105,89.25,15,Delivered,3,2025-12-08,charlene.dixon@example.org,313-555-0107,App,Inspect the package on arrival
+001091,2026-11-14,Casey Villegas,96915,Standard,Cash,No,Laptop,1,725,710.50,2,Delivered,,2026-11-18,casey.villegas@example.org,314-555-0174,Phone,Leave at reception
+001092,2026-11-01,Kirk Gallegos,12729,Standard,Credit card,No,Chair,1,176,174.24,1,Delivered,,2026-11-07,kirk.gallegos@correo.test,718-555-0141,Web,Call before delivery
+001093,2026-11-12,Tyrone Logan,38500,Standard,Cash,No,Laptop,2,1432,2835.36,1,Delivered,,2026-11-17,tyrone.logan@correo.test,404-555-0100,Web,Deliver in the afternoon
+001094,2025-12-09,Hector Tanner,61128,Premium,Credit card,Yes,Keyboard,1,128,112.64,12,Delivered,3,2025-12-19,hector.tanner@example.com,808-555-0166,Store,
+001095,2026-11-18,Kent Hester,02787,Standard,Credit card,No,Chair,2,397,770.18,3,Shipped,,2026-11-22,kent.hester@example.org,604-555-0142,Web,"Gift wrap, please"
+001096,2026-11-25,Alex Taylor,55720,Standard,Debit card,No,Mouse,3,24,71.28,1,Shipped,,2026-11-28,alex.taylor@example.net,305-555-0177,App,Inspect the package on arrival
+001097,2026-11-20,Sydney Huerta,18056,Standard,Credit card,No,Keyboard,4,29,114.84,1,Shipped,,2026-11-25,sydney.huerta@example.com,804-555-0156,App,Inspect the package on arrival
+001098,2026-11-19,Debbie Giles,21203,Premium,Credit card,Yes,Mouse,3,35,94.50,10,Shipped,,2026-11-25,debbie.giles@correo.test,,Web,Inspect the package on arrival
+001099,2026-09-04,Marcus Lindsey,13620,Premium,Credit card,Yes,Laptop,2,746,1298.04,13,Delivered,3,2026-09-10,marcus.lindsey@example.com,,App,Leave at reception
+001100,2026-11-19,Collin Hudson,03381,Standard,Debit card,No,Monitor,3,418,1241.46,1,Shipped,,2026-11-25,collin.hudson@example.com,214-555-0183,Phone,Call before delivery

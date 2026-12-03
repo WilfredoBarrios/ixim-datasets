@@ -2,7 +2,7 @@
   "id": "complete-store",
   "title": "Complete Store",
   "description": "An online store in 8 related tables (regions, employees, promotions, products, customers, orders, order lines, payments) whose totals add up across tables.",
-  "category": "domain-case",
+  "category": "featured",
   "audience": [
     "developers",
     "qa",
@@ -57,6 +57,30 @@
     "complete-store.sql.iximx": "4fe573bdb049168716e3d20659c9f81cb276db7d8f15619ed000cfb1b3c8eb3f",
     "complete-store.sqlite.iximx": "29426a3fcadc7c548ba0b701d0be23f9740c58da66b46fdec4b455d29ad4d52d",
     "data/complete-store.postgresql.sql": "1e8072b20386edd826371878111ba826c1c7de6c1d1cf159dc8c07c649a2a183",
-    "data/complete-store.sqlite": "b24e5da87c9e156b832394680152416f145f2e8567f7f87df375d6c1f69192fc"
-  }
+    "data/complete-store.sqlite": "b24e5da87c9e156b832394680152416f145f2e8567f7f87df375d6c1f69192fc",
+    "preview/blueprint.png": "b08781a0ce32dc5d835903583cf103f6d2a1116cee8253cef022473d90e05807"
+  },
+  "domain": "Online store (8 tables)",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "sql",
+      "label": "PostgreSQL",
+      "blueprint": "complete-store.sql.iximx",
+      "data": "data/complete-store.postgresql.sql",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/complete-store.sql.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/data/complete-store.postgresql.sql"
+    },
+    {
+      "format": "sqlite",
+      "label": "SQLite",
+      "blueprint": "complete-store.sqlite.iximx",
+      "data": "data/complete-store.sqlite",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/complete-store.sqlite.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/data/complete-store.sqlite"
+    }
+  ]
 }

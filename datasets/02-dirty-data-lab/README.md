@@ -1,13 +1,13 @@
-> **Contains intentional dirty data** in `dirty/` (the files in `clean/` have none).
-
 # Dirty Data Lab
 
 One online-store orders table (1,000 rows, `en_US`), generated twice from the same design and the same seed:
 
-- `clean/` — noise and error scenarios turned off. Every relation holds (status vs. dates, product vs. price, email follows the customer's name).
-- `dirty/` — the same rows with realistic problems added on purpose.
+| Output | What it is | Open |
+|---|---|---|
+| **Clean** | noise and error scenarios turned off; every relation holds | [clean/](clean/) |
+| **Dirty** ⚠ | the same rows with realistic problems added on purpose | [dirty/](dirty/) |
 
-Each folder has the CSV and the XLSX output and the two blueprints (`.csv.iximx`, `.xlsx.iximx`).
+Each output has its CSV and XLSX blueprints (`.iximx`) and data, with direct downloads in its README.
 
 ## What is dirty, and how much
 
@@ -22,8 +22,6 @@ Each folder has the CSV and the XLSX output and the two blueprints (`.csv.iximx`
 | Malformed rows (CSV) | whole row | about 2% of rows |
 | Blank lines | whole row | about 1% of rows |
 
-The affected cells are not listed on purpose: finding them is the exercise. Compare your cleaned result with `clean/`.
+The affected cells are not listed on purpose: finding them is the exercise. Compare your cleaned result with the clean output. Phone numbers use only the fictional 555-0100 to 555-0199 range.
 
 **Ixim does not clean data.** It generates clean and dirty scenarios so you can test and teach cleaning, validation and import code.
-
-Regenerate with Ixim 2027.1.0. Checksums: `metadata.json`.

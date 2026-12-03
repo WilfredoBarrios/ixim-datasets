@@ -2,7 +2,7 @@
   "id": "blank-blueprint",
   "title": "Blank Blueprint",
   "description": "A minimal CSV blueprint (3 fields, 10 rows) to open in Ixim and start editing.",
-  "category": "template",
+  "category": "featured",
   "audience": [
     "developers",
     "qa",
@@ -35,6 +35,23 @@
   "fictional": true,
   "dirty_data": false,
   "sha256": {
-    "blank-blueprint.csv.iximx": "5accf617a51434b426460fa183adc4531b7c51f568136238110800d42f669634"
-  }
+    "blank-blueprint.csv.iximx": "bcef7806fa17fd6ae36b3cb8d3a256a625370632ad8833c151deb4499d31b23f",
+    "data/blank-blueprint.csv": "d84c1785057926bfd2a6d12b3302a61c5d3c0589eb44b959a86a72484a9b86e3",
+    "preview/blueprint.png": "ba0c76d4896f6e9108358226b3b036b098e6a4901488c92467da61ed15bd23a7"
+  },
+  "domain": "Starter template",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "csv",
+      "label": "",
+      "blueprint": "blank-blueprint.csv.iximx",
+      "data": "data/blank-blueprint.csv",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/templates/blank-blueprint/blank-blueprint.csv.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/templates/blank-blueprint/data/blank-blueprint.csv"
+    }
+  ]
 }

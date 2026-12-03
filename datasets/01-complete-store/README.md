@@ -1,59 +1,87 @@
-> **Contains intentional dirty data:** noise on cantidad (out_of_range 30.0%); orphan fk 2.0% (SQL script only).
 # Complete Store
 
-An online store in 8 related tables whose totals add up: order subtotals come up from their lines, taxes and discounts come down from regions and promotions, and every foreign key points to a real row.
+An online store in 8 related tables (regions, employees, promotions, products, customers, orders, order lines, payments) whose totals add up across tables. ⚠ **Contains intentional noise.**
 
-- **Formats:** PostgreSQL script (`data/complete-store.postgresql.sql`) and SQLite (`data/complete-store.sqlite`), one blueprint each.
-- **Rows:** regiones 4, empleados 10, promociones 8, productos 25, clientes 120, pedidos 480, lineas 1920, pagos 720.
-- **Messenger pairs:** 28 (values that travel up or down between tables).
-- **Data locale:** `es_MX` — table and column names are in Spanish in this preview.
+### [⬇ Download blueprint (.iximx) · PostgreSQL](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/complete-store.sql.iximx) · [⬇ Download data · PostgreSQL](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/data/complete-store.postgresql.sql)
+### [⬇ Download blueprint (.iximx) · SQLite](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/complete-store.sqlite.iximx) · [⬇ Download data · SQLite](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/data/complete-store.sqlite)
 
-## Schema
+![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
-```mermaid
-erDiagram
-    regiones ||--o{ empleados : "region_id"
-    regiones ||--o{ clientes : "region_id"
-    clientes ||--o{ pedidos : "cliente_id"
-    empleados ||--o{ pedidos : "vendedor_id"
-    empleados ||--o{ pedidos : "cajero_id"
-    pedidos ||--o{ lineas : "pedido_id"
-    productos ||--o{ lineas : "producto_id"
-    promociones ||--o{ lineas : "promocion_id"
-    pedidos ||--o{ pagos : "pedido_id"
-```
+## Data preview
 
-## What travels up or down
+Table **regiones**, first 10 rows:
 
-| Written field | Direction | Read from | Written in |
+| region_id | pais | moneda | tasa_impuesto | ventas_region | lineas_region | promedio_linea_region |
+|---|---|---|---|---|---|---|
+| 1 | España | EUR | 0.21 | 413818.02 | 438 | 944.79 |
+| 2 | Colombia | COP | 0.19 | 373008.30 | 480 | 777.10 |
+| 3 | México | MXN | 0.16 | 462072.78 | 553 | 835.57 |
+| 4 | Chile | CLP | 0.19 | 376947.54 | 449 | 839.53 |
+
+Table **empleados**, first 10 rows:
+
+| empleado_id | region_id | nombre | sexo | puesto | fecha_ingreso | pedidos_vendidos | pedidos_cobrados |
+|---|---|---|---|---|---|---|---|
+| 1 | 2 | Luis Sandoval | Masculino | Vendedor | 2021-07-03 | 39 | 44 |
+| 2 | 1 | Mateo Sandoval | Masculino | Supervisor | 2019-11-09 | 54 | 37 |
+| 3 | 1 | Marisela Lira | Femenino | Cajero | 2021-04-12 | 45 | 51 |
+| 4 | 1 | Gerardo Preciado | Masculino | Cajero | 2021-01-26 | 56 | 46 |
+| 5 | 2 | Agustín Hinojosa | Masculino | Supervisor | 2022-06-23 | 52 | 29 |
+| 6 | 2 | Guillermo Zamudio | Masculino | Vendedor | 2020-04-04 | 51 | 55 |
+| 7 | 3 | Jonás Alonzo | Masculino | Vendedor | 2023-04-04 | 47 | 49 |
+| 8 | 1 | Diana Madera | Femenino | Vendedor | 2022-07-10 | 55 | 51 |
+| 9 | 1 | Diego Orosco | Masculino | Cajero | 2022-07-10 | 45 | 65 |
+| 10 | 3 | Jorge Pedroza | Masculino | Vendedor | 2021-06-09 | 36 | 53 |
+
+Table **promociones**, first 10 rows:
+
+| promocion_id | promocion | descuento_pct | usos |
 |---|---|---|---|
-| `w_tasa_cliente` | down | `regiones.tasa_impuesto` (value) → `clientes` |
-| `w_tasa_pedido` | down | `clientes.w_tasa_cliente` (value) → `pedidos` |
-| `w_tasa_linea` | down | `pedidos.w_tasa_pedido` (value) → `lineas` |
-| `w_moneda_cliente` | down | `regiones.moneda` (value) → `clientes` |
-| `w_fecha_linea` | down | `pedidos.fecha_pedido` (value) → `lineas` |
-| `w_precio_linea` | down | `productos.precio_lista` (value) → `lineas` |
-| `w_producto_linea` | down | `productos.nombre_producto` (value) → `lineas` |
-| `w_descuento_linea` | down | `promociones.descuento_pct` (value) → `lineas` |
-| `w_subtotal` | up | `lineas.importe` (sum) → `pedidos` |
-| `w_lineas_express` | up | `lineas.cargo_express` (count) → `pedidos` |
-| `w_num_lineas` | up | `lineas.?` (count_records) → `pedidos` |
-| `w_importe_min` | up | `lineas.importe` (min) → `pedidos` |
-| `w_importe_max` | up | `lineas.importe` (max) → `pedidos` |
-| `w_importe_prom` | up | `lineas.importe` (average) → `pedidos` |
-| `w_primer_producto` | up | `lineas.w_producto_linea` (first) → `pedidos` |
-| `w_ultimo_producto` | up | `lineas.w_producto_linea` (last) → `pedidos` |
-| `w_productos` | up | `lineas.w_producto_linea` (concat) → `pedidos` |
-| `w_resumen_pedido` | up | `lineas.importe` (None) → `pedidos` |
-| `w_resumen_cliente` | up | `pedidos.w_resumen_pedido` (combine) → `clientes` |
-| `w_resumen_region` | up | `clientes.w_resumen_cliente` (combine) → `regiones` |
-| `w_con_impuesto` | up | `lineas.importe_con_impuesto` (sum) → `pedidos` |
-| `w_unidades` | up | `lineas.cantidad` (sum) → `productos` |
-| `w_vendido` | up | `lineas.importe` (sum) → `productos` |
-| `w_usos` | up | `lineas.?` (count_records) → `promociones` |
-| `w_pedidos_vendidos` | up | `pedidos.?` (count_records) → `empleados` |
-| `w_pedidos_cobrados` | up | `pedidos.?` (count_records) → `empleados` |
-| `w_pagado` | up | `pagos.monto` (sum) → `pedidos` |
-| `w_total_compras` | up | `pedidos.total_pedido` (sum) → `clientes` |
+| 1 | Verano | 18 | 139 |
+| 2 | Buen Fin | 20 | 148 |
+| 3 | Navidad | 9 | 154 |
+| 4 | Aniversario | 28 | 135 |
+| 5 | Fin de temporada | 8 | 159 |
+| 6 | Día de las madres | 8 | 148 |
+| 7 | Hot Sale | 30 | 115 |
+| 8 | Regreso a clases | 18 | 138 |
 
-Regenerate it by opening the `.iximx` in Ixim 2027.1.0. Checksums: `metadata.json`.
+Table **productos**, first 10 rows:
+
+| producto_id | nombre_producto | categoria | precio_lista | unidades_vendidas | total_vendido |
+|---|---|---|---|---|---|
+| 1 | Silla | Muebles | 232.45 | 225 | 47385.00 |
+| 2 | Silla | Muebles | 338.09 | 274 | 82446.61 |
+| 3 | Teclado | Periféricos | 147.00 | 230 | 30402.54 |
+| 4 | Silla | Muebles | 125.92 | 161 | 18136.26 |
+| 5 | Monitor | Cómputo | 238.95 | 215 | 46588.12 |
+| 6 | Teclado | Periféricos | 75.88 | 232 | 15560.70 |
+| 7 | Laptop | Cómputo | 775.02 | 196 | 137039.06 |
+| 8 | Silla | Muebles | 226.22 | 273 | 55686.27 |
+| 9 | Monitor | Cómputo | 425.98 | 242 | 92999.96 |
+| 10 | Laptop | Cómputo | 708.03 | 243 | 154725.79 |
+
+…and 4 more tables.
+
+## Details
+
+| | |
+|---|---|
+| Format | SQL, SQLite |
+| Level | Advanced |
+| Domain | Online store (8 tables) |
+| Rows | regiones: 4, empleados: 10, promociones: 8, productos: 25, clientes: 120, pedidos: 480, lineas: 1,920, pagos: 720 |
+| Seed | 20261201 |
+| Data locale | `es_MX` |
+| Ixim version | 2027.1.0 |
+| License | CC BY 4.0 · fictional data |
+
+> Table and column names and the data are in Spanish (es_MX) in this preview; an English version is planned for a later round.
+
+## How to open it in Ixim
+
+1. Download the blueprint (`.iximx`) with the link above.
+2. In Ixim, go to **Database → SQL** and click **Load blueprint**.
+3. Choose the file, then click **Generate & Export**. The same seed gives the same data.
+
+[← All datasets](../../CATALOG.md)

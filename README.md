@@ -12,14 +12,22 @@ Everything here is synthetic: no real people, companies or transactions.
 
 > **Preview — Ixim Studio launches January 1, 2027. Datasets will be regenerated with the public release.**
 
+## [📂 Browse all datasets and download blueprints →](CATALOG.md)
+
+| | Featured | Blueprint |
+|---|---|---|
+| <a href="datasets/01-complete-store/"><img src="datasets/01-complete-store/preview/blueprint.png" width="160" alt="Complete Store"></a> | **[Complete Store](datasets/01-complete-store/)** — 8 related tables | [⬇ .iximx (PostgreSQL)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/complete-store.sql.iximx) · [⬇ .iximx (SQLite)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/complete-store.sqlite.iximx) |
+| <a href="datasets/02-dirty-data-lab/dirty/"><img src="datasets/02-dirty-data-lab/dirty/preview/blueprint.png" width="160" alt="Dirty Data Lab"></a> | **[Dirty Data Lab](datasets/02-dirty-data-lab/)** — the same orders, clean and dirty | [⬇ .iximx (clean)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/clean/dirty-data-lab-clean.csv.iximx) · [⬇ .iximx (dirty)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/dirty/dirty-data-lab-dirty.csv.iximx) |
+| <a href="templates/blank-blueprint/"><img src="templates/blank-blueprint/preview/blueprint.png" width="160" alt="Blank Blueprint"></a> | **[Blank Blueprint](templates/blank-blueprint/)** — a three-field starting point | [⬇ .iximx](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/templates/blank-blueprint/blank-blueprint.csv.iximx) |
+
 ## Choose by profile
 
 | You are… | Start with | Why |
 |---|---|---|
-| **QA / testing** | [Dirty Data Lab](datasets/02-dirty-data-lab/) · [CSV samples](format-samples/csv/) | duplicates, malformed and blank rows, bad emails — on purpose |
-| **Data science** | [Dirty Data Lab](datasets/02-dirty-data-lab/) · [Parquet](format-samples/parquet/) · [NumPy](format-samples/numpy/) | a clean and a dirty copy of the same data, ready to compare |
+| **QA / testing** | [Dirty Data Lab](datasets/02-dirty-data-lab/) · [CSV samples](CATALOG.md#csv) | duplicates, malformed and blank rows, bad emails — on purpose |
+| **Data science** | [Dirty Data Lab](datasets/02-dirty-data-lab/) · [Parquet](CATALOG.md#parquet) · [NumPy](CATALOG.md#numpy) | a clean and a dirty copy of the same data, ready to compare |
 | **Teachers** | [Complete Store](datasets/01-complete-store/) · [Dirty Data Lab](datasets/02-dirty-data-lab/) | a relational schema for SQL classes and a cleaning exercise with its answer |
-| **Developers** | [Complete Store](datasets/01-complete-store/) · [JSON](format-samples/json/) · [SQL](format-samples/sql/) | foreign keys that resolve, totals that add up, nested documents |
+| **Developers** | [Complete Store](datasets/01-complete-store/) · [JSON](CATALOG.md#json) · [SQL](CATALOG.md#sql) | foreign keys that resolve, totals that add up, nested documents |
 
 ## Featured
 
@@ -27,7 +35,7 @@ Everything here is synthetic: no real people, companies or transactions.
   up from their lines, with taxes and discounts coming down from regions and promotions.
 - **[Dirty Data Lab](datasets/02-dirty-data-lab/)** — one orders table in CSV and XLSX, generated clean and dirty
   from the same blueprint and seed.
-- **[Format samples](format-samples/)** — 45 samples: 15 formats × 3 levels (basic, intermediate, advanced).
+- **[Format samples](CATALOG.md)** — 45 samples: 15 formats × 3 levels (basic, intermediate, advanced).
 - **[Blank Blueprint](templates/blank-blueprint/)** — a three-field starting point.
 
 Full list with formats, audiences and row counts: **[CATALOG.md](CATALOG.md)**
@@ -47,7 +55,8 @@ Ixim version, the seed, the data locale and the SHA-256 of every file, so you ca
 
 ## Each folder contains
 
-- the blueprint (`.iximx`) and the generated data;
+- the blueprint (`.iximx`) and the generated data (a ZIP when there are many files);
+- `preview/`: a capture of the blueprint open in Ixim (and the first page, for PDFs);
 - a short `README.md` (the first line says so when the data is dirty on purpose);
 - `metadata.json`: title, audience, difficulty, formats, tables and rows, seed, data locale, Ixim version,
   dirty-data details and checksums.

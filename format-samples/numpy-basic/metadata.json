@@ -1,0 +1,55 @@
+{
+  "id": "format-sample-numpy-basic",
+  "title": "Numeric matrix ready to load",
+  "description": "A data scientist needs a feature matrix to test their code with np.load, with no cleaning or conversion. This NPY file is a flat numeric array with a single type.",
+  "category": "format-sample",
+  "audience": [
+    "data-science"
+  ],
+  "difficulty": "basic",
+  "tags": [
+    "numpy",
+    "basic",
+    "format-sample"
+  ],
+  "formats": [
+    "numpy"
+  ],
+  "tables": [
+    "numeric-matrix-ready-to-load"
+  ],
+  "rows_per_table": {
+    "numeric-matrix-ready-to-load": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/numeric-matrix-ready-to-load.npy": "a75fe5d9577a2516e8d6e880f3704f8db3359605709ac0196b7a7b64100370da",
+    "numeric-matrix-ready-to-load.numpy.iximx": "531dc77f20f86dd3ef8028ff31fc25226513d85fa6cbfa45a59c07656335ef91",
+    "preview/blueprint.png": "e70646e615ffc0b87c872d112af40cf8ca61b7f36ede31e8695d2256606eae25"
+  },
+  "domain": "Machine learning",
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "downloads": [
+    {
+      "format": "npy",
+      "label": "",
+      "blueprint": "numeric-matrix-ready-to-load.numpy.iximx",
+      "data": "data/numeric-matrix-ready-to-load.npy",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/numpy-basic/numeric-matrix-ready-to-load.numpy.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/numpy-basic/data/numeric-matrix-ready-to-load.npy"
+    }
+  ]
+}

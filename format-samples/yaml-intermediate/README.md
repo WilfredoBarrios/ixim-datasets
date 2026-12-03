@@ -1,0 +1,52 @@
+# Configuration per environment
+
+Development and production aren't configured the same: production has more replicas, TLS enabled and WARN logs.
+
+### [⬇ Download blueprint (.iximx)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/yaml-intermediate/configuration-per-environment.yaml.iximx) · [⬇ Download data](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/yaml-intermediate/data/configuration-per-environment.yaml)
+
+![The Ixim Blueprint open in Ixim](preview/blueprint.png)
+
+## Data preview
+
+First record:
+
+```yaml
+servicio: auth
+ambiente: produccion
+puerto: 8001
+activo: false
+version: 2.16.4
+responsable: Karina Zapata
+replicas: 6
+nivel_log: WARN
+tls: true
+timeout_s: 9
+region: us-west-2
+cpu_limite_m: 305
+memoria_mb: 508
+```
+
+## Details
+
+| | |
+|---|---|
+| Format | YAML |
+| Level | Intermediate |
+| Domain | DevOps config |
+| Rows | 300 |
+| Seed | 2026 |
+| Data locale | `es_MX` |
+| Ixim version | 2027.1.0 |
+| License | CC BY 4.0 · fictional data |
+
+Development and production aren't configured the same: production has more replicas, TLS enabled and WARN logs. Random test files mix DEBUG in production and a single replica on a critical cluster. Here the environment decides how each service is configured.
+
+> Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.
+
+## How to open it in Ixim
+
+1. Download the blueprint (`.iximx`) with the link above.
+2. In Ixim, go to **Structured → YAML** and click **Load blueprint**.
+3. Choose the file, then click **Generate & Export**. The same seed gives the same data.
+
+[← All datasets](../../CATALOG.md)
