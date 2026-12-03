@@ -1,0 +1,62 @@
+{
+  "id": "complete-store",
+  "title": "Complete Store",
+  "description": "An online store in 8 related tables (regions, employees, promotions, products, customers, orders, order lines, payments) whose totals add up across tables.",
+  "category": "domain-case",
+  "audience": [
+    "developers",
+    "qa",
+    "teachers",
+    "data-science"
+  ],
+  "difficulty": "advanced",
+  "tags": [
+    "sql",
+    "sqlite",
+    "relational",
+    "foreign-keys",
+    "messenger-fields"
+  ],
+  "formats": [
+    "sql",
+    "sqlite"
+  ],
+  "tables": [
+    "regiones",
+    "empleados",
+    "promociones",
+    "productos",
+    "clientes",
+    "pedidos",
+    "lineas",
+    "pagos"
+  ],
+  "rows_per_table": {
+    "regiones": 4,
+    "empleados": 10,
+    "promociones": 8,
+    "productos": 25,
+    "clientes": 120,
+    "pedidos": 480,
+    "lineas": 1920,
+    "pagos": 720
+  },
+  "levels": 1,
+  "messenger_pairs": 28,
+  "seed": 20261201,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": true,
+  "dirty_data_details": "noise on cantidad (out_of_range 30.0%); orphan fk 2.0% (SQL script only)",
+  "notes": "Table and column names and the data are in Spanish (es_MX) in this preview; an English version is planned for a later round.",
+  "sha256": {
+    "complete-store.sql.iximx": "4fe573bdb049168716e3d20659c9f81cb276db7d8f15619ed000cfb1b3c8eb3f",
+    "complete-store.sqlite.iximx": "29426a3fcadc7c548ba0b701d0be23f9740c58da66b46fdec4b455d29ad4d52d",
+    "data/complete-store.postgresql.sql": "1e8072b20386edd826371878111ba826c1c7de6c1d1cf159dc8c07c649a2a183",
+    "data/complete-store.sqlite": "b24e5da87c9e156b832394680152416f145f2e8567f7f87df375d6c1f69192fc"
+  }
+}

@@ -1,0 +1,1800 @@
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "2.6.7"
+  "responsable": "Delia Olivas"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "1.86.7"
+  "responsable": "Mayte Dueñas"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "4.34.6"
+  "responsable": "Gilberto Ruelas"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "1.3.3"
+  "responsable": "Rodolfo Aragón"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "2.7.6"
+  "responsable": "Pablo Naranjo"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "3.99.8"
+  "responsable": "Bruno Crespo"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "3.17.18"
+  "responsable": "Martín Laureano"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "4.1.1"
+  "responsable": "Daniela Roldán"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "2.29.2"
+  "responsable": "Gregorio Salinas"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "3.22.0"
+  "responsable": "Daniel Rosario"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "4.09.5"
+  "responsable": "Esperanza Mojica"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "4.3.5"
+  "responsable": "Susana Mesa"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "4.8.3"
+  "responsable": "Claudio Loera"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "2.72.64"
+  "responsable": "Camila Dueñas"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "3.67.9"
+  "responsable": "Rolando Anaya"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "1.1.7"
+  "responsable": "Gloria Macías"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "1.60.5"
+  "responsable": "Aurelio Lemus"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "3.1.25"
+  "responsable": "Claudio Nieves"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "2.07.37"
+  "responsable": "Bruno Mireles"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "2.6.50"
+  "responsable": "Bernabé Jáquez"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "2.9.08"
+  "responsable": "José Eduardo Mireles"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "3.52.0"
+  "responsable": "Martha Mireles"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "2.4.98"
+  "responsable": "Ricardo Guerra"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "2.7.78"
+  "responsable": "Cristobal Arce"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "4.29.8"
+  "responsable": "Francisca de la Rosa"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "4.44.55"
+  "responsable": "Elvia Piña"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "2.0.90"
+  "responsable": "Esperanza Jaimes"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": false
+  "version": "2.71.4"
+  "responsable": "Perla Escalante"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "1.1.34"
+  "responsable": "Lorenzo Mena"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "2.47.52"
+  "responsable": "Gabino Nieto"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "1.0.83"
+  "responsable": "Araceli Vargas"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "4.0.1"
+  "responsable": "Gilberto Huerta"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "1.58.5"
+  "responsable": "Federico Melgar"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "1.38.9"
+  "responsable": "Minerva Prieto"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "3.9.7"
+  "responsable": "Diego Olivo"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "4.76.5"
+  "responsable": "Alejandro Sánchez"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "2.5.78"
+  "responsable": "Amalia Zambrano"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "1.9.73"
+  "responsable": "Elias Sierra"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "4.42.8"
+  "responsable": "José Luis Sotelo"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "3.8.87"
+  "responsable": "Ramiro Gonzales"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "3.7.6"
+  "responsable": "Adán Tamez"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "1.16.5"
+  "responsable": "Joaquín Franco"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "3.62.49"
+  "responsable": "Frida Portillo"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "2.04.1"
+  "responsable": "Perla Abreu"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "3.0.07"
+  "responsable": "Ramiro Orta"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "4.0.68"
+  "responsable": "Norma Cedillo"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "1.90.0"
+  "responsable": "Rosa Gamez"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "2.7.3"
+  "responsable": "Josefina Hinojosa"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "1.5.46"
+  "responsable": "Magdalena Terán"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "1.0.68"
+  "responsable": "María Luisa Báez"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "1.16.5"
+  "responsable": "Julio César Negrón"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "3.1.73"
+  "responsable": "Zacarías Montañez"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "3.39.92"
+  "responsable": "Cecilia Cedillo"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "2.61.4"
+  "responsable": "Jesús Arenas"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "3.8.5"
+  "responsable": "José Eduardo Terán"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "1.91.5"
+  "responsable": "Rufino Martínez"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "3.97.4"
+  "responsable": "Israel Angulo"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "1.9.4"
+  "responsable": "Isabel Alva"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "4.92.7"
+  "responsable": "Daniel Hurtado"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "3.72.08"
+  "responsable": "María Elena Ferrer"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "3.9.20"
+  "responsable": "Marco Antonio Limón"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "4.95.1"
+  "responsable": "Luis Otero"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "2.12.63"
+  "responsable": "Rolando Ramos"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "4.5.6"
+  "responsable": "Leonardo Hurtado"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "3.5.5"
+  "responsable": "Rocío Laboy"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "4.43.8"
+  "responsable": "Patricio Solorio"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "4.4.11"
+  "responsable": "Karina Barreto"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "1.6.8"
+  "responsable": "Estela Saucedo"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "3.6.8"
+  "responsable": "Gabino Romo"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "4.17.47"
+  "responsable": "Linda Gutiérrez"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "4.12.8"
+  "responsable": "Eloisa Iglesias"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "1.3.47"
+  "responsable": "Mitzy Griego"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "1.29.9"
+  "responsable": "Arturo Tirado"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "4.12.1"
+  "responsable": "Frida Cintrón"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "1.5.64"
+  "responsable": "Zacarías de León"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "1.4.11"
+  "responsable": "Karina Rael"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "2.1.6"
+  "responsable": "Mercedes Feliciano"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "1.21.8"
+  "responsable": "Claudio Paredes"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "2.5.0"
+  "responsable": "Vanesa Guillen"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "1.12.9"
+  "responsable": "Rosa Melgar"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "4.13.96"
+  "responsable": "Homero Campos"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "1.2.86"
+  "responsable": "Helena Pantoja"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "4.8.03"
+  "responsable": "Amelia Ornelas"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "3.2.87"
+  "responsable": "Leticia Canales"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": false
+  "version": "1.8.21"
+  "responsable": "Indira Sevilla"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "2.79.6"
+  "responsable": "Omar Ayala"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "3.60.11"
+  "responsable": "Ana Luisa Suárez"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "1.3.75"
+  "responsable": "Miguel Durán"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "2.3.96"
+  "responsable": "Raquel Parra"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "1.5.5"
+  "responsable": "Manuel Cornejo"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "1.87.91"
+  "responsable": "Francisca Madrid"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "3.6.9"
+  "responsable": "Uriel Sevilla"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "3.3.81"
+  "responsable": "Eloy Esquibel"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "1.4.9"
+  "responsable": "Aurelio Sauceda"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "1.5.33"
+  "responsable": "Tomás Ordóñez"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "2.90.1"
+  "responsable": "Dolores Delgado"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "1.6.89"
+  "responsable": "Clara Solorzano"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "4.5.86"
+  "responsable": "Estefanía Rivero"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "2.0.50"
+  "responsable": "Dalia Colón"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "4.42.88"
+  "responsable": "Eloisa Lemus"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "4.69.1"
+  "responsable": "Rafaél Ruelas"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "3.4.08"
+  "responsable": "Alfonso Carrero"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "2.8.36"
+  "responsable": "Patricia Quesada"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "1.3.7"
+  "responsable": "Timoteo Montenegro"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "3.1.2"
+  "responsable": "Catalina Puente"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "3.44.8"
+  "responsable": "Humberto Durán"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "3.32.3"
+  "responsable": "Gabino Rendón"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "2.38.6"
+  "responsable": "Martha Anguiano"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "3.6.53"
+  "responsable": "Bernardo Serna"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "2.5.56"
+  "responsable": "Eric Piña"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "1.6.4"
+  "responsable": "Fernando Valadez"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "3.6.9"
+  "responsable": "Rosario Esquivel"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "2.73.83"
+  "responsable": "Pedro Solorzano"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "4.00.31"
+  "responsable": "Karina Armendáriz"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "2.11.84"
+  "responsable": "Rebeca Corona"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "3.23.0"
+  "responsable": "Virginia Gil"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "3.8.00"
+  "responsable": "Jacinto Vargas"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "2.2.18"
+  "responsable": "Esparta Montenegro"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "3.43.3"
+  "responsable": "María Luisa Leyva"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "1.5.06"
+  "responsable": "Espartaco Calderón"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "2.2.98"
+  "responsable": "Nancy Quintana"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "4.05.0"
+  "responsable": "Soledad Carmona"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "3.22.13"
+  "responsable": "Angélica Gallardo"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "3.41.92"
+  "responsable": "Gloria Rangel"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "4.5.97"
+  "responsable": "René Jaramillo"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "2.7.5"
+  "responsable": "Adriana Lovato"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "4.2.29"
+  "responsable": "Jesús Jimínez"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "4.15.6"
+  "responsable": "Bruno de Anda"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "2.8.56"
+  "responsable": "Amelia Arguello"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "2.1.27"
+  "responsable": "Carlota Pelayo"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "3.57.0"
+  "responsable": "Isabel Serrato"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.69.24"
+  "responsable": "Alvaro Becerra"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "2.9.0"
+  "responsable": "Concepción Cardenas"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "1.81.8"
+  "responsable": "Benito Vélez"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "2.09.46"
+  "responsable": "Aldo Mercado"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "3.2.2"
+  "responsable": "Catalina Polanco"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "2.0.3"
+  "responsable": "Alonso Escobedo"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "1.1.7"
+  "responsable": "María Vanegas"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "3.0.23"
+  "responsable": "Francisca Patiño"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "1.4.0"
+  "responsable": "Paola Núñez"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "3.46.0"
+  "responsable": "Carolina Madrid"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "2.5.48"
+  "responsable": "César Garay"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "4.46.1"
+  "responsable": "Karla Madera"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "2.5.10"
+  "responsable": "Catalina Burgos"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "1.9.8"
+  "responsable": "Enrique Carrasco"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "4.3.8"
+  "responsable": "Pascual Jiménez"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "3.43.7"
+  "responsable": "Tania Gurule"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "2.3.6"
+  "responsable": "Alta Gracia Espino"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "2.1.4"
+  "responsable": "Miguel Ángel Rendón"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "1.4.4"
+  "responsable": "Ana Luisa Santacruz"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "4.48.2"
+  "responsable": "Genaro Espino"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "1.60.5"
+  "responsable": "Irene Raya"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "1.4.84"
+  "responsable": "Karla Olivárez"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "2.88.69"
+  "responsable": "José Luis Almanza"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "1.3.60"
+  "responsable": "Teresa Badillo"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "2.1.7"
+  "responsable": "Rafaél Valenzuela"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "4.70.6"
+  "responsable": "Rosario Tamez"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "1.0.23"
+  "responsable": "Ana Carbajal"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "4.8.17"
+  "responsable": "Tania Gamez"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "3.4.8"
+  "responsable": "Fabiola Gallardo"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "2.9.31"
+  "responsable": "Graciela Dueñas"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "2.7.1"
+  "responsable": "Javier Reynoso"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "4.05.19"
+  "responsable": "Marcos Arteaga"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "3.3.47"
+  "responsable": "Débora Monroy"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "4.47.70"
+  "responsable": "Andrés Marroquín"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "3.1.42"
+  "responsable": "Leonardo Cruz"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "4.1.2"
+  "responsable": "Mauricio Villaseñor"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "3.6.91"
+  "responsable": "Inés Curiel"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "3.43.3"
+  "responsable": "Bruno Verdugo"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "3.5.41"
+  "responsable": "Teresa Rosales"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "2.9.53"
+  "responsable": "Soledad Gallegos"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "4.9.14"
+  "responsable": "Bruno Romero"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "3.0.50"
+  "responsable": "Dulce Valdez"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "4.0.4"
+  "responsable": "Ofelia Vargas"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "4.7.7"
+  "responsable": "Oswaldo Dávila"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "1.3.9"
+  "responsable": "Victoria Ureña"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "3.96.5"
+  "responsable": "Elias Aguirre"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "4.44.73"
+  "responsable": "Elena Palacios"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": false
+  "version": "4.43.66"
+  "responsable": "Claudia Ramírez"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": false
+  "version": "4.4.08"
+  "responsable": "Yeni Puga"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "3.82.2"
+  "responsable": "Mayte Leiva"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "3.0.33"
+  "responsable": "Fidel Muñoz"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "3.24.98"
+  "responsable": "Rocío Maldonado"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "2.68.76"
+  "responsable": "José María Valdivia"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "2.6.7"
+  "responsable": "Esteban Elizondo"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "4.6.90"
+  "responsable": "Óscar Matías"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "2.40.2"
+  "responsable": "Carla Sierra"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "4.45.97"
+  "responsable": "María Elena Granado"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "2.0.4"
+  "responsable": "Micaela Cuellar"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "1.9.6"
+  "responsable": "Rocío Saldivar"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "1.0.44"
+  "responsable": "Gabino Noriega"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "3.57.0"
+  "responsable": "Gerardo Mena"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "1.34.7"
+  "responsable": "Dolores Meraz"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "1.45.96"
+  "responsable": "Benjamín Bermúdez"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "1.07.10"
+  "responsable": "Ernesto Almonte"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "3.07.5"
+  "responsable": "Elisa Trujillo"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "2.34.3"
+  "responsable": "Flavio Benavides"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "4.28.59"
+  "responsable": "Leticia Suárez"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "1.4.62"
+  "responsable": "Eduardo Jaime"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "3.29.65"
+  "responsable": "Carmen Cabrera"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "3.67.36"
+  "responsable": "Gerardo Navarro"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "2.6.20"
+  "responsable": "Wendolin Jaime"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "1.67.58"
+  "responsable": "Reynaldo Ruelas"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": false
+  "version": "1.23.1"
+  "responsable": "Abelardo Quezada"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "3.1.05"
+  "responsable": "Alma Ulloa"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "3.58.79"
+  "responsable": "Karina Rodríguez"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "4.00.48"
+  "responsable": "Mauricio Lebrón"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "2.8.23"
+  "responsable": "Marco Antonio Pabón"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "1.31.1"
+  "responsable": "Luisa Garica"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "4.34.30"
+  "responsable": "Eugenio Corona"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "1.7.95"
+  "responsable": "Bruno Rubio"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "1.1.28"
+  "responsable": "Teodoro Rojo"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "3.52.7"
+  "responsable": "Espartaco Brito"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "2.7.4"
+  "responsable": "Norma Colunga"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "4.2.5"
+  "responsable": "Omar Bernal"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "3.5.9"
+  "responsable": "Rodrigo Valdivia"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "1.9.76"
+  "responsable": "Ignacio Zamora"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "1.37.0"
+  "responsable": "Genaro Franco"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "1.6.46"
+  "responsable": "Linda Téllez"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "4.5.12"
+  "responsable": "Luis Miguel Lomeli"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "1.31.2"
+  "responsable": "Abel Rascón"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.5.73"
+  "responsable": "Sergio Laboy"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "4.04.48"
+  "responsable": "Ramiro Vargas"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "2.5.19"
+  "responsable": "Mercedes Miramontes"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "3.6.04"
+  "responsable": "Reynaldo Menchaca"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "2.1.4"
+  "responsable": "Inés Caldera"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "3.74.1"
+  "responsable": "Homero Pedroza"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "3.27.94"
+  "responsable": "Marco Antonio Jimínez"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.42.87"
+  "responsable": "Gabino Córdova"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "3.68.64"
+  "responsable": "Alta Gracia Godoy"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "4.2.13"
+  "responsable": "Mauricio Abrego"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "2.9.3"
+  "responsable": "Lorenzo Carrasco"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "2.0.6"
+  "responsable": "Benjamín Acosta"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "4.0.5"
+  "responsable": "Benito Barela"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "1.01.8"
+  "responsable": "Jacinto Montemayor"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "4.68.8"
+  "responsable": "Abel Báez"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "2.81.4"
+  "responsable": "Sara Camacho"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "3.93.3"
+  "responsable": "Elsa Castillo"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "1.57.3"
+  "responsable": "Jorge Luis Calderón"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "1.9.88"
+  "responsable": "Felix Brito"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "2.30.09"
+  "responsable": "Cecilia Leyva"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "1.61.51"
+  "responsable": "María del Carmen Treviño"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "4.4.5"
+  "responsable": "Mónica Macías"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "4.6.53"
+  "responsable": "Felipe Valentín"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "4.00.4"
+  "responsable": "María Luisa Sevilla"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "1.2.7"
+  "responsable": "Martha Berríos"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "4.83.1"
+  "responsable": "José Luis Ceja"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "4.3.9"
+  "responsable": "Ariadna Abreu"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "2.31.36"
+  "responsable": "Rodolfo Villalpando"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "1.9.8"
+  "responsable": "Abril Cardona"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "1.3.63"
+  "responsable": "Verónica Robledo"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "1.65.8"
+  "responsable": "Claudio Arreola"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "4.13.6"
+  "responsable": "Armando Díaz"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "1.4.13"
+  "responsable": "Rodolfo Ballesteros"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "2.3.3"
+  "responsable": "Débora Camarillo"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "1.24.5"
+  "responsable": "Abel Briones"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "3.03.75"
+  "responsable": "Gloria Esquibel"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "2.6.4"
+  "responsable": "Georgina Bermúdez"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "1.6.1"
+  "responsable": "Rosario Lucio"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": false
+  "version": "2.7.98"
+  "responsable": "Paulina Casárez"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "4.11.74"
+  "responsable": "Timoteo Barrera"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "4.6.1"
+  "responsable": "Esteban del Río"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "2.6.27"
+  "responsable": "Guillermo Nava"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "1.20.06"
+  "responsable": "Gerónimo Tamayo"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "2.2.1"
+  "responsable": "Gloria Reynoso"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "1.9.3"
+  "responsable": "Vicente Saavedra"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "4.27.0"
+  "responsable": "Josefina Berríos"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "2.0.28"
+  "responsable": "Soledad Reyes"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "2.5.86"
+  "responsable": "Cristina Pedraza"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "4.14.9"
+  "responsable": "Soledad de León"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "4.04.82"
+  "responsable": "Elsa Espinoza"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "2.7.1"
+  "responsable": "Elisa Burgos"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "4.46.80"
+  "responsable": "Isaac Medina"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "3.3.3"
+  "responsable": "Germán Jimínez"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "2.6.99"
+  "responsable": "Minerva Anguiano"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "3.0.8"
+  "responsable": "Julia Esquivel"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "3.4.7"
+  "responsable": "Daniela Lucero"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "2.24.39"
+  "responsable": "Eugenio Gallegos"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "3.89.9"
+  "responsable": "Ramón Becerra"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "2.6.1"
+  "responsable": "Amanda Grijalva"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "1.7.8"
+  "responsable": "Gabino Rivero"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "3.5.55"
+  "responsable": "Jacobo Gamboa"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": false
+  "version": "2.68.54"
+  "responsable": "Elvia Olivas"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "1.08.32"
+  "responsable": "Dulce María Covarrubias"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "4.73.97"
+  "responsable": "Abelardo Sevilla"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "2.80.1"
+  "responsable": "Frida Rubio"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "4.88.48"
+  "responsable": "Miguel Coronado"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "2.00.6"
+  "responsable": "Pablo Ceja"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "3.62.60"
+  "responsable": "Amelia Negrón"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "4.8.2"
+  "responsable": "Darío Anguiano"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "2.8.1"
+  "responsable": "Alma Medrano"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "4.58.93"
+  "responsable": "Gabriel Zayas"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "3.42.53"
+  "responsable": "Gabriel Segura"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "2.5.6"
+  "responsable": "Alfredo Sauceda"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "1.74.7"
+  "responsable": "Ana Lebrón"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "1.35.09"
+  "responsable": "Mónica Esquivel"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "3.09.6"
+  "responsable": "Flavio Abrego"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "4.06.61"
+  "responsable": "Luis Manuel Ceja"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "2.00.33"
+  "responsable": "Juan Montenegro"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "1.0.2"
+  "responsable": "Cecilia Piña"

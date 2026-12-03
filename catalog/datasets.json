@@ -1,0 +1,1761 @@
+{
+  "version": "0.1.0",
+  "datasets": [
+    {
+      "id": "dirty-data-lab",
+      "path": "datasets/02-dirty-data-lab",
+      "title": "Dirty Data Lab",
+      "category": "domain-case",
+      "difficulty": "intermediate",
+      "formats": [
+        "csv",
+        "xlsx"
+      ],
+      "audience": [
+        "data-science",
+        "teachers",
+        "qa"
+      ],
+      "tags": [
+        "csv",
+        "xlsx",
+        "data-cleaning",
+        "dirty-data",
+        "duplicates",
+        "teaching"
+      ],
+      "tables": [
+        "orders"
+      ],
+      "rows_per_table": {
+        "orders": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "en_US",
+      "dirty_data": true,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The same orders blueprint and seed in two outputs: clean (noise and error scenarios off) and dirty (realistic per-cell noise, duplicates, malformed and blank rows)."
+    },
+    {
+      "id": "complete-store",
+      "path": "datasets/01-complete-store",
+      "title": "Complete Store",
+      "category": "domain-case",
+      "difficulty": "advanced",
+      "formats": [
+        "sql",
+        "sqlite"
+      ],
+      "audience": [
+        "developers",
+        "qa",
+        "teachers",
+        "data-science"
+      ],
+      "tags": [
+        "sql",
+        "sqlite",
+        "relational",
+        "foreign-keys",
+        "messenger-fields"
+      ],
+      "tables": [
+        "regiones",
+        "empleados",
+        "promociones",
+        "productos",
+        "clientes",
+        "pedidos",
+        "lineas",
+        "pagos"
+      ],
+      "rows_per_table": {
+        "regiones": 4,
+        "empleados": 10,
+        "promociones": 8,
+        "productos": 25,
+        "clientes": 120,
+        "pedidos": 480,
+        "lineas": 1920,
+        "pagos": 720
+      },
+      "levels": 1,
+      "messenger_pairs": 28,
+      "seed": 20261201,
+      "data_locale": "es_MX",
+      "dirty_data": true,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "An online store in 8 related tables (regions, employees, promotions, products, customers, orders, order lines, payments) whose totals add up across tables."
+    },
+    {
+      "id": "blank-blueprint",
+      "path": "templates/blank-blueprint",
+      "title": "Blank Blueprint",
+      "category": "template",
+      "difficulty": "basic",
+      "formats": [
+        "csv"
+      ],
+      "audience": [
+        "developers",
+        "qa",
+        "teachers",
+        "data-science"
+      ],
+      "tags": [
+        "template",
+        "csv",
+        "starter"
+      ],
+      "tables": [
+        "rows"
+      ],
+      "rows_per_table": {
+        "rows": 10
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 1,
+      "data_locale": "en_US",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A minimal CSV blueprint (3 fields, 10 rows) to open in Ixim and start editing."
+    },
+    {
+      "id": "format-sample-csv-basic",
+      "path": "format-samples/csv/basic",
+      "title": "Codes Excel won't destroy",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "csv"
+      ],
+      "audience": [
+        "qa",
+        "developers"
+      ],
+      "tags": [
+        "csv",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "codes-excel-wont-destroy"
+      ],
+      "rows_per_table": {
+        "codes-excel-wont-destroy": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "An online store's operations team exports its orders to CSV and opens them in Excel before importing them. Excel strips the leading zeros from postal codes and order numbers, and the importer receives different codes than the store sent. With this file you test your importer against those cases from day one."
+    },
+    {
+      "id": "format-sample-csv-intermediate",
+      "path": "format-samples/csv/intermediate",
+      "title": "Orders that add up",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "csv"
+      ],
+      "audience": [
+        "qa",
+        "developers"
+      ],
+      "tags": [
+        "csv",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "orders-that-add-up"
+      ],
+      "rows_per_table": {
+        "orders-that-add-up": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "An online store's QA team must test the module that imports orders from CSV files. With random data, tests fail for the wrong reason: a cancelled order with a rating, a delivery before the order, or a “Business” customer paying cash. Here every order is logically correct, so any failure belongs to the importer."
+    },
+    {
+      "id": "format-sample-csv-advanced",
+      "path": "format-samples/csv/advanced",
+      "title": "Importer under attack",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "csv"
+      ],
+      "audience": [
+        "qa",
+        "developers"
+      ],
+      "tags": [
+        "csv",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "importer-under-attack"
+      ],
+      "rows_per_table": {
+        "importer-under-attack": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": true,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "An online store's data team receives thousands of orders by CSV every night. One duplicated row, an extra column or a blank line stops the load halfway and leaves the database inconsistent. This file brings those defects on purpose, at a percentage you choose, on data that is otherwise consistent."
+    },
+    {
+      "id": "format-sample-fixed-width-basic",
+      "path": "format-samples/fixed-width/basic",
+      "title": "Columns in their place",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "fixed-width"
+      ],
+      "audience": [
+        "qa",
+        "developers"
+      ],
+      "tags": [
+        "fixed-width",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "columns-in-their-place"
+      ],
+      "rows_per_table": {
+        "columns-in-their-place": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A legacy system only reads files where each field takes exact positions: a one-character shift moves all the data. This file respects every position, padding and aligning as the system requires."
+    },
+    {
+      "id": "format-sample-fixed-width-intermediate",
+      "path": "format-samples/fixed-width/intermediate",
+      "title": "Records that make sense",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "fixed-width"
+      ],
+      "audience": [
+        "qa",
+        "developers"
+      ],
+      "tags": [
+        "fixed-width",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "records-that-make-sense"
+      ],
+      "rows_per_table": {
+        "records-that-make-sense": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The payroll system checks that the salary is within its job's range and that there is no termination date if the employee is active. With random data the system rejects the whole batch."
+    },
+    {
+      "id": "format-sample-fixed-width-advanced",
+      "path": "format-samples/fixed-width/advanced",
+      "title": "Complete bank export",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "fixed-width"
+      ],
+      "audience": [
+        "qa",
+        "developers"
+      ],
+      "tags": [
+        "fixed-width",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "complete-bank-export"
+      ],
+      "rows_per_table": {
+        "complete-bank-export": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A bank processes payroll batches in a fixed-position format with many fields, and one misplaced column rejects the whole batch. The team wants to test its load with a consistent batch that has the format's quirks."
+    },
+    {
+      "id": "format-sample-json-basic",
+      "path": "format-samples/json/basic",
+      "title": "Customer fixture with stable types",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "json"
+      ],
+      "audience": [
+        "developers",
+        "qa"
+      ],
+      "tags": [
+        "json",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "customer-fixture-with-stable-types"
+      ],
+      "rows_per_table": {
+        "customer-fixture-with-stable-types": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "An API developer needs a customer file for tests, and hand-made fixtures change type from one record to the next: a number here, text there, a null where it shouldn't be. The strict deserializer fails and nobody knows whether it's the API or the file. This JSON has the same type in every field of every record."
+    },
+    {
+      "id": "format-sample-json-intermediate",
+      "path": "format-samples/json/intermediate",
+      "title": "Orders with totals",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "json"
+      ],
+      "audience": [
+        "developers",
+        "qa"
+      ],
+      "tags": [
+        "json",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "orders-with-totals"
+      ],
+      "rows_per_table": {
+        "orders-with-totals": 1000
+      },
+      "levels": 2,
+      "messenger_pairs": 3,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The orders API QA team needs orders whose totals match their lines to the cent. By hand, a subtotal that doesn't add up its lines or a discount that changes from line to line makes tests fail for the wrong reason. Here every total comes from its lines."
+    },
+    {
+      "id": "format-sample-json-advanced",
+      "path": "format-samples/json/advanced",
+      "title": "Customer with orders and lines",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "json"
+      ],
+      "audience": [
+        "developers",
+        "qa"
+      ],
+      "tags": [
+        "json",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "customer-with-orders-and-lines"
+      ],
+      "rows_per_table": {
+        "customer-with-orders-and-lines": 1000
+      },
+      "levels": 3,
+      "messenger_pairs": 2,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": true,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The integrations team builds a service that receives customers with their orders and each order's lines in a single JSON, and must handle valid files, but broken ones too. This one brings three levels with totals that add up end to end and errors at the percentage you decide."
+    },
+    {
+      "id": "format-sample-jsonl-basic",
+      "path": "format-samples/jsonl/basic",
+      "title": "Events line by line",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "jsonl"
+      ],
+      "audience": [
+        "developers",
+        "data-science"
+      ],
+      "tags": [
+        "jsonl",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "events-line-by-line"
+      ],
+      "rows_per_table": {
+        "events-line-by-line": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A data engineer feeds an ingestion pipeline that expects one valid JSON per line. Hand-made test files break with an unescaped line break or an extra comma. Here every line is a valid event with the same types."
+    },
+    {
+      "id": "format-sample-jsonl-intermediate",
+      "path": "format-samples/jsonl/intermediate",
+      "title": "Events that make sense",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "jsonl"
+      ],
+      "audience": [
+        "developers",
+        "data-science"
+      ],
+      "tags": [
+        "jsonl",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "events-that-make-sense"
+      ],
+      "rows_per_table": {
+        "events-that-make-sense": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The product team analyzes purchase and search events, but the test data mixes everything up: “search” events with an amount, or “purchase” without a product. Analytics queries return nonsense. Here the event type decides which fields carry a value."
+    },
+    {
+      "id": "format-sample-jsonl-advanced",
+      "path": "format-samples/jsonl/advanced",
+      "title": "Ingestion with broken lines",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "jsonl"
+      ],
+      "audience": [
+        "developers",
+        "data-science"
+      ],
+      "tags": [
+        "jsonl",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "ingestion-with-broken-lines"
+      ],
+      "rows_per_table": {
+        "ingestion-with-broken-lines": 1000
+      },
+      "levels": 2,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": true,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A single line with truncated JSON stops the ingestion of millions of events, and a schema change halfway through the file breaks the data lake's automatic inference. The data team needs files with those defects on purpose to test that the pipeline isolates them and keeps going."
+    },
+    {
+      "id": "format-sample-log-basic",
+      "path": "format-samples/log/basic",
+      "title": "Lines with a stable format",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "log"
+      ],
+      "audience": [
+        "developers",
+        "qa"
+      ],
+      "tags": [
+        "log",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "lines-with-a-stable-format"
+      ],
+      "rows_per_table": {
+        "lines-with-a-stable-format": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "An operations team tests its log analyzer, and production logs carry sensitive data and are hard to reproduce. This log has a fixed, believable format with fictitious data."
+    },
+    {
+      "id": "format-sample-log-intermediate",
+      "path": "format-samples/log/intermediate",
+      "title": "Web server with requests",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "log"
+      ],
+      "audience": [
+        "developers",
+        "qa"
+      ],
+      "tags": [
+        "log",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "web-server-with-requests"
+      ],
+      "rows_per_table": {
+        "web-server-with-requests": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "Testing a monitoring dashboard needs requests with a believable method, path and status code. Random logs mix a DELETE on an image or a 204 response with a body."
+    },
+    {
+      "id": "format-sample-log-advanced",
+      "path": "format-samples/log/advanced",
+      "title": "Incident with a burst of errors",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "log"
+      ],
+      "audience": [
+        "developers",
+        "qa"
+      ],
+      "tags": [
+        "log",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "incident-with-a-burst-of-errors"
+      ],
+      "rows_per_table": {
+        "incident-with-a-burst-of-errors": 1800
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A security and operations team rehearses incident detection: it needs a log excerpt where a service produces a burst of errors within minutes. Building it by hand with temporal sense takes hours."
+    },
+    {
+      "id": "format-sample-numpy-basic",
+      "path": "format-samples/numpy/basic",
+      "title": "Numeric matrix ready to load",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "numpy"
+      ],
+      "audience": [
+        "data-science"
+      ],
+      "tags": [
+        "numpy",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "numeric-matrix-ready-to-load"
+      ],
+      "rows_per_table": {
+        "numeric-matrix-ready-to-load": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A data scientist needs a feature matrix to test their code with np.load, with no cleaning or conversion. This NPY file is a flat numeric array with a single type."
+    },
+    {
+      "id": "format-sample-numpy-intermediate",
+      "path": "format-samples/numpy/intermediate",
+      "title": "Features and label",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "numpy"
+      ],
+      "audience": [
+        "data-science"
+      ],
+      "tags": [
+        "numpy",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "features-and-label"
+      ],
+      "rows_per_table": {
+        "features-and-label": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "To train a classifier you need the features and the churn label, and the label must carry signal: basic-plan customers churn more than premium ones. Random data has no signal and the model learns nothing."
+    },
+    {
+      "id": "format-sample-numpy-advanced",
+      "path": "format-samples/numpy/advanced",
+      "title": "A set with dates and missing values",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "numpy"
+      ],
+      "audience": [
+        "data-science"
+      ],
+      "tags": [
+        "numpy",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "a-set-with-dates-and-missing-values"
+      ],
+      "rows_per_table": {
+        "a-set-with-dates-and-missing-values": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A machine learning team needs a set with dates, missing values and several arrays to test its preprocessing: imputation, scaling and train/test split. Building it by hand with statistical sense takes days."
+    },
+    {
+      "id": "format-sample-parquet-basic",
+      "path": "format-samples/parquet/basic",
+      "title": "Types that travel intact",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "parquet"
+      ],
+      "audience": [
+        "data-science"
+      ],
+      "tags": [
+        "parquet",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "types-that-travel-intact"
+      ],
+      "rows_per_table": {
+        "types-that-travel-intact": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A data engineer exports sales to a data lake, and the CSV files lose their types: amounts lose precision and dates become text. This Parquet keeps exact decimals and dates with their type."
+    },
+    {
+      "id": "format-sample-parquet-intermediate",
+      "path": "format-samples/parquet/intermediate",
+      "title": "Sales with totals and real nulls",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "parquet"
+      ],
+      "audience": [
+        "data-science"
+      ],
+      "tags": [
+        "parquet",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "sales-with-totals-and-real-nulls"
+      ],
+      "rows_per_table": {
+        "sales-with-totals-and-real-nulls": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The analytics team calculates revenue and can't trust columns where the sales rep is missing for no reason or the total doesn't match units × price. Here the total is calculated and nulls are real nulls, with a business reason."
+    },
+    {
+      "id": "format-sample-parquet-advanced",
+      "path": "format-samples/parquet/advanced",
+      "title": "A noisy batch to train and clean",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "parquet"
+      ],
+      "audience": [
+        "data-science"
+      ],
+      "tags": [
+        "parquet",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "a-noisy-batch-to-train-and-clean"
+      ],
+      "rows_per_table": {
+        "a-noisy-batch-to-train-and-clean": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": true,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The data science team trains and validates a cleaning pipeline; it needs a realistic dataset with controlled noise (missing values and outliers) and exact types, not a perfect file. Here the noise is configurable and reproducible."
+    },
+    {
+      "id": "format-sample-pdf-basic",
+      "path": "format-samples/pdf/basic",
+      "title": "Clean, readable table",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "pdf"
+      ],
+      "audience": [
+        "qa"
+      ],
+      "tags": [
+        "pdf",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "clean-readable-table"
+      ],
+      "rows_per_table": {
+        "clean-readable-table": 25
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A back-office team tests its PDF reader with account statements, but real documents carry personal data and hand-made ones are few and repetitive. This PDF has a clear table with fictitious data."
+    },
+    {
+      "id": "format-sample-pdf-intermediate",
+      "path": "format-samples/pdf/intermediate",
+      "title": "Transactions that add up",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "pdf"
+      ],
+      "audience": [
+        "qa"
+      ],
+      "tags": [
+        "pdf",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "transactions-that-add-up"
+      ],
+      "rows_per_table": {
+        "transactions-that-add-up": 100
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "Testing reconciliation needs transactions where a debit has no credit and vice versa, and the description matches the transaction type. With random data a purchase shows up as a deposit and nothing adds up."
+    },
+    {
+      "id": "format-sample-pdf-advanced",
+      "path": "format-samples/pdf/advanced",
+      "title": "Batch with cards and pagination",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "pdf"
+      ],
+      "audience": [
+        "qa"
+      ],
+      "tags": [
+        "pdf",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "batch-with-cards-and-pagination"
+      ],
+      "rows_per_table": {
+        "batch-with-cards-and-pagination": 200
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A data extraction project needs many pages with the same structure, with a card per record, to measure how well its OCR reads them. Producing them by hand is unthinkable."
+    },
+    {
+      "id": "format-sample-pdf-form-basic",
+      "path": "format-samples/pdf-form/basic",
+      "title": "Certificate with letterhead and signature",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "pdf-form"
+      ],
+      "audience": [
+        "qa",
+        "developers"
+      ],
+      "tags": [
+        "pdf-form",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "Constancia con membrete y firma"
+      ],
+      "rows_per_table": {
+        "Constancia con membrete y firma": 50
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The HR team needs to test its document reader with employment certificates. Real PDFs carry personal data and hand-made ones are few and all alike. Here every certificate has a letterhead, text with different data and a signature, all fictitious."
+    },
+    {
+      "id": "format-sample-pdf-form-intermediate",
+      "path": "format-samples/pdf-form/intermediate",
+      "title": "Payment receipt that adds up",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "pdf-form"
+      ],
+      "audience": [
+        "qa",
+        "developers"
+      ],
+      "tags": [
+        "pdf-form",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "Recibo de pago que cuadra"
+      ],
+      "rows_per_table": {
+        "Recibo de pago que cuadra": 50
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The collections team tests receipt reading, but with random data a voided receipt shows a payment date and amounts have nothing to do with the concept. Here every receipt is consistent."
+    },
+    {
+      "id": "format-sample-pdf-form-advanced",
+      "path": "format-samples/pdf-form/advanced",
+      "title": "Invoice with detail lines and totals",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "pdf-form"
+      ],
+      "audience": [
+        "qa",
+        "developers"
+      ],
+      "tags": [
+        "pdf-form",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "Factura con líneas de detalle y totales"
+      ],
+      "rows_per_table": {
+        "Factura con líneas de detalle y totales": 50
+      },
+      "levels": 2,
+      "messenger_pairs": 2,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The billing team needs hundreds of test invoices with a header, several product lines, totals that add up and a signature, to train its document reading system. Making them by hand takes days and the totals never match. Here every invoice brings its lines and its calculated totals."
+    },
+    {
+      "id": "format-sample-sql-basic",
+      "path": "format-samples/sql/basic",
+      "title": "A script that runs the first time",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "sql"
+      ],
+      "audience": [
+        "developers",
+        "teachers"
+      ],
+      "tags": [
+        "sql",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "clientes"
+      ],
+      "rows_per_table": {
+        "clientes": 200
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A developer needs to populate a test database for their store, and hand-written scripts fail: an extra comma, an unquoted string, a type that doesn't exist in their engine. This script creates the table and fills it with properly escaped values."
+    },
+    {
+      "id": "format-sample-sql-intermediate",
+      "path": "format-samples/sql/intermediate",
+      "title": "Two tables with a foreign key",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "sql"
+      ],
+      "audience": [
+        "developers",
+        "teachers"
+      ],
+      "tags": [
+        "sql",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "clientes",
+        "pedidos"
+      ],
+      "rows_per_table": {
+        "clientes": 200,
+        "pedidos": 600
+      },
+      "levels": 1,
+      "messenger_pairs": 1,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The backend team needs related customers and orders: every order must point to an existing customer, and delivery can't come before the order. With hand-made data, the foreign key constraint fails or the data makes no sense."
+    },
+    {
+      "id": "format-sample-sql-advanced",
+      "path": "format-samples/sql/advanced",
+      "title": "Schema ready to migrate",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "sql"
+      ],
+      "audience": [
+        "developers",
+        "teachers"
+      ],
+      "tags": [
+        "sql",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "clientes",
+        "productos",
+        "pedidos"
+      ],
+      "rows_per_table": {
+        "clientes": 200,
+        "productos": 50,
+        "pedidos": 600
+      },
+      "levels": 1,
+      "messenger_pairs": 2,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The team is migrating a database and needs a three-table schema with believable data, to test the different dialects and verify that the constraints hold. Writing it by hand, with its keys and ranges, takes days."
+    },
+    {
+      "id": "format-sample-sqlite-basic",
+      "path": "format-samples/sqlite/basic",
+      "title": "A database ready to open",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "sqlite"
+      ],
+      "audience": [
+        "developers",
+        "teachers"
+      ],
+      "tags": [
+        "sqlite",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "inspectores"
+      ],
+      "rows_per_table": {
+        "inspectores": 40
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A mobile inspections app stores everything in SQLite, and the team needs a file with test data to open directly, without running scripts. This file comes with the table created and filled."
+    },
+    {
+      "id": "format-sample-sqlite-intermediate",
+      "path": "format-samples/sqlite/intermediate",
+      "title": "Visits that make sense",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "sqlite"
+      ],
+      "audience": [
+        "developers",
+        "teachers"
+      ],
+      "tags": [
+        "sqlite",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "inspectores",
+        "visitas"
+      ],
+      "rows_per_table": {
+        "inspectores": 40,
+        "visitas": 600
+      },
+      "levels": 1,
+      "messenger_pairs": 1,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "Each inspector makes visits, and the app must show the outcome and end time only for completed visits. With random data there are pending visits with an outcome or end times before the start. Here every visit is consistent."
+    },
+    {
+      "id": "format-sample-sqlite-advanced",
+      "path": "format-samples/sqlite/advanced",
+      "title": "Multi-table database with integrity",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "sqlite"
+      ],
+      "audience": [
+        "developers",
+        "teachers"
+      ],
+      "tags": [
+        "sqlite",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "inspectores",
+        "sitios",
+        "visitas"
+      ],
+      "rows_per_table": {
+        "inspectores": 40,
+        "sitios": 80,
+        "visitas": 600
+      },
+      "levels": 1,
+      "messenger_pairs": 2,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The team tests the app's sync against a database with three tables, foreign keys and consistent empty values, and wants a file that opens without errors. Building it by hand is slow and error-prone."
+    },
+    {
+      "id": "format-sample-tsv-basic",
+      "path": "format-samples/tsv/basic",
+      "title": "Results ready for your pipeline",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "tsv"
+      ],
+      "audience": [
+        "data-science",
+        "qa"
+      ],
+      "tags": [
+        "tsv",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "results-ready-for-your-pipeline"
+      ],
+      "rows_per_table": {
+        "results-ready-for-your-pipeline": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A bioinformatics team receives lab results in tab-separated files and feeds them to a pipeline that tolerates neither mixed types nor decimal commas. Building clean test files by hand takes hours. This one generates results with consistent decimals and dates, ready for the pipeline."
+    },
+    {
+      "id": "format-sample-tsv-intermediate",
+      "path": "format-samples/tsv/intermediate",
+      "title": "Samples that make sense",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "tsv"
+      ],
+      "audience": [
+        "data-science",
+        "qa"
+      ],
+      "tags": [
+        "tsv",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "samples-that-make-sense"
+      ],
+      "rows_per_table": {
+        "samples-that-make-sense": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The clinical lab wants to test the results importer with believable samples: each analyte comes with its sample type, a repeated result carries its reason and the result never arrives before the collection. Random data breaks those rules and nobody knows whether the failure is in the system or in the file."
+    },
+    {
+      "id": "format-sample-tsv-advanced",
+      "path": "format-samples/tsv/advanced",
+      "title": "Export from a legacy system",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "tsv"
+      ],
+      "audience": [
+        "data-science",
+        "qa"
+      ],
+      "tags": [
+        "tsv",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "export-from-a-legacy-system"
+      ],
+      "rows_per_table": {
+        "export-from-a-legacy-system": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": true,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The lab system exports TSV with broken rows, the odd repeated sample and missing barcodes. Your ETL has to survive all of it without losing a single sample. This dataset reproduces those defects at the proportions you control, on results that are otherwise consistent."
+    },
+    {
+      "id": "format-sample-xlsx-basic",
+      "path": "format-samples/xlsx/basic",
+      "title": "Sales sheet with real types",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "xlsx"
+      ],
+      "audience": [
+        "qa",
+        "teachers"
+      ],
+      "tags": [
+        "xlsx",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "Cotizaciones"
+      ],
+      "rows_per_table": {
+        "Cotizaciones": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "An ERP consultant is preparing a demo and needs a quotes sheet where dates are dates, numbers are numbers and the subtotal matches quantity and price. Building it by hand takes an afternoon and a value always slips in as text."
+    },
+    {
+      "id": "format-sample-xlsx-intermediate",
+      "path": "format-samples/xlsx/intermediate",
+      "title": "Quotes that add up",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "xlsx"
+      ],
+      "audience": [
+        "qa",
+        "teachers"
+      ],
+      "tags": [
+        "xlsx",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "Cotizaciones"
+      ],
+      "rows_per_table": {
+        "Cotizaciones": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The ERP's test quotes have discounts that don't match the customer type, validity dates before the quote and statuses that don't match the dates. The consultant loses hours chasing false errors. Here everything adds up: if something fails, it's the system."
+    },
+    {
+      "id": "format-sample-xlsx-advanced",
+      "path": "format-samples/xlsx/advanced",
+      "title": "Two-sheet audit workbook",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "xlsx"
+      ],
+      "audience": [
+        "qa",
+        "teachers"
+      ],
+      "tags": [
+        "xlsx",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "Clientes",
+        "Cotizaciones"
+      ],
+      "rows_per_table": {
+        "Clientes": 200,
+        "Cotizaciones": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": true,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "An auditor receives a workbook with customers and quotes and must detect duplicates, blank rows, broken formulas and hidden rows nobody sees. To test their tool they need a workbook full of those known problems, on consistent data."
+    },
+    {
+      "id": "format-sample-xml-basic",
+      "path": "format-samples/xml/basic",
+      "title": "Special characters without surprises",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "xml"
+      ],
+      "audience": [
+        "developers",
+        "qa"
+      ],
+      "tags": [
+        "xml",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "special-characters-without-surprises"
+      ],
+      "rows_per_table": {
+        "special-characters-without-surprises": 1000
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The integrations team receives invoices in XML, and company names bring &, <, accents and quotes that break strict parsers when someone forgets to escape them. This file brings them on purpose and properly escaped, to test that your parser survives them."
+    },
+    {
+      "id": "format-sample-xml-intermediate",
+      "path": "format-samples/xml/intermediate",
+      "title": "Invoices that add up",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "xml"
+      ],
+      "audience": [
+        "developers",
+        "qa"
+      ],
+      "tags": [
+        "xml",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "invoices-that-add-up"
+      ],
+      "rows_per_table": {
+        "invoices-that-add-up": 1000
+      },
+      "levels": 2,
+      "messenger_pairs": 2,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "The billing team needs test invoices whose subtotal, tax and total add up, with due dates after the issue date and void invoices with their reason. Random data breaks those rules and tests fail without anyone knowing why."
+    },
+    {
+      "id": "format-sample-xml-advanced",
+      "path": "format-samples/xml/advanced",
+      "title": "B2B messages against a schema",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "xml"
+      ],
+      "audience": [
+        "developers",
+        "qa"
+      ],
+      "tags": [
+        "xml",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "b2b-messages-against-a-schema"
+      ],
+      "rows_per_table": {
+        "b2b-messages-against-a-schema": 1000
+      },
+      "levels": 2,
+      "messenger_pairs": 2,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": true,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "An enterprise message queue stops when an invoice arrives with a missing element, a duplicated node or an unclosed tag. The middleware team needs a batch with those known errors to test validation and quarantine, on invoices that are otherwise correct."
+    },
+    {
+      "id": "format-sample-yaml-basic",
+      "path": "format-samples/yaml/basic",
+      "title": "Services with clear types",
+      "category": "format-sample",
+      "difficulty": "basic",
+      "formats": [
+        "yaml"
+      ],
+      "audience": [
+        "developers"
+      ],
+      "tags": [
+        "yaml",
+        "basic",
+        "format-sample"
+      ],
+      "tables": [
+        "services-with-clear-types"
+      ],
+      "rows_per_table": {
+        "services-with-clear-types": 300
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A platform team starts its local environments from a YAML file of services, and a value like NO or on is read as a boolean by accident, or a port arrives as text. The environment doesn't come up and the morning is lost. This file brings clean, consistent types."
+    },
+    {
+      "id": "format-sample-yaml-intermediate",
+      "path": "format-samples/yaml/intermediate",
+      "title": "Configuration per environment",
+      "category": "format-sample",
+      "difficulty": "intermediate",
+      "formats": [
+        "yaml"
+      ],
+      "audience": [
+        "developers"
+      ],
+      "tags": [
+        "yaml",
+        "intermediate",
+        "format-sample"
+      ],
+      "tables": [
+        "configuration-per-environment"
+      ],
+      "rows_per_table": {
+        "configuration-per-environment": 300
+      },
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "Development and production aren't configured the same: production has more replicas, TLS enabled and WARN logs. Random test files mix DEBUG in production and a single replica on a critical cluster. Here the environment decides how each service is configured."
+    },
+    {
+      "id": "format-sample-yaml-advanced",
+      "path": "format-samples/yaml/advanced",
+      "title": "Faulty manifests",
+      "category": "format-sample",
+      "difficulty": "advanced",
+      "formats": [
+        "yaml"
+      ],
+      "audience": [
+        "developers"
+      ],
+      "tags": [
+        "yaml",
+        "advanced",
+        "format-sample"
+      ],
+      "tables": [
+        "faulty-manifests"
+      ],
+      "rows_per_table": {
+        "faulty-manifests": 300
+      },
+      "levels": 2,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "es_MX",
+      "dirty_data": true,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "description": "A deployment pipeline was never tested against broken manifests, and the first YAML with bad indentation or a repeated key stops the whole deployment. The SRE team needs a batch with those known errors, on configurations that are otherwise correct."
+    }
+  ]
+}

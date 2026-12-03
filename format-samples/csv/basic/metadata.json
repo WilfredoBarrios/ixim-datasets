@@ -1,0 +1,40 @@
+{
+  "id": "format-sample-csv-basic",
+  "title": "Codes Excel won't destroy",
+  "description": "An online store's operations team exports its orders to CSV and opens them in Excel before importing them. Excel strips the leading zeros from postal codes and order numbers, and the importer receives different codes than the store sent. With this file you test your importer against those cases from day one.",
+  "category": "format-sample",
+  "audience": [
+    "qa",
+    "developers"
+  ],
+  "difficulty": "basic",
+  "tags": [
+    "csv",
+    "basic",
+    "format-sample"
+  ],
+  "formats": [
+    "csv"
+  ],
+  "tables": [
+    "codes-excel-wont-destroy"
+  ],
+  "rows_per_table": {
+    "codes-excel-wont-destroy": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "codes-excel-wont-destroy.csv.iximx": "05dc6b8c7c9b8affcccb71d7075287275101e386c027b131ecab1ef6df899d0b",
+    "data/codes-excel-wont-destroy.csv": "6da0ec52499fd1e1d132fd060261a24c18060b984f232c23994ba2a038c9a1a9"
+  }
+}

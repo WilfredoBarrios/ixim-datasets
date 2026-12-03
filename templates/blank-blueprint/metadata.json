@@ -1,0 +1,40 @@
+{
+  "id": "blank-blueprint",
+  "title": "Blank Blueprint",
+  "description": "A minimal CSV blueprint (3 fields, 10 rows) to open in Ixim and start editing.",
+  "category": "template",
+  "audience": [
+    "developers",
+    "qa",
+    "teachers",
+    "data-science"
+  ],
+  "difficulty": "basic",
+  "tags": [
+    "template",
+    "csv",
+    "starter"
+  ],
+  "formats": [
+    "csv"
+  ],
+  "tables": [
+    "rows"
+  ],
+  "rows_per_table": {
+    "rows": 10
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 1,
+  "data_locale": "en_US",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "sha256": {
+    "blank-blueprint.csv.iximx": "5accf617a51434b426460fa183adc4531b7c51f568136238110800d42f669634"
+  }
+}

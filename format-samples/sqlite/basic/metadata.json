@@ -1,0 +1,40 @@
+{
+  "id": "format-sample-sqlite-basic",
+  "title": "A database ready to open",
+  "description": "A mobile inspections app stores everything in SQLite, and the team needs a file with test data to open directly, without running scripts. This file comes with the table created and filled.",
+  "category": "format-sample",
+  "audience": [
+    "developers",
+    "teachers"
+  ],
+  "difficulty": "basic",
+  "tags": [
+    "sqlite",
+    "basic",
+    "format-sample"
+  ],
+  "formats": [
+    "sqlite"
+  ],
+  "tables": [
+    "inspectores"
+  ],
+  "rows_per_table": {
+    "inspectores": 40
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "a-database-ready-to-open.sqlite.iximx": "91980417c4bea2467185d21c0f8aa18b5cdd3ff26522fc7c6d10645d19e11aa7",
+    "data/a-database-ready-to-open.sqlite": "f79b743b509b7ab34f4d4bd7cdb7f94f108323148a093fa93a9048e93c79f6ef"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "format-sample-sqlite-advanced",
+  "title": "Multi-table database with integrity",
+  "description": "The team tests the app's sync against a database with three tables, foreign keys and consistent empty values, and wants a file that opens without errors. Building it by hand is slow and error-prone.",
+  "category": "format-sample",
+  "audience": [
+    "developers",
+    "teachers"
+  ],
+  "difficulty": "advanced",
+  "tags": [
+    "sqlite",
+    "advanced",
+    "format-sample"
+  ],
+  "formats": [
+    "sqlite"
+  ],
+  "tables": [
+    "inspectores",
+    "sitios",
+    "visitas"
+  ],
+  "rows_per_table": {
+    "inspectores": 40,
+    "sitios": 80,
+    "visitas": 600
+  },
+  "levels": 1,
+  "messenger_pairs": 2,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/multi-table-database-with-integrity.sqlite": "f1b52cebebdf82f1b179655ca97d437cb17ba13d453ab2994b586d32105e908b",
+    "multi-table-database-with-integrity.sqlite.iximx": "403973b7d76b9f5f9862055c45d27436dea1c85f60c82819393974909dd4a5b1"
+  }
+}

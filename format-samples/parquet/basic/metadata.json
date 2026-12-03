@@ -1,0 +1,39 @@
+{
+  "id": "format-sample-parquet-basic",
+  "title": "Types that travel intact",
+  "description": "A data engineer exports sales to a data lake, and the CSV files lose their types: amounts lose precision and dates become text. This Parquet keeps exact decimals and dates with their type.",
+  "category": "format-sample",
+  "audience": [
+    "data-science"
+  ],
+  "difficulty": "basic",
+  "tags": [
+    "parquet",
+    "basic",
+    "format-sample"
+  ],
+  "formats": [
+    "parquet"
+  ],
+  "tables": [
+    "types-that-travel-intact"
+  ],
+  "rows_per_table": {
+    "types-that-travel-intact": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/types-that-travel-intact.parquet": "cf8c8eef3ba04cdb48b3c63309f81fba0b7748915a5db3c003709fbae072d1d2",
+    "types-that-travel-intact.parquet.iximx": "345694e268b4418210719086778f14c4c38c6c3d671d19e8c295b73609028df3"
+  }
+}

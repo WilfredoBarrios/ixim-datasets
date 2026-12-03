@@ -1,0 +1,40 @@
+{
+  "id": "format-sample-jsonl-basic",
+  "title": "Events line by line",
+  "description": "A data engineer feeds an ingestion pipeline that expects one valid JSON per line. Hand-made test files break with an unescaped line break or an extra comma. Here every line is a valid event with the same types.",
+  "category": "format-sample",
+  "audience": [
+    "developers",
+    "data-science"
+  ],
+  "difficulty": "basic",
+  "tags": [
+    "jsonl",
+    "basic",
+    "format-sample"
+  ],
+  "formats": [
+    "jsonl"
+  ],
+  "tables": [
+    "events-line-by-line"
+  ],
+  "rows_per_table": {
+    "events-line-by-line": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/events-line-by-line.jsonl": "4b83174f71070b55ad312b479de6d0e45bbe177a9cfd5760f1bfcc5f79f5cd19",
+    "events-line-by-line.jsonl.iximx": "66bb4b5a6553927f9605b6d0bde16d102681155c0e1c2621888c4b7ce8e5feb9"
+  }
+}

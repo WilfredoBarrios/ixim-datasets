@@ -1,0 +1,1000 @@
+000001Barbara Gollum                          Femenino Finanzas   05/03/2020         3239.47
+000002Felipe Almonte                          MasculinoVentas     04/06/2025         4926.26
+000003Zoé Espinoza                            Femenino Sistemas   10/08/2017         2668.27
+000004Jesús Villegas                          MasculinoVentas     28/04/2017         4810.01
+000005Mateo Barragán                          MasculinoFinanzas   30/12/2018         4110.91
+000006Yuridia Luevano                         Femenino Operaciones25/05/2022         1881.95
+000007Barbara Montero                         Femenino Finanzas   25/02/2018         3264.53
+000008Verónica Borrego                        Femenino Finanzas   06/11/2021         6301.91
+000009Eric Orellana                           MasculinoFinanzas   01/03/2021         6742.56
+000010Daniel Ávila                            MasculinoOperaciones20/08/2021         2354.75
+000011Rafaél Benavídez                        MasculinoOperaciones04/07/2021         3334.78
+000012María Teresa Nazario                    Femenino Sistemas   08/12/2023         4926.97
+000013Ramiro Sáenz                            MasculinoVentas     25/12/2023         1214.52
+000014Alfonso Zaragoza                        MasculinoOperaciones23/09/2018         6037.77
+000015Nayeli Loera                            Femenino Operaciones21/06/2024         6290.18
+000016Eric Mireles                            MasculinoFinanzas   04/12/2020         6817.28
+000017Ana María Osorio                        Femenino Ventas     11/03/2022         2222.99
+000018Zeferino de la Rosa                     MasculinoVentas     10/12/2018         1297.86
+000019Mónica Figueroa                         Femenino Operaciones08/06/2021         2000.72
+000020Francisca Sierra                        Femenino Sistemas   16/02/2023         3706.56
+000021María del Carmen Borrego                Femenino Sistemas   29/01/2020         3230.82
+000022Minerva Portillo                        Femenino Finanzas   18/09/2023         1626.09
+000023Ángel Huerta                            MasculinoSistemas   03/02/2022         3066.40
+000024Indira Balderas                         Femenino Sistemas   17/01/2022         1735.73
+000025Gerardo Nájera                          MasculinoOperaciones28/09/2025         5314.91
+000026Mercedes Reyna                          Femenino Sistemas   05/08/2017         4395.58
+000027Bruno Varela                            MasculinoOperaciones15/06/2020         4279.36
+000028Uriel Lara                              MasculinoSistemas   03/07/2017          992.17
+000029Cecilia Mojica                          Femenino Ventas     21/06/2025         5283.67
+000030Ernesto Canales                         MasculinoOperaciones17/01/2024         4638.38
+000031Patricia Jimínez                        Femenino Ventas     20/11/2022         2675.97
+000032Felipe Mares                            MasculinoOperaciones11/01/2019         5759.00
+000033Esteban Angulo                          MasculinoVentas     04/09/2025         1237.51
+000034Andrés Gaitán                           MasculinoSistemas   19/04/2023         2153.19
+000035Berta Madrid                            Femenino Sistemas   25/01/2021         1577.51
+000036Violeta Salinas                         Femenino Operaciones20/09/2025         3213.58
+000037Jacinto Alfaro                          MasculinoSistemas   24/09/2024         4273.68
+000038Lorenzo Colón                           MasculinoSistemas   11/01/2017         6297.81
+000039Salma Valdez                            Femenino Sistemas   04/12/2022         2966.18
+000040Marco Antonio Tamayo                    MasculinoVentas     01/10/2020         6528.62
+000041Natalia Gollum                          Femenino Finanzas   02/05/2022         5913.37
+000042Hilda Saucedo                           Femenino Finanzas   06/01/2017         6679.51
+000043Eduardo Ballesteros                     MasculinoVentas     28/01/2018         1031.08
+000044Cristobal de León                       MasculinoOperaciones09/07/2023         1801.48
+000045Francisca Soria                         Femenino Finanzas   29/04/2020         6865.40
+000046Homero Hernádez                         MasculinoFinanzas   16/09/2018          827.47
+000047Liliana Camacho                         Femenino Finanzas   24/12/2022         4109.38
+000048Abel Cervantes                          MasculinoSistemas   17/01/2023         4716.33
+000049Carlota Delgadillo                      Femenino Ventas     15/01/2022         1532.65
+000050Elisa Hernández                         Femenino Finanzas   11/01/2025         4007.56
+000051Reynaldo Narváez                        MasculinoSistemas   22/12/2017         2791.50
+000052Miguel Ángel Venegas                    MasculinoFinanzas   30/12/2022         3031.36
+000053Gregorio Herrera                        MasculinoOperaciones02/05/2020         4834.38
+000054Dalia Altamirano                        Femenino Ventas     16/01/2023         5271.42
+000055Nayeli Villaseñor                       Femenino Sistemas   14/11/2024         6675.13
+000056Gilberto Curiel                         MasculinoFinanzas   02/10/2023         6473.96
+000057Camilo Posada                           MasculinoSistemas   10/04/2025         1969.21
+000058Isabel Villaseñor                       Femenino Finanzas   20/04/2020         6551.44
+000059Diana Ortiz                             Femenino Finanzas   02/02/2024         4519.99
+000060Genaro Valadez                          MasculinoSistemas   21/06/2017         2672.96
+000061Cristina Marrero                        Femenino Sistemas   17/09/2020         6360.52
+000062Asunción Mascareñas                     Femenino Ventas     18/05/2024         3736.52
+000063José Emilio Linares                     MasculinoOperaciones21/12/2018         4588.14
+000064Elvia Matías                            Femenino Operaciones02/10/2024         5158.44
+000065Óscar Lebrón                            MasculinoVentas     03/03/2023         3121.37
+000066Georgina Vega                           Femenino Ventas     05/02/2019         3196.32
+000067Eloy Viera                              MasculinoFinanzas   06/06/2021         1982.39
+000068Cynthia Muro                            Femenino Operaciones25/11/2019         5735.40
+000069Adriana Palomo                          Femenino Ventas     27/05/2023         2480.70
+000070Bernardo Mayorga                        MasculinoOperaciones09/12/2020         6803.98
+000071Raúl Saucedo                            MasculinoOperaciones09/03/2022         5743.22
+000072Julia Meza                              Femenino Finanzas   19/02/2019         2288.80
+000073Citlali Arce                            Femenino Ventas     05/01/2020         2984.43
+000074María José Salazar                      Femenino Operaciones09/12/2020         6900.82
+000075Laura Quezada                           Femenino Sistemas   20/08/2023         5863.85
+000076Helena Vallejo                          Femenino Ventas     13/01/2019         3929.80
+000077Sonia Aragón                            Femenino Finanzas   15/06/2017         5435.02
+000078Jaime Yáñez                             MasculinoVentas     02/10/2024         3978.15
+000079Dolores Serrato                         Femenino Sistemas   03/12/2020         5023.75
+000080Gabriel Cabán                           MasculinoOperaciones15/05/2025         2391.09
+000081Arturo Moya                             MasculinoSistemas   22/02/2018         1149.25
+000082Amalia Perea                            Femenino Operaciones18/02/2024         5125.00
+000083Wendolin Vaca                           Femenino Finanzas   05/09/2017         3609.50
+000084Sessa Montez                            Femenino Finanzas   16/07/2021         6669.49
+000085Mayte Suárez                            Femenino Operaciones09/04/2025         1419.01
+000086Luis Miguel Ocampo                      MasculinoFinanzas   31/12/2024         6594.67
+000087Carolina Curiel                         Femenino Operaciones16/12/2024         1720.19
+000088Porfirio Guevara                        MasculinoOperaciones30/04/2025         6594.95
+000089Olga Rosales                            Femenino Finanzas   30/12/2017         1663.46
+000090Joaquín Méndez                          MasculinoOperaciones09/10/2020         3732.43
+000091Yeni Tirado                             Femenino Sistemas   14/07/2018         2676.42
+000092Nayeli Hurtado                          Femenino Operaciones15/11/2024         4067.85
+000093Germán Razo                             MasculinoSistemas   13/11/2017         4151.98
+000094Lorena Dávila                           Femenino Operaciones11/02/2017         1437.85
+000095Gabino Solís                            MasculinoVentas     17/03/2024         5183.11
+000096Leonor Lugo                             Femenino Sistemas   30/11/2024         5389.11
+000097Yeni Reyes                              Femenino Ventas     16/09/2022         3920.28
+000098María Lara                              Femenino Sistemas   15/01/2020         1660.55
+000099Marisela Lara                           Femenino Sistemas   15/10/2018         6488.15
+000100Hilda Treviño                           Femenino Ventas     23/05/2018         3479.13
+000101Armando Borrego                         MasculinoFinanzas   06/07/2025          906.85
+000102Marcos Briones                          MasculinoOperaciones29/01/2023         6146.06
+000103Teodoro Pineda                          MasculinoSistemas   10/03/2019         3211.42
+000104Fidel Pichardo                          MasculinoVentas     26/06/2022         4294.96
+000105Isabel Ruiz                             Femenino Sistemas   24/01/2019         4566.69
+000106José María Estrada                      MasculinoVentas     30/05/2023         1725.66
+000107Luz Montenegro                          Femenino Ventas     15/05/2018         5212.34
+000108Ana Luisa Cazares                       Femenino Finanzas   05/01/2017         1616.64
+000109Magdalena Cintrón                       Femenino Operaciones28/10/2017         4004.55
+000110Dalia Quiñónez                          Femenino Sistemas   17/06/2024         6586.80
+000111Aurora Urías                            Femenino Finanzas   18/12/2019         6546.93
+000112Sessa Chávez                            Femenino Sistemas   28/04/2020         4040.22
+000113Cynthia Roldán                          Femenino Operaciones16/03/2019         5668.17
+000114Flavio Zedillo                          MasculinoFinanzas   04/08/2017         2696.45
+000115Juan Barajas                            MasculinoFinanzas   17/11/2022         2858.27
+000116Enrique Avilés                          MasculinoOperaciones09/09/2019         3752.88
+000117Berta Chapa                             Femenino Operaciones07/01/2022          855.93
+000118Sonia Aguayo                            Femenino Ventas     30/08/2023         1673.28
+000119Karla Prieto                            Femenino Operaciones25/05/2024         1137.66
+000120Lucía Villalobos                        Femenino Ventas     10/11/2019         5562.14
+000121Estela Muñoz                            Femenino Finanzas   22/07/2019         5471.48
+000122Mariana Palacios                        Femenino Ventas     15/10/2021         4562.80
+000123Helena Magaña                           Femenino Operaciones26/01/2017         5599.81
+000124Gustavo Lucero                          MasculinoSistemas   04/07/2020         6721.57
+000125Teresa Piña                             Femenino Finanzas   05/09/2023         2373.27
+000126Noelia Salinas                          Femenino Finanzas   19/08/2017         2453.21
+000127Emiliano Leiva                          MasculinoSistemas   13/07/2022         6847.37
+000128Sonia Alcántar                          Femenino Sistemas   27/01/2021         3343.10
+000129Jaqueline Borrego                       Femenino Operaciones20/09/2020         3951.68
+000130Jonás Espino                            MasculinoOperaciones03/04/2023         6856.90
+000131Eric Santacruz                          MasculinoVentas     06/01/2025         5291.52
+000132José Carlos Gastélum                    MasculinoVentas     07/04/2020         4091.09
+000133Violeta Arce                            Femenino Finanzas   19/04/2020         6754.32
+000134Verónica Armas                          Femenino Sistemas   03/11/2017         1068.89
+000135Octavio Colón                           MasculinoFinanzas   20/09/2018         5720.21
+000136Sergio Quesada                          MasculinoSistemas   28/12/2024         5706.29
+000137Bruno Nevárez                           MasculinoVentas     28/01/2019         5086.73
+000138Ariadna Henríquez                       Femenino Finanzas   07/03/2019         4857.40
+000139Javier Muro                             MasculinoFinanzas   15/11/2024         4261.55
+000140Alejandro Corona                        MasculinoVentas     01/09/2025         6381.89
+000141Magdalena Vigil                         Femenino Finanzas   08/10/2023         6692.38
+000142Lorena Cano                             Femenino Operaciones02/06/2020         4218.45
+000143Homero Bernal                           MasculinoSistemas   09/10/2019         3419.86
+000144Adalberto Solano                        MasculinoOperaciones29/12/2022         1523.61
+000145Juan Olivares                           MasculinoVentas     23/07/2017         3343.67
+000146Rubén Llamas                            MasculinoOperaciones28/04/2023         3064.64
+000147Iván Valentín                           MasculinoOperaciones16/09/2018         1069.72
+000148Gonzalo Solorzano                       MasculinoFinanzas   17/05/2021         5669.61
+000149Estela Castañeda                        Femenino Ventas     30/03/2020         2317.90
+000150Noemí Olivo                             Femenino Finanzas   18/10/2023         6607.02
+000151Berta Pabón                             Femenino Finanzas   27/04/2025         5803.34
+000152Francisco Molina                        MasculinoVentas     10/08/2021         1285.00
+000153Abigail Collazo                         Femenino Operaciones18/02/2017         2310.25
+000154Guadalupe Rosas                         Femenino Finanzas   23/11/2017         1361.38
+000155Vicente Reyes                           MasculinoSistemas   19/07/2025         3896.76
+000156Alfredo Bustos                          MasculinoVentas     22/09/2025         2230.04
+000157Rafaél Pérez                            MasculinoOperaciones22/06/2025         5889.15
+000158César Estévez                           MasculinoFinanzas   09/11/2023         3910.91
+000159Ana María Macías                        Femenino Sistemas   13/03/2020         1148.45
+000160Nayeli Chapa                            Femenino Finanzas   07/10/2017         2567.23
+000161Tomás Quintana                          MasculinoSistemas   31/05/2023         1522.19
+000162Gerónimo Alvarado                       MasculinoFinanzas   25/04/2018         1079.25
+000163Eloisa Longoria                         Femenino Sistemas   17/09/2018         2089.59
+000164Estela Gallardo                         Femenino Ventas     08/05/2017         1581.46
+000165Cristal Gastélum                        Femenino Finanzas   26/04/2023         3294.75
+000166Andrea de la Crúz                       Femenino Operaciones05/12/2018         3702.41
+000167Ramón Portillo                          MasculinoVentas     02/01/2025         5464.92
+000168Asunción Carrillo                       Femenino Finanzas   05/01/2018         4130.36
+000169Arturo Lemus                            MasculinoVentas     26/07/2025         2799.19
+000170Mayte Alonso                            Femenino Sistemas   12/10/2025         3704.52
+000171Wilfrido Téllez                         MasculinoVentas     25/09/2021         6065.64
+000172Horacio Rico                            MasculinoOperaciones18/01/2021         2868.09
+000173Rubén Sandoval                          MasculinoSistemas   10/04/2024         1020.76
+000174Gerónimo Jaime                          MasculinoFinanzas   20/06/2018         2332.24
+000175Felix del Río                           MasculinoSistemas   01/04/2019         1376.94
+000176Juana Portillo                          Femenino Operaciones13/04/2025         5020.33
+000177Rocío Duarte                            Femenino Ventas     02/07/2021         2955.53
+000178Miriam Haro                             Femenino Sistemas   27/02/2020         5497.04
+000179Sofía Valdés                            Femenino Sistemas   07/09/2024         5604.27
+000180Héctor Gonzales                         MasculinoFinanzas   05/06/2024         5499.14
+000181René Rentería                           MasculinoVentas     16/01/2023         3430.05
+000182Itzel de la Garza                       Femenino Ventas     19/06/2017         3222.40
+000183Leonardo Esquibel                       MasculinoFinanzas   31/10/2019         3789.24
+000184Jaqueline Páez                          Femenino Sistemas   01/02/2017         5624.73
+000185Esperanza Ávalos                        Femenino Finanzas   18/01/2019         4649.72
+000186Caridad Lozano                          Femenino Sistemas   29/06/2018         6018.63
+000187Georgina Robles                         Femenino Ventas     19/02/2023         4016.70
+000188Mateo Espinal                           MasculinoSistemas   20/10/2020         1986.02
+000189Patricia Núñez                          Femenino Sistemas   26/01/2017         6372.30
+000190Sonia Aguilar                           Femenino Operaciones26/09/2023         4895.53
+000191Graciela Garica                         Femenino Sistemas   21/02/2021         1817.33
+000192Liliana Cisneros                        Femenino Finanzas   02/09/2017         1221.01
+000193Florencia Estévez                       Femenino Operaciones29/03/2018         6127.26
+000194Ariadna Alva                            Femenino Finanzas   03/05/2020         5116.53
+000195Lucía Olivares                          Femenino Ventas     05/01/2025         2126.74
+000196Felix Corral                            MasculinoFinanzas   06/01/2018         4048.01
+000197Isabela Portillo                        Femenino Operaciones08/09/2023         2852.21
+000198María del Carmen Hurtado                Femenino Sistemas   06/05/2019         4438.27
+000199Alberto Rodrígez                        MasculinoSistemas   29/04/2020         3591.05
+000200Adela Lozada                            Femenino Finanzas   18/09/2021         1708.76
+000201Mauro Galarza                           MasculinoFinanzas   12/09/2024         5492.12
+000202Dulce María Reyna                       Femenino Ventas     18/11/2021         5180.59
+000203Indira Melgar                           Femenino Ventas     05/06/2021         3358.78
+000204María Elena Aguayo                      Femenino Finanzas   22/02/2022         3729.31
+000205Gabino Reynoso                          MasculinoOperaciones18/01/2018         4614.61
+000206Linda Valle                             Femenino Operaciones05/06/2018         5198.47
+000207Alma Meza                               Femenino Ventas     15/05/2023         3266.55
+000208Raúl Escobar                            MasculinoVentas     05/03/2023         5338.01
+000209Eric Gracia                             MasculinoVentas     02/05/2021         3746.66
+000210María Cristina Sotelo                   Femenino Operaciones18/08/2022         3159.92
+000211Iván Leiva                              MasculinoSistemas   19/08/2024         4941.15
+000212Leonel Tamayo                           MasculinoSistemas   07/11/2023         2317.61
+000213Sonia Quesada                           Femenino Ventas     10/02/2020         6160.71
+000214Carlos Rodrígez                         MasculinoOperaciones15/02/2020         1345.25
+000215Margarita de la Garza                   Femenino Operaciones07/05/2021         2494.26
+000216Isaac Hurtado                           MasculinoFinanzas   25/07/2018         5600.80
+000217Ariadna García                          Femenino Operaciones22/12/2016         1619.85
+000218Mariana Venegas                         Femenino Sistemas   21/08/2018         3219.01
+000219Jaqueline Altamirano                    Femenino Operaciones01/10/2017         4801.41
+000220José Manuél Molina                      MasculinoVentas     21/11/2024         1504.85
+000221Celia Fuentes                           Femenino Sistemas   16/10/2025         3359.38
+000222Eugenio Nevárez                         MasculinoFinanzas   16/02/2019         2111.15
+000223Iván Ortega                             MasculinoFinanzas   07/08/2024         5428.65
+000224Gabino Pizarro                          MasculinoFinanzas   14/08/2018         5415.31
+000225Armando Cisneros                        MasculinoFinanzas   26/12/2021         5889.93
+000226Luz Molina                              Femenino Finanzas   07/12/2024         3340.69
+000227Tania Alcántar                          Femenino Sistemas   22/06/2019          882.37
+000228Maximiliano Barragán                    MasculinoSistemas   24/06/2023         6010.34
+000229Cornelio Berríos                        MasculinoFinanzas   13/10/2020         3054.29
+000230Julia Lucero                            Femenino Operaciones15/05/2025         2827.50
+000231Gerardo Urbina                          MasculinoVentas     23/01/2021         6078.11
+000232Claudio Bonilla                         MasculinoFinanzas   17/10/2024         2465.41
+000233Marisol Godoy                           Femenino Ventas     29/05/2023         2162.08
+000234Ruby Gallegos                           Femenino Ventas     19/09/2024         1043.09
+000235Luis Estévez                            MasculinoVentas     24/09/2017         3531.79
+000236Victoria Sánchez                        Femenino Finanzas   18/07/2017         3616.62
+000237Modesto de Anda                         MasculinoFinanzas   06/06/2017         5916.63
+000238Pablo Escobar                           MasculinoVentas     02/01/2018          833.43
+000239Francisco Javier Valle                  MasculinoSistemas   13/05/2018         6362.87
+000240Teresa Montoya                          Femenino Ventas     24/05/2024         1897.19
+000241Felix Badillo                           MasculinoSistemas   03/07/2021         1980.25
+000242Victoria Aguayo                         Femenino Finanzas   09/12/2023         4031.87
+000243Óliver Alemán                           MasculinoFinanzas   10/06/2017         4900.43
+000244Evelio Romo                             MasculinoOperaciones21/09/2021         3115.79
+000245Paola Altamirano                        Femenino Operaciones24/12/2020         6456.03
+000246Octavio Paz                             MasculinoVentas     25/10/2020         5292.94
+000247Julio César Orellana                    MasculinoOperaciones25/09/2024         1077.01
+000248Gabriel Almaraz                         MasculinoFinanzas   11/10/2025         6247.42
+000249Timoteo Montañez                        MasculinoFinanzas   04/02/2018         6678.67
+000250Juan Guardado                           MasculinoFinanzas   21/07/2017         3676.21
+000251Marco Antonio Adame                     MasculinoSistemas   26/09/2024         3733.49
+000252Amador Aragón                           MasculinoOperaciones14/04/2020         6276.04
+000253Violeta Tello                           Femenino Operaciones01/06/2023         5253.65
+000254Jos Casanova                            MasculinoFinanzas   15/02/2024         3066.59
+000255Abel Villa                              MasculinoSistemas   11/10/2023         6943.12
+000256Jacinto Saiz                            MasculinoSistemas   05/05/2025         5200.36
+000257Laura Juárez                            Femenino Ventas     12/03/2025         6074.52
+000258Serafín Valverde                        MasculinoFinanzas   23/03/2021         4332.47
+000259José Eduardo Bustos                     MasculinoSistemas   23/08/2023          859.83
+000260Laura Urrutia                           Femenino Operaciones23/01/2020         1479.50
+000261Lorenzo Alvarez                         MasculinoSistemas   19/03/2021         6116.57
+000262Pamela Corral                           Femenino Sistemas   28/02/2024         5432.45
+000263Elvia Gallardo                          Femenino Finanzas   01/12/2022          840.88
+000264José León                               MasculinoVentas     21/07/2023          947.21
+000265Benjamín Montero                        MasculinoVentas     18/10/2020         4068.04
+000266Irene Hernandes                         Femenino Finanzas   06/05/2020          850.40
+000267Eugenia Alonzo                          Femenino Ventas     12/12/2016         3641.35
+000268Bianca Pérez                            Femenino Sistemas   02/03/2021         6911.15
+000269Georgina Almonte                        Femenino Finanzas   27/09/2023         6029.65
+000270Jesús Curiel                            MasculinoOperaciones20/02/2023         6776.13
+000271Mariano Valdez                          MasculinoVentas     26/02/2020         5673.06
+000272María del Carmen Martínez               Femenino Sistemas   16/11/2021          922.92
+000273Benjamín Rendón                         MasculinoOperaciones11/02/2023         4580.63
+000274Virginia Mejía                          Femenino Ventas     02/02/2022         1013.95
+000275Esther López                            Femenino Sistemas   18/11/2023         3934.75
+000276Celia Benítez                           Femenino Ventas     18/02/2025         3809.26
+000277Eugenia Valle                           Femenino Sistemas   22/10/2018         2302.82
+000278Miriam Bustamante                       Femenino Sistemas   01/05/2022         5376.30
+000279María Elena Arroyo                      Femenino Finanzas   30/05/2021         3625.34
+000280Abraham Reséndez                        MasculinoVentas     12/12/2023         4602.63
+000281Javier Orta                             MasculinoVentas     08/03/2021         5680.71
+000282José Luis Almaraz                       MasculinoSistemas   17/04/2017         3365.98
+000283Víctor Olivárez                         MasculinoSistemas   07/01/2019         5145.08
+000284Itzel Barraza                           Femenino Finanzas   22/05/2022         2235.66
+000285Nayeli Sarabia                          Femenino Operaciones08/02/2017         5180.40
+000286Martín Longoria                         MasculinoVentas     10/06/2025         6708.11
+000287Bernardo Fajardo                        MasculinoVentas     18/11/2017         1650.27
+000288José Manuél Jurado                      MasculinoVentas     27/12/2016         1037.70
+000289Esparta Ramírez                         Femenino Sistemas   16/12/2016         3596.34
+000290Rodolfo Nava                            MasculinoSistemas   11/06/2018         1646.92
+000291Horacio Soliz                           MasculinoFinanzas   06/03/2020         6254.05
+000292Benito Hernández                        MasculinoFinanzas   14/06/2020         6389.22
+000293Rebeca Rosas                            Femenino Ventas     19/07/2017         1213.90
+000294Martín Saiz                             MasculinoVentas     16/05/2021         1303.06
+000295Luz Salinas                             Femenino Operaciones19/06/2017         2633.38
+000296Ivonne Montes                           Femenino Sistemas   07/07/2021         5428.66
+000297Bernabé Rael                            MasculinoOperaciones20/07/2018         5360.42
+000298Samuel Rincón                           MasculinoOperaciones13/01/2024         4343.96
+000299Lucas Briones                           MasculinoVentas     07/07/2024         2490.55
+000300Alvaro Merino                           MasculinoSistemas   23/08/2021         3877.16
+000301Natalia Aranda                          Femenino Ventas     27/08/2020         3110.12
+000302Andrea Almonte                          Femenino Sistemas   14/03/2021         4163.21
+000303Trinidad Corral                         Femenino Operaciones21/03/2023         5549.86
+000304Bernardo Casanova                       MasculinoFinanzas   24/12/2019         6968.12
+000305Wilfrido Cardenas                       MasculinoFinanzas   27/09/2022         4087.87
+000306María del Carmen Rosas                  Femenino Operaciones23/09/2017         2518.17
+000307Amanda Vargas                           Femenino Operaciones16/02/2023         1047.98
+000308Úrsula Mota                             Femenino Sistemas   27/07/2017         6037.04
+000309Agustín Negrete                         MasculinoFinanzas   18/05/2021         5355.01
+000310Marco Antonio Zavala                    MasculinoSistemas   09/04/2020         3313.45
+000311Florencia Lomeli                        Femenino Finanzas   31/08/2019         4046.37
+000312Florencia Gaitán                        Femenino Operaciones12/10/2020         2736.23
+000313Anabel Córdova                          Femenino Sistemas   05/06/2024         1089.27
+000314Elsa Cortés                             Femenino Finanzas   09/05/2019         4036.42
+000315Gilberto Fuentes                        MasculinoSistemas   01/09/2021         3197.12
+000316Clara Pabón                             Femenino Ventas     31/03/2022         2931.32
+000317Eva Granados                            Femenino Operaciones08/09/2017         5248.99
+000318Olivia Miramontes                       Femenino Operaciones03/12/2017         1226.28
+000319Itzel Valladares                        Femenino Finanzas   10/11/2018         6918.25
+000320Adalberto Archuleta                     MasculinoOperaciones28/06/2018         6208.81
+000321Aurora Ulloa                            Femenino Operaciones01/09/2022         5120.63
+000322Lucas Magaña                            MasculinoOperaciones17/03/2018         3928.19
+000323Elvia Bermúdez                          Femenino Finanzas   10/10/2024         3915.79
+000324Marisela Menchaca                       Femenino Finanzas   27/11/2018         5076.44
+000325José Luis Rodarte                       MasculinoFinanzas   26/09/2025          880.31
+000326Genaro Valdez                           MasculinoOperaciones01/05/2017         2387.82
+000327Agustín Roldán                          MasculinoVentas     11/03/2020         5609.30
+000328Benito Bustamante                       MasculinoSistemas   30/09/2020         5856.38
+000329Ofelia Orta                             Femenino Finanzas   03/09/2020         5831.55
+000330Rubén Alcántar                          MasculinoOperaciones24/12/2017         1410.54
+000331Israel de la Rosa                       MasculinoOperaciones16/09/2017         2386.30
+000332Diego Bustos                            MasculinoFinanzas   19/08/2024         1868.53
+000333Rodrigo Marín                           MasculinoSistemas   25/12/2018         4395.34
+000334Rocío Ceja                              Femenino Finanzas   28/05/2018         6686.57
+000335Mariana Saucedo                         Femenino Sistemas   18/04/2018         4582.02
+000336Teresa Valadez                          Femenino Ventas     20/03/2023         2865.80
+000337Renato Padrón                           MasculinoSistemas   13/03/2024         3894.50
+000338Clemente Alcaraz                        MasculinoVentas     29/01/2023         2568.98
+000339Claudia Beltrán                         Femenino Ventas     14/08/2025         6874.69
+000340Violeta Rocha                           Femenino Operaciones25/12/2020          855.25
+000341Bernabé Lara                            MasculinoOperaciones15/02/2024         3054.70
+000342Armando Frías                           MasculinoOperaciones23/05/2018         1301.72
+000343Fernando Niño                           MasculinoOperaciones10/12/2018         5620.04
+000344Francisco Mireles                       MasculinoFinanzas   27/02/2024         4743.21
+000345Jaqueline Rosario                       Femenino Finanzas   11/09/2020          915.36
+000346María Eugenia Sandoval                  Femenino Ventas     28/11/2017         2221.21
+000347Jesús Espinosa                          MasculinoFinanzas   26/07/2021         1378.24
+000348Gustavo Flórez                          MasculinoSistemas   26/02/2020         1753.31
+000349Nayeli Munguía                          Femenino Operaciones22/09/2024         2852.83
+000350María Luisa Zavala                      Femenino Finanzas   16/09/2020         2593.36
+000351Perla Castillo                          Femenino Operaciones16/09/2017         4605.55
+000352Genaro Rojo                             MasculinoFinanzas   19/06/2024         6715.67
+000353Noelia Véliz                            Femenino Finanzas   21/03/2022         6239.50
+000354Gregorio Mateo                          MasculinoVentas     08/02/2024         4144.80
+000355Zeferino Magaña                         MasculinoFinanzas   13/04/2018         2515.53
+000356Eugenia Mares                           Femenino Ventas     16/07/2017         1022.73
+000357Carlota Zambrano                        Femenino Finanzas   19/02/2023         6548.84
+000358Serafín Saiz                            MasculinoVentas     22/05/2019         5055.49
+000359Magdalena Zamora                        Femenino Operaciones02/05/2018         1726.16
+000360José Manuél Godoy                       MasculinoFinanzas   24/11/2019         2253.92
+000361Isaac Jimínez                           MasculinoSistemas   24/07/2018         1382.03
+000362Lilia Quesada                           Femenino Operaciones12/07/2024         6551.71
+000363Eugenia Rojo                            Femenino Ventas     05/12/2016         5387.55
+000364Eugenio Montalvo                        MasculinoOperaciones27/07/2021         5996.15
+000365Agustín Sevilla                         MasculinoSistemas   03/12/2016         3900.03
+000366Adalberto Valles                        MasculinoVentas     18/01/2020         5442.80
+000367Isabela Castellanos                     Femenino Sistemas   12/06/2020         2794.21
+000368Ramón Casillas                          MasculinoOperaciones23/09/2018         6777.10
+000369Olga Rendón                             Femenino Operaciones10/05/2025         6154.06
+000370Esparta Arias                           Femenino Ventas     02/12/2016         6587.52
+000371Miguel Ángel Arenas                     MasculinoVentas     14/04/2020         1496.74
+000372Trinidad Colón                          Femenino Operaciones16/12/2021         1157.17
+000373Inés Reséndez                           Femenino Ventas     23/08/2025         6723.08
+000374Angélica Valdivia                       Femenino Ventas     09/05/2017          938.41
+000375Rolando Salcedo                         MasculinoSistemas   25/12/2021         2679.54
+000376Reynaldo Pizarro                        MasculinoFinanzas   14/02/2025         4717.53
+000377Nayeli Blanco                           Femenino Ventas     16/10/2023         3706.28
+000378Inés Pérez                              Femenino Ventas     12/07/2018         4951.85
+000379Luis Orosco                             MasculinoOperaciones23/06/2021         1047.11
+000380Hugo Garibay                            MasculinoSistemas   08/08/2023         1965.50
+000381Carlos Griego                           MasculinoOperaciones26/01/2022         1046.89
+000382Ramón Baeza                             MasculinoFinanzas   19/08/2019         6643.09
+000383Jerónimo Ramos                          MasculinoSistemas   09/12/2016         1606.13
+000384Emiliano Navarro                        MasculinoOperaciones18/05/2020         5216.20
+000385Renato Toro                             MasculinoOperaciones14/11/2024         4482.37
+000386José Luis Santillán                     MasculinoSistemas   06/06/2025         6460.10
+000387Paola Beltrán                           Femenino Finanzas   19/03/2021         4086.03
+000388Anel Alvarado                           Femenino Finanzas   09/12/2021         3735.39
+000389Pamela Mata                             Femenino Finanzas   25/07/2017         2363.89
+000390Anabel Marroquín                        Femenino Operaciones11/07/2017         1616.14
+000391Dolores Montero                         Femenino Operaciones11/10/2017         6374.84
+000392Aurora Posada                           Femenino Ventas     04/06/2025         5905.01
+000393César Arevalo                           MasculinoSistemas   21/03/2024         5682.84
+000394Juan Carlos Collazo                     MasculinoVentas     13/08/2018         4636.73
+000395Enrique Adame                           MasculinoOperaciones15/10/2020         4032.17
+000396Alvaro Serrato                          MasculinoVentas     17/01/2025         5739.27
+000397Rosario Rojas                           Femenino Sistemas   14/03/2022         4864.90
+000398Fidel Tamayo                            MasculinoSistemas   20/04/2021         6554.23
+000399Claudio Nájera                          MasculinoVentas     27/02/2017         1320.82
+000400Rolando Zamora                          MasculinoOperaciones24/10/2017         3432.75
+000401Cristobal Castellanos                   MasculinoSistemas   21/11/2024         4389.74
+000402Marisol Limón                           Femenino Sistemas   13/10/2018         1510.87
+000403Fabiola Arredondo                       Femenino Ventas     01/08/2024         1218.24
+000404Salma Ruelas                            Femenino Operaciones17/05/2017         5634.27
+000405Gustavo Aponte                          MasculinoSistemas   10/10/2022         1996.84
+000406Gabino Zarate                           MasculinoVentas     15/01/2025         5988.91
+000407Lorenzo Quiroz                          MasculinoVentas     22/03/2019         5829.55
+000408Raquel Villalobos                       Femenino Ventas     25/06/2021         1210.42
+000409José Eduardo Arguello                   MasculinoVentas     14/03/2022         3407.37
+000410Hugo Segura                             MasculinoOperaciones18/05/2017         6567.00
+000411Alonso Rosado                           MasculinoOperaciones29/09/2021          951.30
+000412Arcelia Rascón                          Femenino Sistemas   13/03/2020         4680.68
+000413Silvano Berríos                         MasculinoFinanzas   12/05/2021         1787.49
+000414Leticia Ontiveros                       Femenino Ventas     30/06/2023         2208.99
+000415Porfirio Zapata                         MasculinoFinanzas   17/05/2018         5805.84
+000416Paola Gamez                             Femenino Sistemas   15/07/2018         4920.49
+000417Gabino Rosales                          MasculinoVentas     14/05/2024          851.82
+000418Daniel Baeza                            MasculinoVentas     11/07/2023         6811.50
+000419Daniel Espinoza                         MasculinoSistemas   18/02/2017         4777.05
+000420David Gálvez                            MasculinoOperaciones04/12/2022         2978.38
+000421Silvano Gutiérrez                       MasculinoOperaciones17/11/2017         1817.57
+000422Andrea Piña                             Femenino Sistemas   13/02/2024         5064.56
+000423Marcos Escalante                        MasculinoSistemas   13/03/2018         4029.55
+000424Humberto Bermúdez                       MasculinoSistemas   29/05/2023         3802.86
+000425Rufino Guzmán                           MasculinoSistemas   04/08/2025         5303.67
+000426Reina Carvajal                          Femenino Finanzas   27/03/2018         3713.00
+000427Federico Ortega                         MasculinoVentas     01/09/2025         5149.83
+000428Elvia Mateo                             Femenino Ventas     29/10/2023         5167.70
+000429José Eduardo Rocha                      MasculinoSistemas   20/05/2023         1461.42
+000430Timoteo Yáñez                           MasculinoFinanzas   22/02/2017         3341.98
+000431Joaquín Crespo                          MasculinoSistemas   28/04/2024         2273.44
+000432Esther Farías                           Femenino Ventas     19/01/2022         6708.06
+000433Julia Sevilla                           Femenino Sistemas   24/11/2024         3574.47
+000434Karina Mojica                           Femenino Ventas     25/10/2021         6164.99
+000435Amalia Alvarado                         Femenino Operaciones19/02/2017         6481.98
+000436Aldo Osorio                             MasculinoFinanzas   06/09/2020         5433.11
+000437Elena Sevilla                           Femenino Ventas     22/12/2019         5810.27
+000438Felix Flores                            MasculinoFinanzas   26/05/2017         2651.66
+000439Eva Elizondo                            Femenino Operaciones18/11/2022         3368.03
+000440Leonor Hernádez                         Femenino Operaciones08/07/2024          812.24
+000441Judith Carrasco                         Femenino Finanzas   27/09/2021         1306.63
+000442Leonor Medrano                          Femenino Finanzas   01/09/2023         6189.85
+000443Inés Niño                               Femenino Finanzas   26/09/2023         2119.08
+000444Victoria Lerma                          Femenino Operaciones20/08/2019         1790.71
+000445Diego Vélez                             MasculinoVentas     24/02/2020         6798.43
+000446Gabriel Adame                           MasculinoVentas     02/03/2022         3701.59
+000447Irma Zavala                             Femenino Sistemas   23/06/2020         3885.81
+000448Roberto Gómez                           MasculinoFinanzas   01/02/2021         5933.33
+000449Rocío Arguello                          Femenino Operaciones01/12/2019         3473.08
+000450Clemente Tafoya                         MasculinoFinanzas   06/05/2025         4965.94
+000451Ignacio Pineda                          MasculinoVentas     26/02/2021         4948.88
+000452Ángela Gómez                            Femenino Sistemas   02/05/2024         2715.49
+000453Martín Villareal                        MasculinoFinanzas   05/09/2019         4327.79
+000454Nelly Ochoa                             Femenino Operaciones15/02/2017         2124.28
+000455Guillermo Soria                         MasculinoFinanzas   14/05/2024         4994.64
+000456Micaela Madera                          Femenino Finanzas   03/08/2017         1591.09
+000457Carmen Cortés                           Femenino Finanzas   19/05/2025         6139.46
+000458Felix Adame                             MasculinoVentas     13/09/2023         6435.90
+000459Nancy Bueno                             Femenino Operaciones17/03/2023         2006.40
+000460Benito Medrano                          MasculinoOperaciones22/06/2023         5855.82
+000461Bernardo Arellano                       MasculinoSistemas   13/02/2018         4473.65
+000462Hilda Quintanilla                       Femenino Ventas     31/01/2024         5193.83
+000463Cynthia Aranda                          Femenino Finanzas   05/10/2025         1260.59
+000464Abraham Ramón                           MasculinoVentas     20/07/2025         3184.29
+000465Rosa Puente                             Femenino Finanzas   02/04/2023         4467.98
+000466Rubén Orozco                            MasculinoOperaciones16/11/2023         2828.02
+000467Wilfrido Olivera                        MasculinoVentas     03/11/2017         4548.76
+000468Jorge Hurtado                           MasculinoOperaciones01/07/2025          910.11
+000469Natalia Sevilla                         Femenino Sistemas   05/06/2017         3633.99
+000470Olga Franco                             Femenino Operaciones02/10/2017         1901.99
+000471Ángel Ballesteros                       MasculinoFinanzas   18/10/2020         3136.71
+000472Anel Ávalos                             Femenino Operaciones05/07/2024         6312.42
+000473Gonzalo Martínez                        MasculinoFinanzas   18/07/2017         6072.79
+000474Maximiliano Olivas                      MasculinoOperaciones16/10/2021         2054.68
+000475Elena Armas                             Femenino Sistemas   05/04/2017         4020.54
+000476Berta Montaño                           Femenino Finanzas   21/08/2020         3870.28
+000477Francisca Cedillo                       Femenino Finanzas   07/01/2023         4623.13
+000478Luz Solorio                             Femenino Sistemas   09/09/2025         3865.34
+000479Raquel Jaimes                           Femenino Finanzas   25/03/2019         1291.00
+000480Beatriz Alvarez                         Femenino Operaciones05/01/2021         3666.43
+000481Sofía Valdez                            Femenino Operaciones20/08/2021          806.51
+000482Miriam Manzanares                       Femenino Sistemas   18/04/2025         6490.73
+000483Abigail Piña                            Femenino Finanzas   06/02/2021         4933.14
+000484Conchita Ontiveros                      Femenino Operaciones19/06/2018         2584.84
+000485Rosalia Romero                          Femenino Sistemas   13/12/2016         1975.41
+000486Margarita Mondragón                     Femenino Finanzas   15/05/2025         6134.59
+000487Karla Gurule                            Femenino Operaciones02/08/2021         2681.31
+000488Timoteo Partida                         MasculinoSistemas   14/06/2021         6325.48
+000489Karina Gaona                            Femenino Sistemas   03/10/2025         6157.00
+000490Víctor Tórrez                           MasculinoFinanzas   08/02/2024         5559.39
+000491Leticia de la Rosa                      Femenino Sistemas   07/02/2023         4455.79
+000492José Luis Flores                        MasculinoFinanzas   27/05/2021         6554.27
+000493Leticia Ávila                           Femenino Sistemas   03/08/2018         3638.52
+000494Lorena Espino                           Femenino Operaciones28/01/2018         1305.70
+000495Raquel Camarillo                        Femenino Sistemas   16/06/2024         4864.15
+000496Pilar Blanco                            Femenino Operaciones07/10/2018         1300.04
+000497Caridad Salinas                         Femenino Finanzas   19/07/2020         3644.95
+000498Marco Antonio Chavarría                 MasculinoFinanzas   26/08/2023         6821.04
+000499Enrique Jimínez                         MasculinoVentas     14/01/2025         5681.22
+000500Teodoro Ramírez                         MasculinoOperaciones17/02/2021         5477.38
+000501Humberto Ulloa                          MasculinoSistemas   25/12/2020         5022.78
+000502Nayeli Benavídez                        Femenino Sistemas   30/06/2021         3355.00
+000503Adalberto Ochoa                         MasculinoOperaciones21/06/2023         2996.88
+000504Ramón Hurtado                           MasculinoSistemas   07/06/2020         6255.46
+000505Nadia Olivo                             Femenino Ventas     12/08/2017         6475.31
+000506Mayte Mercado                           Femenino Sistemas   27/01/2022         4713.57
+000507Celia Mena                              Femenino Sistemas   03/05/2024         5998.55
+000508Alberto Contreras                       MasculinoSistemas   13/01/2025         3339.78
+000509María Moreno                            Femenino Sistemas   06/07/2023         2792.64
+000510Jorge Cervantes                         MasculinoVentas     13/03/2023         3317.10
+000511Marcela Jiménez                         Femenino Ventas     14/11/2021         3818.14
+000512Claudio Acuña                           MasculinoSistemas   09/06/2019         6643.29
+000513Timoteo Carvajal                        MasculinoVentas     07/10/2023          871.76
+000514Silvano Vega                            MasculinoSistemas   28/02/2023         1515.99
+000515Ramón Lozada                            MasculinoFinanzas   11/11/2019         3366.06
+000516Leticia Amaya                           Femenino Sistemas   19/02/2022         5719.89
+000517Wilfrido Herrera                        MasculinoSistemas   30/06/2021         1583.62
+000518Darío Cintrón                           MasculinoSistemas   07/10/2020         6721.23
+000519Abril Méndez                            Femenino Finanzas   18/03/2022         6455.33
+000520Wilfrido Granado                        MasculinoOperaciones12/03/2024         3234.13
+000521Timoteo Guillen                         MasculinoSistemas   27/03/2019         3241.79
+000522Leticia Arguello                        Femenino Finanzas   07/07/2018         2732.63
+000523Clemente Aguayo                         MasculinoOperaciones25/04/2018         4760.86
+000524Renato Rico                             MasculinoVentas     18/12/2019         1289.33
+000525Laura Valles                            Femenino Ventas     25/09/2020         5685.46
+000526Federico Linares                        MasculinoOperaciones08/08/2019         3279.31
+000527Leonel Marroquín                        MasculinoSistemas   13/06/2018         2037.57
+000528Alfredo Tirado                          MasculinoOperaciones10/04/2021         3000.98
+000529Federico Aparicio                       MasculinoOperaciones29/05/2018         5101.44
+000530María Teresa Blanco                     Femenino Finanzas   20/08/2020         3961.07
+000531Camilo Lucero                           MasculinoSistemas   10/02/2017         2364.69
+000532Ignacio Valle                           MasculinoSistemas   07/07/2024         5503.83
+000533Liliana Vargas                          Femenino Ventas     18/05/2019         3968.56
+000534Renato Bétancourt                       MasculinoVentas     23/08/2022         5955.84
+000535Luisa Polanco                           Femenino Operaciones18/04/2018         4078.29
+000536Jerónimo Espinoza                       MasculinoFinanzas   25/03/2019         5489.18
+000537Amanda Soliz                            Femenino Operaciones14/03/2023         3177.76
+000538Débora Rosales                          Femenino Ventas     03/11/2024         4843.14
+000539Ana Garibay                             Femenino Sistemas   31/08/2019          845.30
+000540Esteban Caballero                       MasculinoOperaciones27/06/2025         6236.81
+000541Gerardo Castellanos                     MasculinoFinanzas   28/12/2017         1377.03
+000542Jaime Juárez                            MasculinoOperaciones13/03/2022         2925.51
+000543Mario Rentería                          MasculinoVentas     24/12/2016         6336.48
+000544Cornelio Farías                         MasculinoOperaciones31/01/2022         5250.78
+000545Miguel Ángel Cuellar                    MasculinoVentas     15/05/2022         2720.01
+000546Eugenia Cisneros                        Femenino Finanzas   22/12/2017         5498.79
+000547Nelly Luevano                           Femenino Finanzas   02/07/2024         5169.33
+000548Aida Ledesma                            Femenino Operaciones18/09/2018         5245.19
+000549Gilberto Zarate                         MasculinoOperaciones26/08/2025         6332.10
+000550Mateo Lozada                            MasculinoFinanzas   01/03/2018         4175.10
+000551Genaro Solano                           MasculinoVentas     11/08/2021         5783.14
+000552Dalia Uribe                             Femenino Operaciones18/02/2017         3360.18
+000553Alicia Lerma                            Femenino Finanzas   10/06/2024         6063.88
+000554Emiliano Villarreal                     MasculinoVentas     17/08/2020         4999.34
+000555Gabriel Garibay                         MasculinoVentas     18/05/2023         3859.22
+000556Hernán Velasco                          MasculinoVentas     16/07/2023         3123.47
+000557Hilda Hernandes                         Femenino Operaciones03/11/2020         3655.46
+000558Lilia Tejeda                            Femenino Finanzas   06/05/2024         5816.46
+000559Inés Solano                             Femenino Sistemas   17/06/2018         1937.68
+000560Olga Briones                            Femenino Operaciones19/12/2019         1445.32
+000561Perla Puga                              Femenino Sistemas   30/09/2018         2375.60
+000562Esther Mejía                            Femenino Operaciones17/11/2017         6139.50
+000563Víctor Casares                          MasculinoSistemas   21/01/2017         1539.72
+000564Claudio Padilla                         MasculinoVentas     08/04/2023         1262.51
+000565David Pantoja                           MasculinoVentas     04/10/2018         6516.17
+000566Olga Muro                               Femenino Ventas     03/01/2022         1832.47
+000567Espartaco Hernández                     MasculinoOperaciones11/02/2019         6815.49
+000568Julia Puente                            Femenino Finanzas   27/12/2020         3966.78
+000569Pilar Cardenas                          Femenino Sistemas   30/06/2021         6756.15
+000570Florencia Alvarado                      Femenino Ventas     18/08/2018         3727.77
+000571Cristian Guzmán                         MasculinoSistemas   02/05/2019         4396.97
+000572Mauricio Jurado                         MasculinoOperaciones03/05/2020         5323.01
+000573Sessa Rosas                             Femenino Sistemas   02/12/2018         4560.03
+000574Paola Peña                              Femenino Sistemas   22/09/2024         2790.79
+000575Ana Olivera                             Femenino Operaciones14/03/2017         3475.06
+000576Gustavo Zepeda                          MasculinoVentas     16/03/2019         6819.22
+000577Socorro Colunga                         Femenino Finanzas   19/05/2025         4166.43
+000578Felix Saldivar                          MasculinoSistemas   30/04/2020         4372.23
+000579Nancy Riojas                            Femenino Ventas     03/08/2021         1490.27
+000580Adalberto Gaona                         MasculinoVentas     22/07/2019         6669.90
+000581Barbara Arellano                        Femenino Sistemas   22/06/2021         6979.55
+000582Virginia Montoya                        Femenino Operaciones01/02/2019         3149.75
+000583Catalina Bernal                         Femenino Ventas     19/10/2018         1565.81
+000584Zoé Olivo                               Femenino Sistemas   18/03/2024         4896.22
+000585Trinidad Olivera                        Femenino Ventas     12/04/2023         1205.92
+000586Jerónimo Collado                        MasculinoOperaciones03/11/2023         3739.43
+000587Cecilia Mesa                            Femenino Operaciones13/03/2021         1971.08
+000588Genaro Vásquez                          MasculinoVentas     12/10/2020         4415.31
+000589Zoé Vásquez                             Femenino Operaciones15/10/2025         4907.51
+000590Berta Casanova                          Femenino Ventas     17/11/2023         2569.24
+000591Elena Mora                              Femenino Finanzas   01/11/2019         3509.21
+000592Abigail Ferrer                          Femenino Finanzas   16/07/2017         6562.77
+000593Teresa Muñiz                            Femenino Sistemas   07/10/2020         2158.67
+000594Clara Tijerina                          Femenino Operaciones09/02/2017         6238.66
+000595Socorro Beltrán                         Femenino Ventas     25/03/2019         1693.68
+000596Aurora Marín                            Femenino Operaciones02/01/2022         6700.18
+000597Inés Brito                              Femenino Sistemas   01/04/2020         5655.33
+000598Jos Cepeda                              MasculinoOperaciones26/12/2024         6457.49
+000599Mitzy Vaca                              Femenino Operaciones24/07/2024         2547.33
+000600Jesús Rubio                             MasculinoFinanzas   31/03/2021         3854.89
+000601Esteban Gutiérrez                       MasculinoOperaciones18/03/2019         3166.36
+000602Mónica Lucero                           Femenino Sistemas   04/12/2024         6322.35
+000603Jacinto Ureña                           MasculinoFinanzas   03/08/2021         3812.34
+000604Isaac Mejía                             MasculinoSistemas   09/07/2022         6943.74
+000605Linda Marroquín                         Femenino Ventas     19/12/2022         1762.62
+000606Eduardo Arreola                         MasculinoVentas     18/01/2024         2170.63
+000607Arcelia Beltrán                         Femenino Operaciones11/07/2025         5476.24
+000608Dulce Montaño                           Femenino Finanzas   22/01/2024         5406.28
+000609Elisa Noriega                           Femenino Finanzas   24/08/2017         5113.20
+000610Beatriz Burgos                          Femenino Ventas     31/12/2021          884.64
+000611Daniel Lara                             MasculinoVentas     22/02/2022          918.97
+000612Genaro Carranza                         MasculinoVentas     22/11/2021         3220.61
+000613Raúl Porras                             MasculinoVentas     26/09/2017         3858.84
+000614Miriam Camarillo                        Femenino Ventas     25/05/2018         4951.79
+000615Reina Becerra                           Femenino Ventas     26/10/2018         5106.86
+000616José Luis Merino                        MasculinoFinanzas   10/12/2019         5700.73
+000617Lorenzo Peralta                         MasculinoOperaciones21/08/2024         2302.56
+000618Marcela Macías                          Femenino Sistemas   24/11/2022         2877.87
+000619Miguel Ángel Alarcón                    MasculinoFinanzas   27/08/2025         6331.48
+000620Micaela Terán                           Femenino Sistemas   16/10/2018         2808.11
+000621Alfredo Cortez                          MasculinoOperaciones28/04/2024         2636.29
+000622Cornelio Peres                          MasculinoVentas     02/03/2025         4947.64
+000623Ignacio Jiménez                         MasculinoSistemas   10/03/2022         5196.98
+000624Olga Orellana                           Femenino Operaciones27/08/2019         6951.47
+000625Mitzy Patiño                            Femenino Sistemas   15/08/2023         1947.56
+000626Pedro Jurado                            MasculinoSistemas   18/02/2020         2593.05
+000627María Cristina Castro                   Femenino Finanzas   18/07/2018         3081.07
+000628Omar Garza                              MasculinoFinanzas   06/09/2022         5537.06
+000629Nelly Manzanares                        Femenino Sistemas   18/06/2023         2463.22
+000630Manuel Villareal                        MasculinoFinanzas   28/03/2018         3441.36
+000631Miguel Ángel Tovar                      MasculinoSistemas   29/02/2020         6098.16
+000632Emiliano Granado                        MasculinoVentas     31/10/2019         1728.76
+000633Esmeralda Lozano                        Femenino Finanzas   21/12/2019         5693.20
+000634Samuel Jaramillo                        MasculinoSistemas   31/05/2019         4373.44
+000635Javier Cornejo                          MasculinoVentas     10/01/2019         2827.42
+000636Cristina Rolón                          Femenino Operaciones09/05/2017         4936.60
+000637Samuel Avilés                           MasculinoSistemas   14/07/2022         6713.22
+000638Adán Galván                             MasculinoSistemas   08/06/2021         1990.09
+000639Lorenzo Alvarez                         MasculinoOperaciones17/07/2022         2181.52
+000640Teresa Navarrete                        Femenino Operaciones19/05/2025         4553.57
+000641Eloisa Tejeda                           Femenino Ventas     24/06/2017         4798.04
+000642Liliana Palomo                          Femenino Ventas     09/11/2020         5777.49
+000643Tania Brito                             Femenino Ventas     17/03/2017         2860.83
+000644Olga Ramírez                            Femenino Sistemas   25/08/2023         2154.13
+000645Luis Manuel Durán                       MasculinoFinanzas   25/03/2017         6783.10
+000646Estefanía Rodríguez                     Femenino Finanzas   27/06/2024         6578.09
+000647Carla Soliz                             Femenino Finanzas   28/12/2017         5198.79
+000648Patricio Olivárez                       MasculinoVentas     07/05/2018         1565.43
+000649Luisa Serrano                           Femenino Ventas     01/05/2024         5549.39
+000650Citlali Fernández                       Femenino Sistemas   30/12/2024         5341.85
+000651Antonio Valencia                        MasculinoSistemas   08/05/2020         1649.08
+000652Arcelia Tejeda                          Femenino Ventas     21/10/2017         5423.72
+000653Nelly Matos                             Femenino Ventas     18/09/2022         5438.16
+000654Felipe Baeza                            MasculinoSistemas   27/09/2017         1703.01
+000655Eugenia Laboy                           Femenino Operaciones23/07/2024         3240.03
+000656Augusto Galindo                         MasculinoVentas     21/05/2018         4299.18
+000657Gabriel Menchaca                        MasculinoOperaciones21/12/2017         6137.95
+000658Manuel Montenegro                       MasculinoOperaciones17/02/2020         1554.95
+000659Javier Padrón                           MasculinoFinanzas   08/07/2025         2665.92
+000660Luz Portillo                            Femenino Ventas     17/07/2018         1077.20
+000661Eugenia Rojo                            Femenino Sistemas   05/10/2020         5292.96
+000662Irma Nava                               Femenino Sistemas   23/01/2023         6674.57
+000663David Ortega                            MasculinoVentas     10/11/2024         5072.31
+000664Nelly Enríquez                          Femenino Finanzas   18/04/2019         6283.31
+000665Alejandra Mena                          Femenino Finanzas   12/11/2017         6250.24
+000666Estela Ramón                            Femenino Ventas     07/09/2019         3158.30
+000667Fidel Becerra                           MasculinoFinanzas   20/01/2020         6416.65
+000668José Arredondo                          MasculinoFinanzas   09/09/2019         1674.93
+000669Amanda Rico                             Femenino Ventas     31/12/2022         6969.32
+000670Hugo Espinosa                           MasculinoOperaciones10/07/2017         4906.57
+000671Pascual Ortiz                           MasculinoVentas     18/09/2022         2962.88
+000672María Teresa Estévez                    Femenino Ventas     11/10/2023         4869.77
+000673Eloisa Orozco                           Femenino Ventas     11/05/2023         5225.19
+000674Fernando Lemus                          MasculinoOperaciones10/04/2023         3880.73
+000675Clemente Flórez                         MasculinoOperaciones12/08/2017         3869.19
+000676Alfredo Preciado                        MasculinoSistemas   11/09/2018         5456.66
+000677David Bravo                             MasculinoVentas     28/02/2025         3132.04
+000678Paola Véliz                             Femenino Finanzas   26/01/2021         3541.47
+000679Soledad Cortés                          Femenino Ventas     22/12/2016         1253.19
+000680Timoteo Carreón                         MasculinoFinanzas   15/11/2024         4222.51
+000681Hermelinda Pérez                        Femenino Operaciones11/04/2020         3827.52
+000682Fidel Villarreal                        MasculinoVentas     13/01/2025         5307.90
+000683Rosa Muñoz                              Femenino Operaciones08/08/2023         5768.82
+000684Concepción Escobedo                     Femenino Ventas     21/11/2020         2435.14
+000685Perla Barajas                           Femenino Ventas     29/11/2020         6300.78
+000686Mariano Granados                        MasculinoVentas     22/03/2018         6248.27
+000687Alma Puga                               Femenino Sistemas   30/12/2017         3249.66
+000688Lucas Romo                              MasculinoVentas     17/08/2017         1841.71
+000689José Eduardo Ballesteros                MasculinoVentas     12/10/2020         3029.12
+000690Nicolás Jiménez                         MasculinoOperaciones31/08/2023         3065.63
+000691Ernesto Munguía                         MasculinoFinanzas   13/10/2018         1662.74
+000692Carlota del Valle                       Femenino Operaciones08/02/2021         2911.64
+000693Daniela Durán                           Femenino Sistemas   05/07/2019         3868.96
+000694Bernardo Sanches                        MasculinoVentas     16/10/2019         3227.38
+000695Laura Marroquín                         Femenino Finanzas   14/04/2018         4072.57
+000696Rodrigo Haro                            MasculinoVentas     07/01/2017         6373.56
+000697Wendolin Heredia                        Femenino Operaciones08/09/2023         3105.36
+000698María Teresa Cantú                      Femenino Operaciones14/04/2024         4739.82
+000699Ricardo Narváez                         MasculinoVentas     14/04/2024         2501.47
+000700Noemí Aponte                            Femenino Sistemas   01/10/2019         3477.41
+000701Ana Luisa Villareal                     Femenino Ventas     20/07/2018         6015.78
+000702Lourdes Berríos                         Femenino Finanzas   07/02/2021         2291.16
+000703Nicolás Piña                            MasculinoFinanzas   08/09/2019         4533.95
+000704Luz Linares                             Femenino Finanzas   15/05/2021         5472.78
+000705Ernesto Espino                          MasculinoOperaciones07/06/2019         6038.39
+000706Andrés Vélez                            MasculinoVentas     29/08/2020         6011.80
+000707Linda Mascareñas                        Femenino Operaciones17/08/2020         2619.53
+000708Clara Galindo                           Femenino Operaciones24/10/2020         4288.69
+000709Tomás Tafoya                            MasculinoSistemas   03/01/2025         6970.51
+000710Elvia Casillas                          Femenino Operaciones07/01/2019         1926.20
+000711Rolando Quezada                         MasculinoSistemas   07/09/2017         2229.28
+000712Rafaél Lozada                           MasculinoSistemas   28/11/2022         2038.08
+000713Carmen Saavedra                         Femenino Finanzas   25/03/2022         1278.53
+000714Camilo Samaniego                        MasculinoSistemas   15/07/2018         2952.33
+000715Sandra Zepeda                           Femenino Finanzas   05/11/2023         5993.89
+000716Hernán Guevara                          MasculinoOperaciones28/07/2021         4084.95
+000717Iván Longoria                           MasculinoOperaciones21/07/2024         4897.04
+000718Bernabé Garibay                         MasculinoSistemas   08/08/2025         2897.39
+000719Sessa Esparza                           Femenino Operaciones23/06/2025         5417.07
+000720Jesús Polanco                           MasculinoOperaciones11/05/2020         4933.15
+000721Noelia Gaytán                           Femenino Ventas     20/10/2023         6863.10
+000722Bianca Adame                            Femenino Operaciones26/06/2019         5272.36
+000723Homero Granados                         MasculinoVentas     04/09/2025         4996.16
+000724Gabriel de Jesús                        MasculinoFinanzas   28/04/2021         4290.93
+000725Jorge Luis Corrales                     MasculinoFinanzas   27/07/2022         4718.81
+000726Susana Orozco                           Femenino Sistemas   09/02/2025         1963.09
+000727Sergio Gurule                           MasculinoFinanzas   30/09/2025         3936.19
+000728Agustín Pineda                          MasculinoSistemas   28/05/2019         1151.89
+000729Perla Serna                             Femenino Finanzas   02/09/2022         2770.37
+000730Débora Huerta                           Femenino Finanzas   07/07/2024         1698.28
+000731Judith Barajas                          Femenino Operaciones28/08/2021         5786.74
+000732David Lugo                              MasculinoSistemas   14/02/2021         2134.84
+000733Graciela Elizondo                       Femenino Finanzas   31/07/2023         2302.55
+000734Horacio Prieto                          MasculinoVentas     29/01/2023         2815.84
+000735Juan Guillen                            MasculinoVentas     17/08/2024         6941.45
+000736Cristobal Marín                         MasculinoFinanzas   04/02/2020         2670.90
+000737Porfirio Llamas                         MasculinoSistemas   28/04/2022         1152.59
+000738Débora Velasco                          Femenino Sistemas   13/05/2020         5378.21
+000739Abel Rico                               MasculinoOperaciones13/07/2019         5096.94
+000740Inés Regalado                           Femenino Ventas     18/09/2023         1824.39
+000741Cristian Arredondo                      MasculinoOperaciones25/05/2018         3545.63
+000742Juana Mendoza                           Femenino Ventas     13/12/2022         1427.88
+000743Verónica Orosco                         Femenino Sistemas   10/07/2022         6749.36
+000744Jaqueline Mata                          Femenino Sistemas   20/10/2023         2158.27
+000745Raquel Curiel                           Femenino Ventas     13/04/2025         6609.92
+000746César Santiago                          MasculinoOperaciones27/04/2017         3065.63
+000747Esmeralda Verduzco                      Femenino Sistemas   02/05/2021         2964.28
+000748Dulce Lucio                             Femenino Operaciones17/10/2024         6494.76
+000749Esperanza Rosales                       Femenino Sistemas   23/12/2019         1895.69
+000750Salma Urías                             Femenino Ventas     16/06/2023         2264.53
+000751Eloy Alba                               MasculinoFinanzas   02/05/2025         4288.39
+000752Diego Cano                              MasculinoFinanzas   20/12/2021         1715.93
+000753Darío Bustamante                        MasculinoSistemas   20/08/2024         2921.22
+000754Raúl Miramontes                         MasculinoOperaciones28/11/2017         6211.67
+000755Pilar Baeza                             Femenino Ventas     21/02/2025         2350.55
+000756Elias Rivera                            MasculinoOperaciones06/10/2021         5153.68
+000757Pamela Noriega                          Femenino Ventas     18/11/2017         5745.13
+000758Horacio Guardado                        MasculinoVentas     21/07/2019         5644.03
+000759Salma Robles                            Femenino Sistemas   24/09/2022         6695.08
+000760Ivonne Ponce                            Femenino Ventas     16/04/2020         1126.46
+000761Ignacio Sarabia                         MasculinoOperaciones07/03/2019         6410.29
+000762Victoria Adame                          Femenino Operaciones18/03/2023         1171.66
+000763Aida Canales                            Femenino Operaciones29/08/2017         1392.11
+000764Victoria Tovar                          Femenino Sistemas   29/11/2018         1030.19
+000765Pascual Peralta                         MasculinoOperaciones25/04/2023         3048.78
+000766Esteban Montez                          MasculinoFinanzas   24/06/2024         3904.25
+000767Hugo Rivero                             MasculinoOperaciones08/06/2019         3196.40
+000768Gerónimo Robles                         MasculinoFinanzas   28/09/2018         4535.95
+000769Graciela Ledesma                        Femenino Ventas     30/08/2021         4175.27
+000770Graciela Sepúlveda                      Femenino Finanzas   27/06/2020         4892.36
+000771Elsa Rendón                             Femenino Finanzas   02/03/2025         3565.45
+000772David Quiñónez                          MasculinoOperaciones12/11/2024         1288.89
+000773Timoteo Valentín                        MasculinoOperaciones08/10/2022         2769.67
+000774Jorge Aguayo                            MasculinoSistemas   28/11/2023         6210.66
+000775Jonás Alejandro                         MasculinoVentas     30/03/2018         1648.98
+000776Yuridia Alarcón                         Femenino Sistemas   25/02/2023         1932.31
+000777Gabriel Santana                         MasculinoOperaciones30/01/2022         2064.40
+000778José María Páez                         MasculinoVentas     17/09/2024         5045.04
+000779Enrique Corona                          MasculinoVentas     03/06/2025         1342.74
+000780Noemí Chávez                            Femenino Ventas     10/04/2017         3692.79
+000781Abraham Bañuelos                        MasculinoFinanzas   10/06/2018         3382.01
+000782Hugo Villagómez                         MasculinoOperaciones11/03/2022         6228.09
+000783Frida Saldaña                           Femenino Operaciones11/02/2020         1951.97
+000784Marisela Espinoza                       Femenino Ventas     04/06/2022         3752.96
+000785Jos Villarreal                          MasculinoOperaciones14/06/2020         6042.15
+000786Maximiliano Valdés                      MasculinoOperaciones16/06/2018         1712.88
+000787José María Montalvo                     MasculinoOperaciones12/07/2018         2802.77
+000788Aldonza Montañez                        Femenino Ventas     12/06/2024         5523.15
+000789Germán Alonso                           MasculinoSistemas   19/08/2018         1461.54
+000790Jacobo Burgos                           MasculinoOperaciones08/03/2023         4001.00
+000791Yolanda Aguayo                          Femenino Finanzas   08/06/2023         2402.68
+000792Angélica Barrios                        Femenino Finanzas   26/02/2023         1957.99
+000793Wendolin Bernal                         Femenino Sistemas   31/12/2021         4177.56
+000794Tomás Villa                             MasculinoSistemas   29/04/2025         2551.29
+000795Armando Correa                          MasculinoFinanzas   16/09/2019         5005.07
+000796Israel Riojas                           MasculinoOperaciones27/10/2021          880.49
+000797Santiago Velásquez                      MasculinoVentas     24/03/2019         2467.54
+000798Aldonza Rodríguez                       Femenino Ventas     09/11/2022         4285.89
+000799Alma Fierro                             Femenino Sistemas   19/03/2022         4843.17
+000800Barbara Estévez                         Femenino Ventas     24/03/2024         4682.36
+000801Miriam Franco                           Femenino Sistemas   11/11/2024         3782.92
+000802Rebeca Sandoval                         Femenino Finanzas   29/07/2023         2545.41
+000803Eugenio Orta                            MasculinoVentas     16/03/2018         2619.13
+000804Hilda Alcántar                          Femenino Ventas     21/10/2021         3320.87
+000805Úrsula Gil                              Femenino Operaciones13/01/2021         1237.47
+000806Estefanía Villa                         Femenino Operaciones17/11/2019         2437.77
+000807Alta Gracia Ulloa                       Femenino Finanzas   23/01/2023         2795.42
+000808Renato Acuña                            MasculinoSistemas   07/02/2023         5585.79
+000809Carolina Corona                         Femenino Finanzas   20/08/2017         1278.58
+000810Irma Montoya                            Femenino Operaciones26/06/2019         3859.87
+000811Esther Quezada                          Femenino Operaciones22/02/2021         2643.78
+000812Esther Alemán                           Femenino Sistemas   15/10/2018         5062.13
+000813Asunción Gallegos                       Femenino Operaciones28/10/2023         5399.01
+000814Eduardo Loya                            MasculinoVentas     07/07/2019         6627.13
+000815José Carlos Concepción                  MasculinoVentas     25/04/2022         3951.59
+000816Esther Merino                           Femenino Sistemas   28/02/2022         3927.65
+000817Inés Sierra                             Femenino Operaciones23/12/2023         3085.84
+000818Abraham Medrano                         MasculinoSistemas   19/02/2023         2210.68
+000819Aurora Partida                          Femenino Ventas     13/03/2024         1790.83
+000820Esparta Meraz                           Femenino Operaciones23/11/2024         3845.80
+000821Celia Montañez                          Femenino Finanzas   16/03/2024         5063.93
+000822Omar Bernal                             MasculinoOperaciones24/07/2023         1422.06
+000823Emilia Gallardo                         Femenino Sistemas   04/04/2025         6284.18
+000824José Manuél Samaniego                   MasculinoOperaciones29/06/2023         4554.00
+000825Isaac Hurtado                           MasculinoOperaciones21/04/2022         6445.31
+000826Salvador Salas                          MasculinoOperaciones20/02/2018         3477.60
+000827Graciela Rivera                         Femenino Operaciones10/04/2025         2917.04
+000828Luis Manuel Parra                       MasculinoOperaciones18/12/2024         4758.95
+000829Sessa Alfaro                            Femenino Operaciones14/10/2024         5828.75
+000830Isaac Santacruz                         MasculinoFinanzas   10/09/2020         3528.21
+000831Citlali Anaya                           Femenino Sistemas   31/01/2018         2496.54
+000832Daniela Alcántar                        Femenino Operaciones06/12/2020         6279.48
+000833José Carlos Quiñónez                    MasculinoSistemas   09/05/2018         6421.50
+000834Fernando Pelayo                         MasculinoSistemas   14/09/2021          841.46
+000835Silvano Roybal                          MasculinoVentas     10/09/2018         2639.04
+000836Fernando Flórez                         MasculinoSistemas   17/12/2021         3071.89
+000837Dolores Rico                            Femenino Finanzas   03/02/2021         6874.64
+000838Mitzy Villareal                         Femenino Ventas     03/06/2019         2633.52
+000839Genaro Guevara                          MasculinoOperaciones24/12/2023         3648.23
+000840Lilia Velasco                           Femenino Ventas     03/12/2019         3280.79
+000841Micaela Jaimes                          Femenino Operaciones30/08/2018         5806.19
+000842Ángel Escobar                           MasculinoFinanzas   09/09/2020         2001.92
+000843Cristobal Berríos                       MasculinoFinanzas   11/01/2022         5095.61
+000844Florencia Granado                       Femenino Finanzas   01/11/2017         2129.40
+000845Arturo Godínez                          MasculinoVentas     01/05/2020         4987.66
+000846Luis Miguel Saucedo                     MasculinoOperaciones23/03/2020         5872.65
+000847Paulina Tijerina                        Femenino Ventas     08/10/2024         6741.42
+000848Bruno Centeno                           MasculinoSistemas   12/12/2023         4488.02
+000849Lorenzo Cortez                          MasculinoVentas     04/08/2017         2200.10
+000850Alfonso Narváez                         MasculinoOperaciones11/05/2024         4627.99
+000851Celia Salcedo                           Femenino Sistemas   22/02/2018         1358.84
+000852Esmeralda Archuleta                     Femenino Ventas     13/07/2020         3529.52
+000853Israel Vera                             MasculinoOperaciones24/04/2024         3632.44
+000854Victoria Linares                        Femenino Finanzas   27/07/2021         3643.42
+000855Benito Casas                            MasculinoOperaciones30/05/2025         3365.93
+000856Amelia Salcedo                          Femenino Sistemas   09/11/2022         5283.15
+000857Elsa Zamora                             Femenino Finanzas   02/10/2017         2247.77
+000858María Teresa Negrete                    Femenino Sistemas   04/01/2018         1820.01
+000859Francisco Salgado                       MasculinoFinanzas   08/08/2020         1027.28
+000860Jonás Enríquez                          MasculinoFinanzas   27/06/2020         3458.69
+000861María Elena Castañeda                   Femenino Ventas     27/12/2024         2927.53
+000862Federico Rascón                         MasculinoOperaciones03/10/2019         3499.08
+000863Lilia Urbina                            Femenino Ventas     10/11/2020         3506.77
+000864Úrsula Zúñiga                           Femenino Finanzas   27/10/2024          883.18
+000865Julia Vanegas                           Femenino Ventas     20/01/2021         1779.15
+000866Gabriela Montero                        Femenino Sistemas   28/07/2018         1902.38
+000867Mitzy Vera                              Femenino Ventas     27/10/2024         5377.78
+000868Cristian Alonso                         MasculinoVentas     21/05/2020         3768.28
+000869Abraham Esquivel                        MasculinoSistemas   21/12/2018         2146.58
+000870Úrsula Beltrán                          Femenino Ventas     06/06/2021         6656.28
+000871José Carlos Noriega                     MasculinoOperaciones15/02/2022         6573.49
+000872Guillermo Valles                        MasculinoVentas     14/11/2020         6839.51
+000873Humberto Godoy                          MasculinoFinanzas   21/10/2025         4835.23
+000874Cecilia Leyva                           Femenino Sistemas   30/07/2019         3062.47
+000875Celia Leyva                             Femenino Sistemas   14/11/2019         1426.20
+000876Marcos Jurado                           MasculinoFinanzas   08/08/2018         5629.67
+000877Francisco Guzmán                        MasculinoVentas     18/11/2020         3985.90
+000878Ofelia Yáñez                            Femenino Sistemas   06/12/2024         6464.10
+000879Samuel Venegas                          MasculinoVentas     31/03/2025         3705.65
+000880Octavio Escalante                       MasculinoVentas     31/03/2024         2201.75
+000881Soledad Oquendo                         Femenino Sistemas   30/07/2022         2570.96
+000882Claudio Miranda                         MasculinoSistemas   10/07/2024          967.03
+000883Miriam Ortega                           Femenino Sistemas   30/03/2024         6061.02
+000884Gabriel Griego                          MasculinoVentas     05/01/2017         1760.58
+000885Irene Salazar                           Femenino Finanzas   19/08/2025         3542.98
+000886Zeferino Sisneros                       MasculinoSistemas   12/08/2019         3466.78
+000887Dolores Jurado                          Femenino Sistemas   13/07/2025         1012.21
+000888Oswaldo Muro                            MasculinoSistemas   15/01/2022         3446.32
+000889Olivia Carrillo                         Femenino Sistemas   03/05/2018         6245.41
+000890Nadia Ochoa                             Femenino Finanzas   22/01/2023         5454.07
+000891Yolanda Rodríquez                       Femenino Sistemas   19/01/2017         5306.20
+000892Elvia Munguía                           Femenino Ventas     29/04/2018         6189.86
+000893Norma Morales                           Femenino Ventas     04/04/2017         4104.31
+000894Soledad Arreola                         Femenino Sistemas   15/10/2019         1178.33
+000895Clemente Blanco                         MasculinoFinanzas   09/11/2019         4388.94
+000896Asunción Nazario                        Femenino Operaciones28/12/2022         4710.16
+000897Víctor Robledo                          MasculinoFinanzas   20/06/2025         2738.96
+000898Cecilia Madrigal                        Femenino Finanzas   04/05/2019         6789.93
+000899Elias Quiñones                          MasculinoFinanzas   13/10/2022         6166.70
+000900Dulce María Salazar                     Femenino Finanzas   20/09/2021          939.67
+000901María del Carmen Treviño                Femenino Operaciones01/09/2021         6384.95
+000902Miguel Ángel Rivera                     MasculinoVentas     10/04/2022         5687.87
+000903Ramiro Quiñones                         MasculinoFinanzas   08/03/2021         6668.86
+000904Ángel Santana                           MasculinoOperaciones19/03/2019         2520.92
+000905Magdalena Perales                       Femenino Finanzas   08/09/2023         4056.34
+000906Ariadna Vela                            Femenino Sistemas   04/01/2025         1028.27
+000907Eloisa Toro                             Femenino Finanzas   16/11/2020         4523.99
+000908Homero Sarabia                          MasculinoFinanzas   19/10/2025          927.85
+000909Flavio García                           MasculinoOperaciones14/09/2022         2297.32
+000910Gabriela Bermúdez                       Femenino Operaciones17/07/2021         3946.49
+000911Julio César Amador                      MasculinoOperaciones19/03/2022         6283.55
+000912Alfredo Galindo                         MasculinoVentas     18/07/2017         5143.34
+000913Mateo Hernandes                         MasculinoFinanzas   21/10/2025         2631.13
+000914Abelardo Naranjo                        MasculinoFinanzas   09/03/2023         4675.07
+000915Citlali Barreto                         Femenino Finanzas   07/04/2017         6854.06
+000916Minerva Jasso                           Femenino Sistemas   19/11/2020         5697.25
+000917Celia Merino                            Femenino Finanzas   20/07/2019         6803.17
+000918Hernán Castellanos                      MasculinoOperaciones19/03/2021         1313.55
+000919Francisco Javier Salgado                MasculinoFinanzas   22/06/2025         5798.42
+000920Sonia Vásquez                           Femenino Operaciones28/04/2025         2409.25
+000921Andrés Fernández                        MasculinoFinanzas   26/10/2020         4794.93
+000922Julio César Almanza                     MasculinoFinanzas   27/08/2025         5593.74
+000923Andrea Fonseca                          Femenino Sistemas   16/05/2022         2835.34
+000924Manuel Jiménez                          MasculinoFinanzas   05/08/2021         1622.55
+000925Sara Negrón                             Femenino Sistemas   19/11/2019         2771.12
+000926Asunción Meza                           Femenino Ventas     06/12/2020         1691.21
+000927Lucía Hinojosa                          Femenino Ventas     07/11/2021         6835.88
+000928Silvano de León                         MasculinoFinanzas   04/06/2020         6012.28
+000929Esperanza Flores                        Femenino Operaciones11/07/2019         5783.85
+000930Francisco Javier Ocampo                 MasculinoSistemas   04/04/2019         1289.66
+000931Jorge Vela                              MasculinoOperaciones05/05/2018         5745.19
+000932Frida Ballesteros                       Femenino Operaciones01/01/2025         6066.38
+000933Delia Meléndez                          Femenino Sistemas   11/07/2020         4846.02
+000934Úrsula Terán                            Femenino Sistemas   21/12/2018         6529.62
+000935Vanesa Mares                            Femenino Operaciones07/01/2021         3100.70
+000936Wendolin Saldivar                       Femenino Ventas     31/05/2018         5629.29
+000937Liliana Guerrero                        Femenino Sistemas   12/12/2020         6697.03
+000938Delia Terrazas                          Femenino Ventas     12/04/2022         2725.56
+000939Jorge Vallejo                           MasculinoFinanzas   20/04/2019         6285.97
+000940Celia Bustos                            Femenino Sistemas   06/07/2018         3871.98
+000941Caridad Treviño                         Femenino Ventas     20/10/2020         3885.10
+000942Héctor Garica                           MasculinoOperaciones25/04/2018         2225.50
+000943Aida Zavala                             Femenino Operaciones12/06/2024         4177.16
+000944Reina Mondragón                         Femenino Ventas     29/11/2021         4196.08
+000945Porfirio Contreras                      MasculinoFinanzas   20/03/2017          807.10
+000946Delia Pérez                             Femenino Finanzas   11/09/2022         6783.72
+000947Héctor Vigil                            MasculinoOperaciones08/01/2018         4924.84
+000948Olga Díaz                               Femenino Finanzas   05/04/2021         6369.01
+000949Marcos Hurtado                          MasculinoSistemas   13/06/2020         3987.95
+000950Mateo Zedillo                           MasculinoOperaciones26/09/2024         2321.92
+000951Elena Marrero                           Femenino Finanzas   12/02/2017         1171.87
+000952Helena Benítez                          Femenino Ventas     22/04/2023         4296.36
+000953Porfirio Durán                          MasculinoVentas     02/04/2021         6142.33
+000954Evelio Tirado                           MasculinoFinanzas   15/04/2017         5685.12
+000955Mariano Alejandro                       MasculinoFinanzas   29/09/2021          806.29
+000956Claudio Villalobos                      MasculinoSistemas   18/07/2018         2969.53
+000957Eloy Madera                             MasculinoFinanzas   14/10/2017         4400.15
+000958Gregorio Solorzano                      MasculinoSistemas   26/05/2017         3069.19
+000959Georgina de la Torre                    Femenino Ventas     15/08/2018         2382.66
+000960Elsa Gastélum                           Femenino Sistemas   23/06/2019         5321.59
+000961María José Rosado                       Femenino Finanzas   19/01/2024         3320.72
+000962Bianca Lemus                            Femenino Finanzas   07/09/2024         3938.37
+000963Carolina Rosas                          Femenino Sistemas   03/08/2020         2218.58
+000964Irene Montenegro                        Femenino Finanzas   31/03/2024         4110.69
+000965Alfonso Alonso                          MasculinoOperaciones07/10/2019         2826.76
+000966Alicia Tello                            Femenino Finanzas   05/03/2019         3422.83
+000967Luisa Leal                              Femenino Finanzas   24/08/2025         4153.86
+000968Gilberto Orosco                         MasculinoSistemas   05/06/2023         5310.99
+000969Judith Valencia                         Femenino Ventas     02/05/2020         6336.56
+000970Amalia Cazares                          Femenino Operaciones22/08/2020         2869.94
+000971Guillermina Negrete                     Femenino Finanzas   23/09/2024         2998.07
+000972Dulce Esparza                           Femenino Ventas     31/03/2022         2361.49
+000973Amanda Muñiz                            Femenino Operaciones14/01/2018         1643.62
+000974Amalia Durán                            Femenino Ventas     14/07/2025         5957.84
+000975Berta Arteaga                           Femenino Ventas     20/12/2021         4834.45
+000976Pablo Romo                              MasculinoVentas     27/09/2020         6541.29
+000977Mayte Sáenz                             Femenino Operaciones29/06/2019         5449.89
+000978Renato Muñoz                            MasculinoVentas     09/08/2022         4536.67
+000979Óliver Aponte                           MasculinoSistemas   15/04/2021         2158.30
+000980Rodolfo Monroy                          MasculinoSistemas   18/04/2021         5365.17
+000981Gilberto Garrido                        MasculinoVentas     21/07/2024         3047.67
+000982Mario Barreto                           MasculinoVentas     24/12/2021         6947.43
+000983Nadia Almonte                           Femenino Finanzas   13/09/2020         1403.64
+000984Marco Antonio Ojeda                     MasculinoFinanzas   30/07/2023         2793.16
+000985Estela Guajardo                         Femenino Operaciones04/11/2017         4407.71
+000986Antonia Márquez                         Femenino Operaciones18/10/2017          978.26
+000987Teresa Cavazos                          Femenino Finanzas   20/10/2019         2267.66
+000988Arcelia Macías                          Femenino Finanzas   25/08/2025         4306.26
+000989Elena González                          Femenino Sistemas   16/05/2017         5417.72
+000990María Teresa Durán                      Femenino Finanzas   05/07/2018         4791.97
+000991Mariana Castellanos                     Femenino Sistemas   05/05/2020         3211.17
+000992Juan Carlos Alfaro                      MasculinoOperaciones10/09/2021         4265.02
+000993María Luisa Rojo                        Femenino Ventas     29/04/2017         1354.93
+000994Luis Manuel Arguello                    MasculinoSistemas   24/09/2017         2860.47
+000995Ariadna Miramontes                      Femenino Sistemas   04/12/2016         1823.70
+000996Delia Matías                            Femenino Sistemas   26/01/2025         3960.84
+000997Mauricio Jaramillo                      MasculinoSistemas   30/03/2018         6998.11
+000998María Cristina Guerrero                 Femenino Finanzas   23/03/2017         5082.32
+000999Abril Zamora                            Femenino Finanzas   26/02/2019         5646.55
+001000Isabel Camarillo                        Femenino Sistemas   14/11/2023         2324.09

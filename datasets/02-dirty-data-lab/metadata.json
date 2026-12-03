@@ -1,0 +1,52 @@
+{
+  "id": "dirty-data-lab",
+  "title": "Dirty Data Lab",
+  "description": "The same orders blueprint and seed in two outputs: clean (noise and error scenarios off) and dirty (realistic per-cell noise, duplicates, malformed and blank rows).",
+  "category": "domain-case",
+  "audience": [
+    "data-science",
+    "teachers",
+    "qa"
+  ],
+  "difficulty": "intermediate",
+  "tags": [
+    "csv",
+    "xlsx",
+    "data-cleaning",
+    "dirty-data",
+    "duplicates",
+    "teaching"
+  ],
+  "formats": [
+    "csv",
+    "xlsx"
+  ],
+  "tables": [
+    "orders"
+  ],
+  "rows_per_table": {
+    "orders": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "en_US",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": true,
+  "dirty_data_details": "blank rows 1.0%; duplicates 3.0%; malformed 2.0%; noise on customer (extra_whitespace, mixed_casing 3.0%); noise on email (invalid_format 2.0%); noise on notes (nulls 30.0%); noise on order_date (mixed_formats 2.0%); noise on phone (nulls 5.0%); noise on quantity (out_of_range 1.0%); xlsx blank rows 1.0%; xlsx duplicates 3.0%",
+  "notes": "clean/ and dirty/ hold one blueprint per format each; the dirty blueprints differ from the clean ones only in the noise and error-scenario settings.",
+  "sha256": {
+    "clean/dirty-data-lab-clean.csv": "e329710e58f24c73a4aaae9923e94300c4469936935b5553fd36bc2c55cd976f",
+    "clean/dirty-data-lab-clean.csv.iximx": "eac3150033f892e2cdca1d9416afaa6849d5dd9427a248379e0bbb4b54de032a",
+    "clean/dirty-data-lab-clean.xlsx": "7eb2e9d634cbc3a36e9c5cc0a64ab8a8ead4aa768be6e98f59d36328f7bd5551",
+    "clean/dirty-data-lab-clean.xlsx.iximx": "8359e175838d687925324570ea61eb78857878b44a997b47aa8b462847e00408",
+    "dirty/dirty-data-lab-dirty.csv": "3297f431d268e1d5ca20cf84772ada9e1e66c992641fcdee3aaa046025cda9b4",
+    "dirty/dirty-data-lab-dirty.csv.iximx": "fe636d0e2475c6fd2c0ec172e0d94c2ee61a13a1cbc9e50f972d79ceef904651",
+    "dirty/dirty-data-lab-dirty.xlsx": "59f30144efa013b954ba67cefc526c76c34db4211508231f879587edaa2a4d83",
+    "dirty/dirty-data-lab-dirty.xlsx.iximx": "8021b28d27de10528c55d0de1876170c9578654297d73c61a684d67a308b3b66"
+  }
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these datasets, please cite them as below."
+type: dataset
+title: "Ixim Datasets"
+version: 0.1.0
+abstract: >-
+  Fictional, reproducible datasets generated with Ixim Studio, each shipped with the Ixim Blueprint (.iximx)
+  that produced it. Preview release; datasets will be regenerated with the public release of Ixim Studio.
+authors:
+  - family-names: Barrios
+    given-names: Wilfredo
+    affiliation: "Coding5s (Guatemala)"
+license: CC-BY-4.0
+repository-code: "https://github.com/WilfredoBarrios/ixim-datasets"
+url: "https://software.coding5s.com/ixim"
+keywords:
+  - synthetic data
+  - test data
+  - datasets
+  - data generator
+  - dirty data
+  - sql
+  - csv
+  - iximx

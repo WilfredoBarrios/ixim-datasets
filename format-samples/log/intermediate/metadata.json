@@ -1,0 +1,40 @@
+{
+  "id": "format-sample-log-intermediate",
+  "title": "Web server with requests",
+  "description": "Testing a monitoring dashboard needs requests with a believable method, path and status code. Random logs mix a DELETE on an image or a 204 response with a body.",
+  "category": "format-sample",
+  "audience": [
+    "developers",
+    "qa"
+  ],
+  "difficulty": "intermediate",
+  "tags": [
+    "log",
+    "intermediate",
+    "format-sample"
+  ],
+  "formats": [
+    "log"
+  ],
+  "tables": [
+    "web-server-with-requests"
+  ],
+  "rows_per_table": {
+    "web-server-with-requests": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/web-server-with-requests.log": "a0cb2792002b11ece973e95aa71d82a831afd2ea2f8fa61ca985cd60d72893ce",
+    "web-server-with-requests.log.iximx": "89163071a1fe170fede022c4f830c6b5d1f08cb685df95044faf462a8a630f35"
+  }
+}

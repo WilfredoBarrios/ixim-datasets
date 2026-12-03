@@ -1,0 +1,40 @@
+{
+  "id": "format-sample-json-intermediate",
+  "title": "Orders with totals",
+  "description": "The orders API QA team needs orders whose totals match their lines to the cent. By hand, a subtotal that doesn't add up its lines or a discount that changes from line to line makes tests fail for the wrong reason. Here every total comes from its lines.",
+  "category": "format-sample",
+  "audience": [
+    "developers",
+    "qa"
+  ],
+  "difficulty": "intermediate",
+  "tags": [
+    "json",
+    "intermediate",
+    "format-sample"
+  ],
+  "formats": [
+    "json"
+  ],
+  "tables": [
+    "orders-with-totals"
+  ],
+  "rows_per_table": {
+    "orders-with-totals": 1000
+  },
+  "levels": 2,
+  "messenger_pairs": 3,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/orders-with-totals.json": "a633f9ff2a68783bd0f513a21066a8d479ad97ddee45d055af232821b12c7b42",
+    "orders-with-totals.json.iximx": "6f7d366e4a5f4a08205bd3ad4877f947413beda14e8db3ed165d87bbc07dba12"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Ixim Datasets",
+  "upload_type": "dataset",
+  "description": "Fictional, reproducible datasets generated with Ixim Studio, each shipped with the Ixim Blueprint (.iximx) that produced it. Preview release: the datasets will be regenerated with the public release of Ixim Studio on January 1, 2027.",
+  "creators": [{"name": "Barrios, Wilfredo", "affiliation": "Coding5s"}],
+  "license": "cc-by-4.0",
+  "version": "0.1.0",
+  "keywords": ["synthetic data", "test data", "datasets", "data generator", "dirty data", "sql", "csv", "iximx"]
+}

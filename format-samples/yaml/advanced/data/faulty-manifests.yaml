@@ -1,0 +1,6227 @@
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "2.23.36"
+  "responsable": "Héctor Barragán"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 16
+  "region": "us-east-1"
+  "cpu_limite_m": 131
+  "memoria_mb": 196
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 60
+    "reintentos": 4
+  "dependencias":
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "2.3.2"
+  "responsable": "Daniel Briones"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 20
+  "region": "sa-east-1"
+  "cpu_limite_m": 420
+  "memoria_mb": 336
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 31
+    "reintentos": 3
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "4.5.2"
+  "responsable": "Hernán Reséndez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 25
+  "region": "us-east-1"
+  "cpu_limite_m": 139
+  "memoria_mb": 250
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 42
+    "reintentos": 3
+  "dependencias":
+  - "postgres"
+  - "postgres"
+  "equipo": "plataforma"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "1.8.1"
+  "responsable": "Pablo Valverde"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 15
+  "region": "us-east-1"
+  "cpu_limite_m": 400
+  "memoria_mb": 1016
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 47
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "4.88.13"
+  "responsable": "Alma Mojica"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 38
+  "region": "sa-east-1"
+  "cpu_limite_m": 315
+  "memoria_mb": 1651
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 10
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  - "kafka"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": "8001"
+  "activo": true
+  "version": "1.3.1"
+  "responsable": "Esteban Garrido"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-west-2"
+  "cpu_limite_m": 484
+  "memoria_mb": 402
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 53
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  "equipo": "identidad"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "4.38.3"
+  "responsable": "Héctor Barrera"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 681
+  "memoria_mb": 944
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 21
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "2.8.66"
+  "responsable": "Abigail Cruz"
+  "replicas": 6
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 15
+  "region": "sa-east-1"
+  "cpu_limite_m": 1044
+  "memoria_mb": 2049
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 39
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "1.5.71"
+  "responsable": "Jaime Godínez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 57
+  "region": "us-west-2"
+  "cpu_limite_m": 250
+  "memoria_mb": 160
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 29
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  - "redis"
+  - "postgres"
+  "equipo": "plataforma"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "3.42.52"
+  "responsable": "Elisa Acosta"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 19
+  "region": "us-east-1"
+  "cpu_limite_m": 1206
+  "memoria_mb": 3455
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 50
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "1.27.54"
+  "responsable": "Abril Armendáriz"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 707
+  "memoria_mb": 573
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 59
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "2.03.1"
+  "responsable": "Antonia Cortez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 31
+  "region": "sa-east-1"
+  "cpu_limite_m": 328
+  "memoria_mb": 1655
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 52
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "1.4.2"
+  "responsable": "Enrique de la Garza"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 29
+  "region": "us-west-2"
+  "cpu_limite_m": 452
+  "memoria_mb": 1625
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 48
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "4.57.12"
+  "responsable": "Noelia Bernal"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 51
+  "region": "us-east-1"
+  "cpu_limite_m": 1483
+  "memoria_mb": 4061
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 40
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  - "postgres"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "4.7.05"
+  "responsable": "Victoria Navarrete"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 10
+  "region": "us-east-1"
+  "cpu_limite_m": 267
+  "memoria_mb": 258
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 46
+    "reintentos": 5
+  "dependencias":
+  - "postgres"
+  "equipo": "identidad"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "4.70.63"
+  "responsable": "Alfonso Prieto"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 18
+  "region": "sa-east-1"
+  "cpu_limite_m": 489
+  "memoria_mb": 540
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 49
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  - "postgres"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "3.42.94"
+  "responsable": "Yolanda Vanegas"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 24
+  "region": "us-east-1"
+  "cpu_limite_m": 1246
+  "memoria_mb": 1950
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 13
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "1.15.8"
+  "responsable": "Timoteo Cortés"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 12
+  "region": "us-west-2"
+  "cpu_limite_m": 532
+  "memoria_mb": 699
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 17
+    "reintentos": 5
+  "dependencias":
+  - "s3"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "3.9.21"
+  "responsable": "Dulce María Gurule"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 55
+  "region": "us-east-1"
+  "cpu_limite_m": 136
+  "memoria_mb": 213
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 48
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "2.17.49"
+  "responsable": "Ernesto Rivero"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 17
+  "region": "sa-east-1"
+  "cpu_limite_m": 739
+  "memoria_mb": 1451
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 15
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  - "kafka"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "1.6.97"
+  "responsable": "Ruby Chávez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 25
+  "region": "us-east-1"
+  "cpu_limite_m": 711
+  "memoria_mb": 2753
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 50
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  - "postgres"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "3.7.22"
+  "responsable": "Blanca Cedillo"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 49
+  "region": "us-east-1"
+  "cpu_limite_m": 586
+  "memoria_mb": 1370
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 40
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "1.6.86"
+  "responsable": "Andrés Aponte"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 15
+  "region": "sa-east-1"
+  "cpu_limite_m": 453
+  "memoria_mb": 348
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 12
+    "reintentos": 5
+  "dependencias":
+  - "postgres"
+  - "postgres"
+  - "kafka"
+  "equipo": "identidad"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "3.9.71"
+  "responsable": "Rolando Alemán"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 13
+  "region": "us-east-1"
+  "cpu_limite_m": 649
+  "memoria_mb": 1574
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 26
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "3.8.67"
+  "responsable": "Celia Niño"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 21
+  "region": "sa-east-1"
+  "cpu_limite_m": 164
+  "memoria_mb": 144
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 11
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  - "kafka"
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "4.02.08"
+  "responsable": "Ángela Torres"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 59
+  "region": "us-west-2"
+  "cpu_limite_m": 657
+  "memoria_mb": 1437
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 45
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  - "postgres"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "4.08.0"
+  "responsable": "Elisa Pacheco"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 13
+  "region": "us-west-2"
+  "cpu_limite_m": 356
+  "memoria_mb": 469
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 38
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  - "postgres"
+  "equipo": "identidad"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "1.11.74"
+  "responsable": "Isaac Cotto"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 59
+  "region": "us-east-1"
+  "cpu_limite_m": 331
+  "memoria_mb": 270
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 41
+    "reintentos": 1
+  "dependencias":
+  - "redis"
+  - "postgres"
+  "equipo": "identidad"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "3.3.91"
+  "responsable": "Jacobo de la Fuente"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-east-1"
+  "cpu_limite_m": 613
+  "memoria_mb": 1942
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 27
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "1.2.50"
+  "responsable": "Aldonza Aguayo"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 10
+  "region": "us-west-2"
+  "cpu_limite_m": 640
+  "memoria_mb": 737
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 13
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  - "s3"
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "4.23.7"
+  "responsable": "Wilfrido Juárez"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-east-1"
+  "cpu_limite_m": 272
+  "memoria_mb": 1728
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 40
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "2.15.8"
+  "responsable": "Andrea Correa"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 9
+  "region": "sa-east-1"
+  "cpu_limite_m": 626
+  "memoria_mb": 3471
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 14
+    "reintentos": 5
+  "dependencias":
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "4.24.88"
+  "responsable": "Darío Cortés"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 23
+  "region": "sa-east-1"
+  "cpu_limite_m": 227
+  "memoria_mb": 219
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 27
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "3.00.39"
+  "responsable": "Indira Villareal"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 39
+  "region": "sa-east-1"
+  "cpu_limite_m": 125
+  "memoria_mb": 129
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 26
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  - "s3"
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "1.8.1"
+  "responsable": "Karla Lozano"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 11
+  "region": "us-east-1"
+  "cpu_limite_m": 1370
+  "memoria_mb": 3110
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 59
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "3.58.71"
+  "responsable": "Asunción Tórrez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 34
+  "region": "us-west-2"
+  "cpu_limite_m": 821
+  "memoria_mb": 604
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 26
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "1.2.75"
+  "responsable": "Uriel Solorio"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 25
+  "region": "us-west-2"
+  "cpu_limite_m": 958
+  "memoria_mb": 928
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 46
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "1.04.78"
+  "responsable": "Arcelia Rolón"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-west-2"
+  "cpu_limite_m": 298
+  "memoria_mb": 314
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 17
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "1.5.51"
+  "responsable": "Dolores Echeverría"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 52
+  "region": "sa-east-1"
+  "cpu_limite_m": 1398
+  "memoria_mb": 3705
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 35
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "1.46.5"
+  "responsable": "Manuel Reyes"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "us-east-1"
+  "cpu_limite_m": 220
+  "memoria_mb": 246
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 36
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "1.6.9"
+  "responsable": "Rufino Urbina"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 21
+  "region": "sa-east-1"
+  "cpu_limite_m": 361
+  "memoria_mb": 470
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 43
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "3.9.0"
+  "responsable": "Yeni Escobedo"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 30
+  "region": "us-east-1"
+  "cpu_limite_m": 978
+  "memoria_mb": 3495
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 34
+    "reintentos": 5
+  "dependencias":
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "1.18.6"
+  "responsable": "Aurora de Jesús"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 12
+  "region": "us-west-2"
+  "cpu_limite_m": 1383
+  "memoria_mb": 1985
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 42
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "1.1.3"
+  "responsable": "Yuridia Ruiz"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 53
+  "region": "sa-east-1"
+  "cpu_limite_m": 661
+  "memoria_mb": 860
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 52
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "2.78.3"
+  "responsable": "Pedro Robles"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 20
+  "region": "us-east-1"
+  "cpu_limite_m": 548
+  "memoria_mb": 634
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 50
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": false
+  "version": "4.6.9"
+  "responsable": "Lourdes Cardona"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 16
+  "region": "us-west-2"
+  "cpu_limite_m": 497
+  "memoria_mb": 1616
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 29
+    "reintentos": 3
+  "dependencias":
+  - "postgres"
+  - "redis"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "3.1.0"
+  "responsable": "Citlali Téllez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 20
+  "region": "us-west-2"
+  "cpu_limite_m": 171
+  "memoria_mb": 187
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 26
+    "reintentos": 3
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  "equipo": "plataforma"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "4.45.8"
+  "responsable": "Claudia Estrada"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 11
+  "region": "us-east-1"
+  "cpu_limite_m": 543
+  "memoria_mb": 656
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 10
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  - "kafka"
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "3.84.77"
+  "responsable": "Marcos González"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 631
+  "memoria_mb": 1656
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 36
+    "reintentos": 3
+  "dependencias":
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "4.59.7"
+  "responsable": "Pamela Rael"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-west-2"
+  "cpu_limite_m": 499
+  "memoria_mb": 291
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 42
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  - "kafka"
+  - "redis"
+  "equipo": "identidad"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "4.3.5"
+  "responsable": "Abril Farías"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 26
+  "region": "us-east-1"
+  "cpu_limite_m": 193
+  "memoria_mb": 148
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 38
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  - "postgres"
+  "equipo": "plataforma"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "1.2.78"
+  "responsable": "Yolanda Menchaca"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 38
+  "region": "us-west-2"
+  "cpu_limite_m": 409
+  "memoria_mb": 1930
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 27
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "2.7.84"
+  "responsable": "Sergio Sandoval"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 58
+  "region": "us-east-1"
+  "cpu_limite_m": 441
+  "memoria_mb": 317
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 27
+    "reintentos": 3
+  "dependencias":
+  - "kafka"
+  - "kafka"
+  - "postgres"
+  "equipo": "identidad"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "3.56.8"
+  "responsable": "Dulce Casárez"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 11
+  "region": "us-east-1"
+  "cpu_limite_m": 988
+  "memoria_mb": 1018
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 56
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "4.5.36"
+  "responsable": "Elvia Posada"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 59
+  "region": "us-east-1"
+  "cpu_limite_m": 529
+  "memoria_mb": 722
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 37
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  - "postgres"
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "1.4.5"
+  "responsable": "Rodrigo Ballesteros"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 54
+  "region": "sa-east-1"
+  "cpu_limite_m": 327
+  "memoria_mb": 275
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 25
+    "reintentos": 1
+  "dependencias":
+  - "postgres"
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "1.4.9"
+  "responsable": "Francisco Javier Peña"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 12
+  "region": "sa-east-1"
+  "cpu_limite_m": 841
+  "memoria_mb": 739
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 22
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "3.1.26"
+  "responsable": "Pascual Rivera"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "us-west-2"
+  "cpu_limite_m": 539
+  "memoria_mb": 617
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 57
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "3.90.92"
+  "responsable": "Benito Cepeda"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-west-2"
+  "cpu_limite_m": 474
+  "memoria_mb": 834
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 38
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  - "postgres"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "4.54.25"
+  "responsable": "Samuel Lugo"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 13
+  "region": "sa-east-1"
+  "cpu_limite_m": 448
+  "memoria_mb": 1640
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 30
+    "reintentos": 4
+  "dependencias":
+  - "redis"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "3.2.96"
+  "responsable": "Emilia Quezada"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 18
+  "region": "us-west-2"
+  "cpu_limite_m": 127
+  "memoria_mb": 187
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 57
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  - "s3"
+  - "kafka"
+  "equipo": "plataforma"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "3.54.49"
+  "responsable": "Luis Manuel Uribe"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "sa-east-1"
+  "cpu_limite_m": 250
+  "memoria_mb": 1273
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 33
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "4.4.3"
+  "responsable": "Esperanza Santacruz"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 59
+  "region": "us-west-2"
+  "cpu_limite_m": 207
+  "memoria_mb": 165
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 49
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "1.63.1"
+  "responsable": "Isabela Moreno"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "us-west-2"
+  "cpu_limite_m": 319
+  "memoria_mb": 259
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 57
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  - "postgres"
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "4.1.8"
+  "responsable": "Gregorio Galarza"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 19
+  "region": "sa-east-1"
+  "cpu_limite_m": 617
+  "memoria_mb": 806
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 27
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "2.26.04"
+  "responsable": "Micaela Hernandes"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 52
+  "region": "us-west-2"
+  "cpu_limite_m": 815
+  "memoria_mb": 1784
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 59
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "4.03.23"
+  "responsable": "Celia Acevedo"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 18
+  "region": "us-east-1"
+  "cpu_limite_m": 588
+  "memoria_mb": 882
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 27
+    "reintentos": 3
+  "dependencias":
+  - "postgres"
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "1.7.9"
+  "responsable": "María Eugenia Miramontes"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 31
+  "region": "us-east-1"
+  "cpu_limite_m": 305
+  "memoria_mb": 601
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 58
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "3.3.5"
+  "responsable": "Josefina Ozuna"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 11
+  "region": "us-east-1"
+  "cpu_limite_m": 562
+  "memoria_mb": 3639
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 10
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "4.42.7"
+  "responsable": "Óscar Naranjo"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 8
+  "region": "us-west-2"
+  "cpu_limite_m": 277
+  "memoria_mb": 368
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 56
+    "reintentos": 5
+  "dependencias":
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": false
+  "version": "2.07.54"
+  "responsable": "María Teresa Pineda"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 29
+  "region": "us-east-1"
+  "cpu_limite_m": 353
+  "memoria_mb": 1968
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 36
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "2.64.96"
+  "responsable": "Zeferino Serrato"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 16
+  "region": "us-west-2"
+  "cpu_limite_m": 1402
+  "memoria_mb": 2689
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 49
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "3.4.08"
+  "responsable": "Elias Valenzuela"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 22
+  "region": "us-west-2"
+  "cpu_limite_m": 278
+  "memoria_mb": 1713
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 10
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  - "kafka"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "2.57.0"
+  "responsable": "Wilfrido Cabrera"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 46
+  "region": "us-east-1"
+  "cpu_limite_m": 364
+  "memoria_mb": 417
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 32
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "4.03.93"
+  "responsable": "Ofelia Ybarra"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 19
+  "region": "us-east-1"
+  "cpu_limite_m": 1354
+  "memoria_mb": 2171
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 46
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  - "redis"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "4.8.55"
+  "responsable": "Gustavo Reyes"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 45
+  "region": "us-west-2"
+  "cpu_limite_m": 404
+  "memoria_mb": 467
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 37
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  "equipo": "identidad"
+- [broken
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "1.6.2"
+  "responsable": "Jacobo Tafoya"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 26
+  "region": "us-east-1"
+  "cpu_limite_m": 415
+  "memoria_mb": 489
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 33
+    "reintentos": 5
+  "dependencias":
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "3.4.57"
+  "responsable": "Ignacio Robledo"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-west-2"
+  "cpu_limite_m": 328
+  "memoria_mb": 358
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 36
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "responsable": "Julio de León"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 17
+  "region": "sa-east-1"
+  "cpu_limite_m": 287
+  "memoria_mb": 320
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 35
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  - "redis"
+  - "kafka"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": "8005"
+  "activo": true
+  "version": "3.88.4"
+  "responsable": "Samuel Benavides"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "sa-east-1"
+  "cpu_limite_m": 977
+  "memoria_mb": 2950
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 13
+    "reintentos": 1
+  "dependencias":
+  - "redis"
+  "equipo": "comercio"
+  "unexpected_field": 0
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "1.08.6"
+  "responsable": "Fabiola Guevara"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 25
+  "region": "sa-east-1"
+  "cpu_limite_m": 798
+  "memoria_mb": 569
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 37
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "4.6.90"
+  "responsable": "Marco Antonio Valadez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 33
+  "region": "us-west-2"
+  "cpu_limite_m": 476
+  "memoria_mb": 467
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 11
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  - "s3"
+  - "postgres"
+  "equipo": "identidad"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": false
+  "version": "3.2.68"
+  "responsable": "Eric Gurule"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 28
+  "region": "us-west-2"
+  "cpu_limite_m": 601
+  "memoria_mb": 1206
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 37
+    "reintentos": 5
+  "dependencias":
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "1.3.83"
+  "responsable": "Eduardo Feliciano"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 46
+  "region": "us-east-1"
+  "cpu_limite_m": 1186
+  "memoria_mb": 2727
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 58
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "2.32.62"
+  "responsable": "Uriel Fonseca"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 52
+  "region": "us-west-2"
+  "cpu_limite_m": 252
+  "memoria_mb": 479
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 22
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "3.8.60"
+  "responsable": "Miriam Reséndez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 47
+  "region": "us-west-2"
+  "cpu_limite_m": 837
+  "memoria_mb": 2589
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 19
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  - "kafka"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "3.0.97"
+  "responsable": "Pamela Almanza"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 50
+  "region": "us-west-2"
+  "cpu_limite_m": 800
+  "memoria_mb": 665
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 24
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "2.17.0"
+  "responsable": "María Baca"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 12
+  "region": "sa-east-1"
+  "cpu_limite_m": 1058
+  "memoria_mb": 2711
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 19
+    "reintentos": 1
+  "dependencias":
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "2.38.2"
+  "responsable": "Cornelio Velasco"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "sa-east-1"
+  "cpu_limite_m": 776
+  "memoria_mb": 861
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 49
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "4.77.2"
+  "responsable": "Estefanía Gaona"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 26
+  "region": "us-east-1"
+  "cpu_limite_m": 864
+  "memoria_mb": 794
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 56
+    "reintentos": 5
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "1.15.95"
+  "responsable": "Antonia Montemayor"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 53
+  "region": "sa-east-1"
+  "cpu_limite_m": 148
+  "memoria_mb": 249
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 59
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "2.0.6"
+  "responsable": "Luis Manuel Aguayo"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 29
+  "region": "us-east-1"
+  "cpu_limite_m": 217
+  "memoria_mb": 144
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 54
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  - "kafka"
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "3.59.66"
+  "responsable": "Roberto Carrera"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 27
+  "region": "us-west-2"
+  "cpu_limite_m": 345
+  "memoria_mb": 670
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 49
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  - "s3"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "2.4.7"
+  "responsable": "Esmeralda Reynoso"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 25
+  "region": "us-east-1"
+  "cpu_limite_m": 616
+  "memoria_mb": 990
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 38
+    "reintentos": 3
+  "dependencias":
+  - "postgres"
+  - "s3"
+  "equipo": "pagos"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "1.53.52"
+  "responsable": "Linda Castillo"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 31
+  "region": "us-east-1"
+  "cpu_limite_m": 652
+  "memoria_mb": 582
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 34
+    "reintentos": 1
+  "dependencias":
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "2.1.0"
+  "responsable": "Rafaél Prieto"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 20
+  "region": "sa-east-1"
+  "cpu_limite_m": 947
+  "memoria_mb": 751
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 45
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  - "redis"
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "1.8.29"
+  "responsable": "María del Carmen Negrete"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 16
+  "region": "us-east-1"
+  "cpu_limite_m": 1192
+  "memoria_mb": 3632
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 45
+    "reintentos": 1
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "4.76.9"
+  "responsable": "Claudia Solorio"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 15
+  "region": "us-east-1"
+  "cpu_limite_m": 567
+  "memoria_mb": 533
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 54
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "3.9.6"
+  "responsable": "Antonio Mateo"
+  "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 10
+  "region": "us-west-2"
+  "cpu_limite_m": 532
+  "memoria_mb": 661
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 48
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "1.13.34"
+  "responsable": "Georgina Soria"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 43
+  "region": "sa-east-1"
+  "cpu_limite_m": 726
+  "memoria_mb": 1114
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 25
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "4.03.93"
+  "responsable": "Ofelia Ybarra"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 19
+  "region": "us-east-1"
+  "cpu_limite_m": 1354
+  "memoria_mb": 2171
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 46
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  - "redis"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "2.55.5"
+  "responsable": "David Collazo"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 40
+  "region": "sa-east-1"
+  "cpu_limite_m": 881
+  "memoria_mb": 991
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 33
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  - "s3"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "1.79.94"
+  "responsable": "Cornelio Lerma"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 37
+  "region": "us-west-2"
+  "cpu_limite_m": 700
+  "memoria_mb": 868
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 20
+    "reintentos": 3
+  "dependencias":
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "1.98.3"
+  "responsable": "Juana Alonzo"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 22
+  "region": "us-west-2"
+  "cpu_limite_m": 488
+  "memoria_mb": 480
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 45
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  - "redis"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "3.76.4"
+  "responsable": "Mateo Osorio"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 23
+  "region": "us-west-2"
+  "cpu_limite_m": 722
+  "memoria_mb": 2731
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 25
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  - "s3"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "4.03.91"
+  "responsable": "María Elena Valdivia"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 47
+  "region": "us-east-1"
+  "cpu_limite_m": 1368
+  "memoria_mb": 3652
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 13
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  - "redis"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "2.20.22"
+  "responsable": "Emilio Santana"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 10
+  "region": "us-west-2"
+  "cpu_limite_m": 676
+  "memoria_mb": 842
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 19
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  - "s3"
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "1.70.2"
+  "responsable": "Raquel Gaitán"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-east-1"
+  "cpu_limite_m": 639
+  "memoria_mb": 2119
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 57
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "1.88.3"
+  "responsable": "Mariano Lira"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 59
+  "region": "us-west-2"
+  "cpu_limite_m": 156
+  "memoria_mb": 256
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 19
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "1.92.5"
+  "responsable": "Jonás Chacón"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-east-1"
+  "cpu_limite_m": 741
+  "memoria_mb": 1384
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 27
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "4.9.07"
+  "responsable": "Benito Casillas"
+  "replicas": 6
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 557
+  "memoria_mb": 1643
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 45
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  - "postgres"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "2.8.64"
+  "responsable": "Natalia Pizarro"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 34
+  "region": "us-west-2"
+  "cpu_limite_m": 359
+  "memoria_mb": 324
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 54
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  - "redis"
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "4.8.2"
+  "responsable": "Ernesto Piña"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 11
+  "region": "sa-east-1"
+  "cpu_limite_m": 890
+  "memoria_mb": 544
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 23
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  - "s3"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "3.8.4"
+  "responsable": "Alejandro Corral"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 53
+  "region": "sa-east-1"
+  "cpu_limite_m": 1053
+  "memoria_mb": 1596
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 58
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "2.7.6"
+  "responsable": "Laura León"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 31
+  "region": "sa-east-1"
+  "cpu_limite_m": 334
+  "memoria_mb": 988
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 59
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  - "s3"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "3.6.1"
+  "responsable": "Vanesa Razo"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 23
+  "region": "us-east-1"
+  "cpu_limite_m": 804
+  "memoria_mb": 807
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 56
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  - "s3"
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "3.1.7"
+  "responsable": "Jerónimo Quiroz"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 16
+  "region": "sa-east-1"
+  "cpu_limite_m": 265
+  "memoria_mb": 505
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 50
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  - "kafka"
+  "equipo": "identidad"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "4.6.4"
+  "responsable": "Eloy Peres"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-east-1"
+  "cpu_limite_m": 715
+  "memoria_mb": 693
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 59
+    "reintentos": 3
+  "dependencias":
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "3.67.15"
+  "responsable": "Berta Laboy"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 40
+  "region": "us-east-1"
+  "cpu_limite_m": 1092
+  "memoria_mb": 2321
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 54
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "3.8.63"
+  "responsable": "Mariano Montero"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 25
+  "region": "us-east-1"
+  "cpu_limite_m": 195
+  "memoria_mb": 153
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 17
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  "equipo": "plataforma"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "3.39.77"
+  "responsable": "Felix Samaniego"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 43
+  "region": "us-east-1"
+  "cpu_limite_m": 351
+  "memoria_mb": 396
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 54
+    "reintentos": 4
+  "dependencias":
+  - "redis"
+  - "redis"
+  - "postgres"
+  "equipo": "identidad"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "2.60.14"
+  "responsable": "Andrés Rodríquez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 36
+  "region": "us-west-2"
+  "cpu_limite_m": 621
+  "memoria_mb": 1510
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 35
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "3.30.6"
+  "responsable": "Óliver Serrato"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 19
+  "region": "us-east-1"
+  "cpu_limite_m": 1128
+  "memoria_mb": 1947
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 37
+    "reintentos": 2
+  "dependencias":
+  - "postgres"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "1.4.8"
+  "responsable": "Mayte Frías"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 23
+  "region": "us-west-2"
+  "cpu_limite_m": 938
+  "memoria_mb": 904
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 16
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  - "s3"
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "3.0.70"
+  "responsable": "José Luis Garibay"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 26
+  "region": "sa-east-1"
+  "cpu_limite_m": 103
+  "memoria_mb": 170
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 24
+    "reintentos": 5
+  "dependencias":
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "1.4.96"
+  "responsable": "Berta Pulido"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 42
+  "region": "us-east-1"
+  "cpu_limite_m": 572
+  "memoria_mb": 2866
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 22
+    "reintentos": 4
+  "dependencias":
+  - "redis"
+  - "s3"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "1.36.2"
+  "responsable": "Caridad Serrato"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 6
+  "region": "sa-east-1"
+  "cpu_limite_m": 395
+  "memoria_mb": 334
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 18
+    "reintentos": 5
+  "dependencias":
+  - "postgres"
+  "equipo": "identidad"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "4.9.0"
+  "responsable": "Miguel Saldaña"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 49
+  "region": "us-west-2"
+  "cpu_limite_m": 275
+  "memoria_mb": 1196
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 47
+    "reintentos": 1
+  "dependencias":
+  - "redis"
+  - "kafka"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "1.8.0"
+  "responsable": "Federico Carreón"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 21
+  "region": "us-east-1"
+  "cpu_limite_m": 296
+  "memoria_mb": 361
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 49
+    "reintentos": 1
+  "dependencias":
+  - "postgres"
+  - "redis"
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "4.0.80"
+  "responsable": "Jos Covarrubias"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 14
+  "region": "sa-east-1"
+  "cpu_limite_m": 104
+  "memoria_mb": 146
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 19
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  - "postgres"
+  "equipo": "plataforma"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "3.93.5"
+  "responsable": "Óscar Beltrán"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 49
+  "region": "us-east-1"
+  "cpu_limite_m": 125
+  "memoria_mb": 214
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 24
+    "reintentos": 1
+  "dependencias":
+  - "postgres"
+  "equipo": "plataforma"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "1.49.2"
+  "responsable": "Rubén Alcántar"
+  "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-west-2"
+  "cpu_limite_m": 229
+  "memoria_mb": 138
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 54
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "3.65.11"
+  "responsable": "José Emilio Meraz"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 44
+  "region": "us-east-1"
+  "cpu_limite_m": 194
+  "memoria_mb": 130
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 28
+    "reintentos": 5
+  "dependencias":
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "2.48.20"
+  "responsable": "Jerónimo Morales"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 30
+  "region": "sa-east-1"
+  "cpu_limite_m": 617
+  "memoria_mb": 701
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 50
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": "8005"
+  "activo": false
+  "version": "3.7.43"
+  "responsable": "Octavio Alejandro"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 16
+  "region": "us-east-1"
+  "cpu_limite_m": 1324
+  "memoria_mb": 1670
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 19
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  - "postgres"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "3.45.5"
+  "responsable": "Omar Chacón"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 6
+  "region": "us-east-1"
+  "cpu_limite_m": 442
+  "memoria_mb": 324
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 41
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "1.7.22"
+  "responsable": "Karina de Jesús"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-west-2"
+  "cpu_limite_m": 1109
+  "memoria_mb": 3657
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 13
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "2.1.58"
+  "responsable": "Alberto Segura"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 490
+  "memoria_mb": 469
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 28
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  - "redis"
+  "equipo": "identidad"
+- [broken
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "1.97.98"
+  "responsable": "María Elena Sanches"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "sa-east-1"
+  "cpu_limite_m": 978
+  "memoria_mb": 3172
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 32
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "2.1.18"
+  "responsable": "José Carlos Salgado"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 44
+  "region": "us-west-2"
+  "cpu_limite_m": 413
+  "memoria_mb": 285
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 12
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "4.40.75"
+  "responsable": "Pilar Puente"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "us-west-2"
+  "cpu_limite_m": 490
+  "memoria_mb": 446
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 49
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  - "postgres"
+  - "redis"
+  "equipo": "identidad"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "2.7.11"
+  "responsable": "Laura Rico"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-west-2"
+  "cpu_limite_m": 165
+  "memoria_mb": 196
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 30
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  - "redis"
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.38.8"
+  "responsable": "Bruno Olmos"
+  "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 12
+  "region": "us-west-2"
+  "cpu_limite_m": 771
+  "memoria_mb": 1131
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 52
+    "reintentos": 5
+  "dependencias":
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "1.37.63"
+  "responsable": "Florencia de la O"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 6
+  "region": "sa-east-1"
+  "cpu_limite_m": 161
+  "memoria_mb": 245
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 25
+    "reintentos": 3
+  "dependencias":
+  - "postgres"
+  - "s3"
+  - "kafka"
+  "equipo": "plataforma"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "2.9.1"
+  "responsable": "Maximiliano Alejandro"
+  "replicas": 6
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 10
+  "region": "us-east-1"
+  "cpu_limite_m": 460
+  "memoria_mb": 323
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 45
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  - "kafka"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "3.0.6"
+  "responsable": "Lorena Baeza"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 6
+  "region": "us-east-1"
+  "cpu_limite_m": 803
+  "memoria_mb": 3086
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 23
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "4.21.0"
+  "responsable": "Marcos Vega"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-east-1"
+  "cpu_limite_m": 196
+  "memoria_mb": 249
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 42
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  "equipo": "plataforma"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "1.7.8"
+  "responsable": "Alfredo Morales"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 20
+  "region": "sa-east-1"
+  "cpu_limite_m": 625
+  "memoria_mb": 1941
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 56
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "2.98.20"
+  "responsable": "Ilse Urbina"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "us-west-2"
+  "cpu_limite_m": 391
+  "memoria_mb": 828
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 49
+    "reintentos": 3
+  "dependencias":
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "3.01.2"
+  "responsable": "Indira Villegas"
+  "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 11
+  "region": "us-east-1"
+  "cpu_limite_m": 267
+  "memoria_mb": 289
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 37
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  - "redis"
+  - "kafka"
+  "equipo": "identidad"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "1.31.5"
+  "responsable": "Pablo Villaseñor"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 15
+  "region": "us-west-2"
+  "cpu_limite_m": 409
+  "memoria_mb": 276
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 17
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  - "redis"
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "1.97.53"
+  "responsable": "Hernán Ávalos"
+  "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 14
+  "region": "us-west-2"
+  "cpu_limite_m": 721
+  "memoria_mb": 897
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 60
+    "reintentos": 3
+  "dependencias":
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "3.24.3"
+  "responsable": "Caridad Hernández"
+  "replicas": 6
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 6
+  "region": "us-west-2"
+  "cpu_limite_m": 512
+  "memoria_mb": 636
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 46
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  - "redis"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "3.20.6"
+  "responsable": "Pamela Delgado"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 17
+  "region": "us-west-2"
+  "cpu_limite_m": 654
+  "memoria_mb": 1065
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 43
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  - "kafka"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "3.1.2"
+  "responsable": "Cristal Portillo"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 30
+  "region": "us-east-1"
+  "cpu_limite_m": 410
+  "memoria_mb": 1272
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 17
+    "reintentos": 1
+  "dependencias":
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "3.08.33"
+  "responsable": "Perla Caraballo"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 24
+  "region": "sa-east-1"
+  "cpu_limite_m": 748
+  "memoria_mb": 1948
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 51
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "2.57.73"
+  "responsable": "Mario Sandoval"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 30
+  "region": "us-east-1"
+  "cpu_limite_m": 216
+  "memoria_mb": 177
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 54
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  - "kafka"
+  "equipo": "plataforma"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "4.71.92"
+  "responsable": "Andrea Cervantes"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 16
+  "region": "us-west-2"
+  "cpu_limite_m": 491
+  "memoria_mb": 337
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 37
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "4.8.50"
+  "responsable": "Diego Piña"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 47
+  "region": "us-east-1"
+  "cpu_limite_m": 684
+  "memoria_mb": 913
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 18
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  "equipo": "pagos"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "3.46.8"
+  "responsable": "Julia Valle"
+  "replicas": 6
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 11
+  "region": "sa-east-1"
+  "cpu_limite_m": 107
+  "memoria_mb": 148
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 46
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "4.48.8"
+  "responsable": "Rolando Magaña"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 18
+  "region": "us-west-2"
+  "cpu_limite_m": 160
+  "memoria_mb": 192
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 20
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "2.3.6"
+  "responsable": "Ivonne Gollum"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 34
+  "region": "us-east-1"
+  "cpu_limite_m": 308
+  "memoria_mb": 459
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 41
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  - "kafka"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "2.74.5"
+  "responsable": "Alejandra Pacheco"
+  "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 14
+  "region": "us-east-1"
+  "cpu_limite_m": 1125
+  "memoria_mb": 2321
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 54
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "1.92.04"
+  "responsable": "Violeta Sosa"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 29
+  "region": "us-east-1"
+  "cpu_limite_m": 225
+  "memoria_mb": 246
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 15
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  - "postgres"
+  "equipo": "plataforma"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "1.7.7"
+  "responsable": "Carmen Toledo"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 34
+  "region": "us-west-2"
+  "cpu_limite_m": 221
+  "memoria_mb": 233
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 33
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  - "redis"
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "1.10.84"
+  "responsable": "Eric Solano"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 10
+  "region": "sa-east-1"
+  "cpu_limite_m": 491
+  "memoria_mb": 514
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 32
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  - "kafka"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "1.48.1"
+  "responsable": "Alejandro Verduzco"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 33
+  "region": "sa-east-1"
+  "cpu_limite_m": 318
+  "memoria_mb": 280
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 52
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  - "kafka"
+  "equipo": "identidad"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "4.1.81"
+  "responsable": "Lilia Maestas"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "us-west-2"
+  "cpu_limite_m": 539
+  "memoria_mb": 911
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 46
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "2.9.33"
+  "responsable": "Hermelinda Méndez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 40
+  "region": "sa-east-1"
+  "cpu_limite_m": 591
+  "memoria_mb": 1972
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 14
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "3.1.41"
+  "responsable": "Timoteo del Río"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 20
+  "region": "sa-east-1"
+  "cpu_limite_m": 311
+  "memoria_mb": 452
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 32
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  - "redis"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "3.7.42"
+  "responsable": "Evelio Curiel"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 13
+  "region": "us-east-1"
+  "cpu_limite_m": 684
+  "memoria_mb": 3668
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 33
+    "reintentos": 3
+  "dependencias":
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "4.02.96"
+  "responsable": "Concepción Altamirano"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 20
+  "region": "us-west-2"
+  "cpu_limite_m": 152
+  "memoria_mb": 178
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 39
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  "equipo": "plataforma"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "2.54.01"
+  "responsable": "Graciela Casanova"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 46
+  "region": "us-west-2"
+  "cpu_limite_m": 460
+  "memoria_mb": 388
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 21
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  "equipo": "identidad"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": "8002"
+  "activo": false
+  "version": "2.61.4"
+  "responsable": "Delia Valenzuela"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 6
+  "region": "sa-east-1"
+  "cpu_limite_m": 942
+  "memoria_mb": 713
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 13
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "3.6.0"
+  "responsable": "Amanda Ozuna"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 26
+  "region": "sa-east-1"
+  "cpu_limite_m": 173
+  "memoria_mb": 246
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 57
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "3.08.9"
+  "responsable": "Alejandra Gamez"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 5
+  "region": "sa-east-1"
+  "cpu_limite_m": 576
+  "memoria_mb": 909
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 48
+    "reintentos": 4
+  "dependencias":
+  - "redis"
+  - "redis"
+  - "s3"
+  "equipo": "pagos"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "3.9.4"
+  "responsable": "Ernesto Armas"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 51
+  "region": "us-east-1"
+  "cpu_limite_m": 258
+  "memoria_mb": 307
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 55
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  - "redis"
+  "equipo": "identidad"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "1.6.4"
+  "responsable": "Rufino Elizondo"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 23
+  "region": "us-west-2"
+  "cpu_limite_m": 401
+  "memoria_mb": 471
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 49
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  - "s3"
+  - "kafka"
+  "equipo": "identidad"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "1.52.52"
+  "responsable": "Luis Valdivia"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 6
+  "region": "sa-east-1"
+  "cpu_limite_m": 420
+  "memoria_mb": 467
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 34
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  - "s3"
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "3.00.50"
+  "responsable": "Óscar Soto"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 34
+  "region": "us-east-1"
+  "cpu_limite_m": 1277
+  "memoria_mb": 3919
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 50
+    "reintentos": 5
+  "dependencias":
+  - "s3"
+  - "postgres"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": "8001"
+  "activo": true
+  "version": "3.2.1"
+  "responsable": "Hernán Amaya"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 30
+  "region": "us-west-2"
+  "cpu_limite_m": 331
+  "memoria_mb": 425
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 17
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  - "redis"
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "1.0.26"
+  "responsable": "Irene Partida"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 32
+  "region": "sa-east-1"
+  "cpu_limite_m": 295
+  "memoria_mb": 427
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 36
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  - "postgres"
+  "equipo": "identidad"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "2.43.5"
+  "responsable": "Juan Valenzuela"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 24
+  "region": "us-west-2"
+  "cpu_limite_m": 145
+  "memoria_mb": 215
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 47
+    "reintentos": 2
+  "dependencias":
+  - "postgres"
+  - "redis"
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "2.1.87"
+  "responsable": "Ruby Vázquez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 18
+  "region": "us-east-1"
+  "cpu_limite_m": 518
+  "memoria_mb": 612
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 33
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "1.5.02"
+  "responsable": "Alejandra Granados"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 59
+  "region": "us-west-2"
+  "cpu_limite_m": 392
+  "memoria_mb": 730
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 56
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "2.78.73"
+  "responsable": "Alejandra Gaitán"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 51
+  "region": "sa-east-1"
+  "cpu_limite_m": 379
+  "memoria_mb": 335
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 24
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  - "redis"
+  - "kafka"
+  "equipo": "identidad"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "3.90.1"
+  "responsable": "María Teresa Reyna"
+  "replicas": 6
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-east-1"
+  "cpu_limite_m": 987
+  "memoria_mb": 907
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 41
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "1.34.1"
+  "responsable": "Adriana Acuña"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 11
+  "region": "us-east-1"
+  "cpu_limite_m": 149
+  "memoria_mb": 248
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 49
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  "equipo": "plataforma"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "3.70.9"
+  "responsable": "Luisa de Anda"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 24
+  "region": "sa-east-1"
+  "cpu_limite_m": 935
+  "memoria_mb": 827
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 48
+    "reintentos": 2
+  "dependencias":
+  - "postgres"
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "2.8.2"
+  "responsable": "Guillermo Gamez"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-west-2"
+  "cpu_limite_m": 352
+  "memoria_mb": 1608
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 20
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "1.13.46"
+  "responsable": "María Teresa Valenzuela"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 34
+  "region": "us-east-1"
+  "cpu_limite_m": 640
+  "memoria_mb": 1665
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 59
+    "reintentos": 2
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "1.6.5"
+  "responsable": "Miguel Ibarra"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "us-east-1"
+  "cpu_limite_m": 491
+  "memoria_mb": 504
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 44
+    "reintentos": 1
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  "equipo": "identidad"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "3.90.82"
+  "responsable": "Elvia Benavídez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 18
+  "region": "us-east-1"
+  "cpu_limite_m": 212
+  "memoria_mb": 162
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 18
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  - "redis"
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "2.0.1"
+  "responsable": "Magdalena Linares"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 53
+  "region": "us-east-1"
+  "cpu_limite_m": 240
+  "memoria_mb": 154
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 60
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": "8002"
+  "activo": false
+  "version": "3.88.5"
+  "responsable": "Porfirio Meraz"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 6
+  "region": "us-east-1"
+  "cpu_limite_m": 795
+  "memoria_mb": 536
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 35
+    "reintentos": 1
+  "dependencias":
+  - "redis"
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "1.9.4"
+  "responsable": "Araceli Barrientos"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 23
+  "region": "us-west-2"
+  "cpu_limite_m": 478
+  "memoria_mb": 456
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 53
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  - "s3"
+  - "postgres"
+  "equipo": "identidad"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "2.51.8"
+  "responsable": "Margarita Ontiveros"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-west-2"
+  "cpu_limite_m": 841
+  "memoria_mb": 785
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 41
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "3.66.7"
+  "responsable": "Zacarías Meléndez"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 10
+  "region": "us-west-2"
+  "cpu_limite_m": 578
+  "memoria_mb": 943
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 37
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "3.2.79"
+  "responsable": "Violeta Núñez"
+  "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 643
+  "memoria_mb": 635
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 49
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "3.23.1"
+  "responsable": "Leonor Monroy"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "sa-east-1"
+  "cpu_limite_m": 207
+  "memoria_mb": 192
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 13
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "2.64.4"
+  "responsable": "Gabino Toro"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 52
+  "region": "us-east-1"
+  "cpu_limite_m": 651
+  "memoria_mb": 1040
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 38
+    "reintentos": 5
+  "dependencias":
+  - "s3"
+  - "s3"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "1.7.73"
+  "responsable": "Rodolfo Gamez"
+  "replicas": 6
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 13
+  "region": "sa-east-1"
+  "cpu_limite_m": 754
+  "memoria_mb": 708
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 12
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  - "s3"
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": false
+  "version": "3.2.54"
+  "responsable": "Rodrigo Torres"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 16
+  "region": "sa-east-1"
+  "cpu_limite_m": 376
+  "memoria_mb": 627
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 13
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  - "s3"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": "8001"
+  "activo": false
+  "version": "1.13.00"
+  "responsable": "Minerva Parra"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 13
+  "region": "sa-east-1"
+  "cpu_limite_m": 384
+  "memoria_mb": 481
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 51
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  - "kafka"
+  - "kafka"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "4.12.5"
+  "responsable": "María Estrada"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 16
+  "region": "us-east-1"
+  "cpu_limite_m": 684
+  "memoria_mb": 3612
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 35
+    "reintentos": 2
+  "dependencias":
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "2.7.5"
+  "responsable": "María del Carmen Espinosa"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 30
+  "region": "sa-east-1"
+  "cpu_limite_m": 607
+  "memoria_mb": 1386
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 48
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  - "s3"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": false
+  "version": "1.64.9"
+  "responsable": "Carlota Garza"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 19
+  "region": "us-east-1"
+  "cpu_limite_m": 435
+  "memoria_mb": 1968
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 59
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "3.2.5"
+  "responsable": "Mitzy Grijalva"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 54
+  "region": "us-east-1"
+  "cpu_limite_m": 107
+  "memoria_mb": 228
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 38
+    "reintentos": 1
+  "dependencias":
+  - "redis"
+  - "s3"
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "3.9.55"
+  "responsable": "Ana Luisa Yáñez"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 12
+  "region": "us-east-1"
+  "cpu_limite_m": 517
+  "memoria_mb": 1911
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 20
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  - "s3"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "2.43.6"
+  "responsable": "María Eugenia Cornejo"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-west-2"
+  "cpu_limite_m": 669
+  "memoria_mb": 921
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 52
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  - "postgres"
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "4.3.7"
+  "responsable": "Alma Venegas"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 18
+  "region": "us-east-1"
+  "cpu_limite_m": 438
+  "memoria_mb": 623
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 47
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "1.98.2"
+  "responsable": "Óscar Serrano"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 39
+  "region": "us-east-1"
+  "cpu_limite_m": 496
+  "memoria_mb": 512
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 21
+    "reintentos": 5
+  "dependencias":
+  - "s3"
+  - "redis"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "4.4.52"
+  "responsable": "Yuridia Saavedra"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-west-2"
+  "cpu_limite_m": 177
+  "memoria_mb": 180
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 22
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  - "kafka"
+  "equipo": "plataforma"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "4.30.67"
+  "responsable": "Alfonso Palomino"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 55
+  "region": "us-east-1"
+  "cpu_limite_m": 209
+  "memoria_mb": 234
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 39
+    "reintentos": 4
+  "dependencias":
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "4.3.46"
+  "responsable": "Fabiola Figueroa"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 24
+  "region": "us-east-1"
+  "cpu_limite_m": 133
+  "memoria_mb": 134
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 30
+    "reintentos": 3
+  "dependencias":
+  - "postgres"
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "4.97.1"
+  "responsable": "Yuridia Contreras"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-east-1"
+  "cpu_limite_m": 998
+  "memoria_mb": 898
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 37
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  - "kafka"
+  - "s3"
+  "equipo": "pagos"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "3.9.98"
+  "responsable": "Minerva Alejandro"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 27
+  "region": "us-west-2"
+  "cpu_limite_m": 248
+  "memoria_mb": 184
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 34
+    "reintentos": 1
+  "dependencias":
+  - "postgres"
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "2.63.6"
+  "responsable": "Rosa Hernández"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-west-2"
+  "cpu_limite_m": 692
+  "memoria_mb": 1424
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 19
+    "reintentos": 4
+  "dependencias":
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "2.9.3"
+  "responsable": "Norma Barrios"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 45
+  "region": "us-east-1"
+  "cpu_limite_m": 515
+  "memoria_mb": 848
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 14
+    "reintentos": 3
+  "dependencias":
+  - "kafka"
+  - "s3"
+  - "s3"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "4.27.4"
+  "responsable": "Espartaco Baca"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 58
+  "region": "sa-east-1"
+  "cpu_limite_m": 1075
+  "memoria_mb": 2617
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 26
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "3.2.6"
+  "responsable": "David Mercado"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 11
+  "region": "us-west-2"
+  "cpu_limite_m": 976
+  "memoria_mb": 915
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 31
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "1.3.0"
+  "responsable": "Yeni Magaña"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 15
+  "region": "sa-east-1"
+  "cpu_limite_m": 966
+  "memoria_mb": 685
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 41
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "3.9.94"
+  "responsable": "Pascual Rosado"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 13
+  "region": "sa-east-1"
+  "cpu_limite_m": 760
+  "memoria_mb": 2425
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 41
+    "reintentos": 1
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.26.79"
+  "responsable": "Silvia Miramontes"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 12
+  "region": "us-east-1"
+  "cpu_limite_m": 1277
+  "memoria_mb": 3204
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 15
+    "reintentos": 1
+  "dependencias":
+  - "redis"
+  - "s3"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "3.99.6"
+  "responsable": "Bernabé Castro"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 14
+  "region": "us-east-1"
+  "cpu_limite_m": 934
+  "memoria_mb": 1539
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 54
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "3.7.3"
+  "responsable": "Gerónimo Benítez"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 6
+  "region": "us-west-2"
+  "cpu_limite_m": 476
+  "memoria_mb": 425
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 32
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  - "postgres"
+  "equipo": "identidad"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "4.9.59"
+  "responsable": "Rosalia Reséndez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 56
+  "region": "sa-east-1"
+  "cpu_limite_m": 544
+  "memoria_mb": 1394
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 55
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "4.23.2"
+  "responsable": "Jerónimo Perales"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 16
+  "region": "us-east-1"
+  "cpu_limite_m": 476
+  "memoria_mb": 389
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 25
+    "reintentos": 5
+  "dependencias":
+  - "postgres"
+  - "postgres"
+  "equipo": "identidad"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "3.4.81"
+  "responsable": "Ernesto Barragán"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 24
+  "region": "sa-east-1"
+  "cpu_limite_m": 820
+  "memoria_mb": 758
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 15
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "3.77.8"
+  "responsable": "Virginia Ortega"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "sa-east-1"
+  "cpu_limite_m": 831
+  "memoria_mb": 956
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 52
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  - "s3"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "puerto": 8005
+  "activo": false
+  "version": "3.8.5"
+  "responsable": "Juan Nevárez"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "us-west-2"
+  "cpu_limite_m": 1397
+  "memoria_mb": 3746
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 38
+    "reintentos": 5
+  "dependencias":
+  - "postgres"
+  - "redis"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "1.16.0"
+  "responsable": "María Luisa Gallegos"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 28
+  "region": "us-west-2"
+  "cpu_limite_m": 267
+  "memoria_mb": 482
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 45
+    "reintentos": 3
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  - "postgres"
+  "equipo": "identidad"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "1.1.24"
+  "responsable": "Débora Centeno"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-west-2"
+  "cpu_limite_m": 398
+  "memoria_mb": 473
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 57
+    "reintentos": 4
+  "dependencias":
+  - "redis"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.22.9"
+  "responsable": "Gustavo Ochoa"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-east-1"
+  "cpu_limite_m": 1202
+  "memoria_mb": 3858
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 51
+    "reintentos": 1
+  "dependencias":
+  - "redis"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "1.86.9"
+  "responsable": "Eloisa Vélez"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 15
+  "region": "sa-east-1"
+  "cpu_limite_m": 667
+  "memoria_mb": 625
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 21
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "3.0.79"
+  "responsable": "María Luisa Muro"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 28
+  "region": "sa-east-1"
+  "cpu_limite_m": 168
+  "memoria_mb": 148
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 34
+    "reintentos": 5
+  "dependencias":
+  - "s3"
+  - "kafka"
+  "equipo": "plataforma"
+- [broken
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "4.6.81"
+  "responsable": "Gilberto Ramón"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 17
+  "region": "sa-east-1"
+  "cpu_limite_m": 1072
+  "memoria_mb": 2958
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 40
+    "reintentos": 2
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "1.7.8"
+  "responsable": "Emilio Sauceda"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 26
+  "region": "us-east-1"
+  "cpu_limite_m": 532
+  "memoria_mb": 1107
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 58
+    "reintentos": 4
+  "dependencias":
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "3.2.51"
+  "responsable": "Lourdes Alcaraz"
+  "replicas": 6
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 10
+  "region": "us-west-2"
+  "cpu_limite_m": 455
+  "memoria_mb": 1993
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 16
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "1.11.8"
+  "responsable": "Luisa Alarcón"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 45
+  "region": "sa-east-1"
+  "cpu_limite_m": 130
+  "memoria_mb": 152
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 25
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  "equipo": "plataforma"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "3.0.74"
+  "responsable": "Irma Santiago"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 58
+  "region": "us-west-2"
+  "cpu_limite_m": 620
+  "memoria_mb": 1561
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 29
+    "reintentos": 1
+  "dependencias":
+  - "redis"
+  - "postgres"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "2.14.32"
+  "responsable": "Úrsula Mondragón"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 55
+  "region": "us-east-1"
+  "cpu_limite_m": 210
+  "memoria_mb": 245
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 38
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "4.66.83"
+  "responsable": "Francisco Javier Alba"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 43
+  "region": "us-west-2"
+  "cpu_limite_m": 766
+  "memoria_mb": 892
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 26
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "3.9.3"
+  "responsable": "Alejandro Fajardo"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 50
+  "region": "sa-east-1"
+  "cpu_limite_m": 810
+  "memoria_mb": 4018
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 39
+    "reintentos": 3
+  "dependencias":
+  - "kafka"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "1.50.96"
+  "responsable": "Rebeca Polanco"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-west-2"
+  "cpu_limite_m": 1401
+  "memoria_mb": 1642
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 58
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "3.04.3"
+  "responsable": "Adán Ortiz"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 33
+  "region": "us-west-2"
+  "cpu_limite_m": 220
+  "memoria_mb": 218
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 10
+    "reintentos": 3
+  "dependencias":
+  - "kafka"
+  - "redis"
+  - "kafka"
+  "equipo": "plataforma"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "2.1.25"
+  "responsable": "Homero Cisneros"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 23
+  "region": "us-east-1"
+  "cpu_limite_m": 1224
+  "memoria_mb": 3737
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 59
+    "reintentos": 1
+  "dependencias":
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "3.0.6"
+  "responsable": "Rocío Medrano"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 12
+  "region": "us-east-1"
+  "cpu_limite_m": 187
+  "memoria_mb": 184
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 37
+    "reintentos": 1
+  "dependencias":
+  - "postgres"
+  "equipo": "plataforma"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "1.69.71"
+  "responsable": "Zeferino Luevano"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 13
+  "region": "sa-east-1"
+  "cpu_limite_m": 599
+  "memoria_mb": 3384
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 48
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  - "s3"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "3.82.2"
+  "responsable": "Paola Cruz"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 21
+  "region": "us-west-2"
+  "cpu_limite_m": 390
+  "memoria_mb": 296
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 27
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  - "s3"
+  - "kafka"
+  "equipo": "identidad"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "2.89.2"
+  "responsable": "Victoria Rosario"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 38
+  "region": "us-east-1"
+  "cpu_limite_m": 559
+  "memoria_mb": 695
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 46
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  - "redis"
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.82.55"
+  "responsable": "Wendolin Soto"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 6
+  "region": "sa-east-1"
+  "cpu_limite_m": 1398
+  "memoria_mb": 1746
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 30
+    "reintentos": 5
+  "dependencias":
+  - "s3"
+  - "kafka"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "3.11.4"
+  "responsable": "Susana Estrada"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 51
+  "region": "us-east-1"
+  "cpu_limite_m": 1445
+  "memoria_mb": 3455
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 18
+    "reintentos": 3
+  "dependencias":
+  - "postgres"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "1.10.41"
+  "responsable": "Jesús Díaz"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 22
+  "region": "us-west-2"
+  "cpu_limite_m": 663
+  "memoria_mb": 712
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 12
+    "reintentos": 3
+  "dependencias":
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "2.27.87"
+  "responsable": "Carmen Véliz"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 36
+  "region": "us-east-1"
+  "cpu_limite_m": 341
+  "memoria_mb": 453
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 32
+    "reintentos": 4
+  "dependencias":
+  - "redis"
+  - "redis"
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "4.0.64"
+  "responsable": "Perla Moya"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 45
+  "region": "sa-east-1"
+  "cpu_limite_m": 135
+  "memoria_mb": 171
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 26
+    "reintentos": 4
+  "dependencias":
+  - "redis"
+  - "postgres"
+  "equipo": "plataforma"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "4.29.42"
+  "responsable": "Silvano Lozada"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-east-1"
+  "cpu_limite_m": 159
+  "memoria_mb": 186
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 52
+    "reintentos": 5
+  "dependencias":
+  - "s3"
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "2.7.0"
+  "responsable": "Gregorio Quintanilla"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 40
+  "region": "sa-east-1"
+  "cpu_limite_m": 439
+  "memoria_mb": 462
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 40
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  - "s3"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "1.4.96"
+  "responsable": "Berta Pulido"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 42
+  "region": "us-east-1"
+  "cpu_limite_m": 572
+  "memoria_mb": 2866
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 22
+    "reintentos": 4
+  "dependencias":
+  - "redis"
+  - "s3"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "3.04.17"
+  "responsable": "Jesús Toro"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-east-1"
+  "cpu_limite_m": 975
+  "memoria_mb": 677
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 31
+    "reintentos": 5
+  "dependencias":
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "2.4.4"
+  "responsable": "Claudia Villalobos"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 12
+  "region": "sa-east-1"
+  "cpu_limite_m": 384
+  "memoria_mb": 1558
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 27
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "1.66.15"
+  "responsable": "Violeta Segovia"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 22
+  "region": "us-east-1"
+  "cpu_limite_m": 177
+  "memoria_mb": 170
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 35
+    "reintentos": 1
+  "dependencias":
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "1.72.5"
+  "responsable": "Bianca Guardado"
+  "replicas": 6
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 10
+  "region": "sa-east-1"
+  "cpu_limite_m": 189
+  "memoria_mb": 148
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 16
+    "reintentos": 5
+  "dependencias":
+  - "postgres"
+  - "postgres"
+  "equipo": "plataforma"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "4.8.3"
+  "responsable": "Adán Almonte"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 10
+  "region": "sa-east-1"
+  "cpu_limite_m": 114
+  "memoria_mb": 226
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 51
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  - "s3"
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "3.11.28"
+  "responsable": "Inés Moreno"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 29
+  "region": "sa-east-1"
+  "cpu_limite_m": 144
+  "memoria_mb": 181
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 39
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  "equipo": "plataforma"
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "1.6.48"
+  "responsable": "Catalina Gil"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 37
+  "region": "us-east-1"
+  "cpu_limite_m": 1450
+  "memoria_mb": 3079
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 45
+    "reintentos": 2
+  "dependencias":
+  - "kafka"
+  - "redis"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "1.78.45"
+  "responsable": "Carla Páez"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 10
+  "region": "sa-east-1"
+  "cpu_limite_m": 641
+  "memoria_mb": 3161
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 51
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  "equipo": "comercio"
+- [broken
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "1.27.2"
+  "responsable": "Citlali Tirado"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "us-east-1"
+  "cpu_limite_m": 602
+  "memoria_mb": 931
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 34
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  - "postgres"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "4.7.3"
+  "responsable": "Dulce Calderón"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 12
+  "region": "us-west-2"
+  "cpu_limite_m": 994
+  "memoria_mb": 562
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 57
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  - "postgres"
+  - "kafka"
+  "equipo": "pagos"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "1.28.6"
+  "responsable": "Elvia Cortés"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 60
+  "region": "sa-east-1"
+  "cpu_limite_m": 229
+  "memoria_mb": 187
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 46
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  - "postgres"
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "1.21.06"
+  "responsable": "Blanca Bustos"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 47
+  "region": "us-west-2"
+  "cpu_limite_m": 680
+  "memoria_mb": 937
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 29
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  - "redis"
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "2.1.63"
+  "responsable": "Alberto Olivas"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 11
+  "region": "us-east-1"
+  "cpu_limite_m": 405
+  "memoria_mb": 497
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 39
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  - "s3"
+  - "postgres"
+  "equipo": "identidad"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.4.99"
+  "responsable": "Ana Castillo"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 13
+  "region": "us-east-1"
+  "cpu_limite_m": 1148
+  "memoria_mb": 4046
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 39
+    "reintentos": 5
+  "dependencias":
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "2.8.49"
+  "responsable": "Reynaldo Gómez"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 15
+  "region": "us-west-2"
+  "cpu_limite_m": 626
+  "memoria_mb": 600
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 32
+    "reintentos": 4
+  "dependencias":
+  - "postgres"
+  - "s3"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "4.82.5"
+  "responsable": "Gustavo Terrazas"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 33
+  "region": "sa-east-1"
+  "cpu_limite_m": 217
+  "memoria_mb": 225
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 55
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  - "s3"
+  "equipo": "plataforma"
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "2.0.91"
+  "responsable": "Leonor Guajardo"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 48
+  "region": "us-east-1"
+  "cpu_limite_m": 556
+  "memoria_mb": 810
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 51
+    "reintentos": 1
+  "dependencias":
+  - "postgres"
+  - "postgres"
+  - "s3"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "3.22.86"
+  "responsable": "María Teresa Cano"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 14
+  "region": "us-west-2"
+  "cpu_limite_m": 858
+  "memoria_mb": 3342
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 57
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "2.98.9"
+  "responsable": "Jaime Colón"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 31
+  "region": "us-east-1"
+  "cpu_limite_m": 149
+  "memoria_mb": 200
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 15
+    "reintentos": 3
+  "dependencias":
+  - "s3"
+  - "kafka"
+  "equipo": "plataforma"
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "1.13.27"
+  "responsable": "Nicolás Gil"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 41
+  "region": "us-east-1"
+  "cpu_limite_m": 395
+  "memoria_mb": 1282
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 38
+    "reintentos": 5
+  "dependencias":
+  - "kafka"
+  - "s3"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "4.6.81"
+  "responsable": "Gilberto Ramón"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 17
+  "region": "sa-east-1"
+  "cpu_limite_m": 1072
+  "memoria_mb": 2958
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 40
+    "reintentos": 2
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  - "kafka"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "2.55.3"
+  "responsable": "Elsa Olivares"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 22
+  "region": "us-east-1"
+  "cpu_limite_m": 600
+  "memoria_mb": 947
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 54
+    "reintentos": 1
+  "dependencias":
+  - "kafka"
+  - "kafka"
+  - "redis"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "1.67.49"
+  "responsable": "Alberto Avilés"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 20
+  "region": "us-east-1"
+  "cpu_limite_m": 917
+  "memoria_mb": 3424
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 38
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "1.4.4"
+  "responsable": "José Eduardo Negrete"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 12
+  "region": "us-west-2"
+  "cpu_limite_m": 341
+  "memoria_mb": 359
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 13
+    "reintentos": 1
+  "dependencias":
+  - "postgres"
+  - "kafka"
+  - "redis"
+  "equipo": "identidad"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "1.19.4"
+  "responsable": "Rosalia Chapa"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 30
+  "region": "us-east-1"
+  "cpu_limite_m": 661
+  "memoria_mb": 912
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 41
+    "reintentos": 3
+  "dependencias":
+  - "postgres"
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "2.0.31"
+  "responsable": "Omar Ortiz"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 14
+  "region": "us-east-1"
+  "cpu_limite_m": 257
+  "memoria_mb": 1703
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 15
+    "reintentos": 1
+  "dependencias":
+  - "s3"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "4.7.8"
+  "responsable": "Dulce María Solorzano"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 21
+  "region": "sa-east-1"
+  "cpu_limite_m": 508
+  "memoria_mb": 845
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 51
+    "reintentos": 2
+  "dependencias":
+  - "postgres"
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "2.27.83"
+  "responsable": "Alberto Núñez"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 14
+  "region": "sa-east-1"
+  "cpu_limite_m": 303
+  "memoria_mb": 910
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 24
+    "reintentos": 1
+  "dependencias":
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "3.70.46"
+  "responsable": "María Luisa Gastélum"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 6
+  "region": "us-east-1"
+  "cpu_limite_m": 823
+  "memoria_mb": 543
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 22
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  - "s3"
+  - "postgres"
+  "equipo": "pagos"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.26.7"
+  "responsable": "Amelia Bustamante"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-east-1"
+  "cpu_limite_m": 689
+  "memoria_mb": 2892
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 32
+    "reintentos": 1
+  "dependencias":
+  - "postgres"
+  - "redis"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "1.8.6"
+  "responsable": "Alicia Batista"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 25
+  "region": "us-east-1"
+  "cpu_limite_m": 155
+  "memoria_mb": 239
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 39
+    "reintentos": 2
+  "dependencias":
+  - "redis"
+  "equipo": "plataforma"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "4.6.5"
+  "responsable": "Ilse de la Crúz"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-east-1"
+  "cpu_limite_m": 273
+  "memoria_mb": 1419
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 32
+    "reintentos": 2
+  "dependencias":
+  - "s3"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "3.14.20"
+  "responsable": "Anel Castillo"
+  "replicas": 6
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 11
+  "region": "us-east-1"
+  "cpu_limite_m": 957
+  "memoria_mb": 1525
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 10
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  - "postgres"
+  "equipo": "comercio"
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "4.5.14"
+  "responsable": "Caridad Solorio"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-west-2"
+  "cpu_limite_m": 421
+  "memoria_mb": 697
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 55
+    "reintentos": 3
+  "dependencias":
+  - "redis"
+  - "redis"
+  "equipo": "comercio"
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "3.1.30"
+  "responsable": "Mauro Batista"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 11
+  "region": "sa-east-1"
+  "cpu_limite_m": 200
+  "memoria_mb": 198
+  "salud":
+    "ruta": "/ready"
+    "intervalo_s": 25
+    "reintentos": 4
+  "dependencias":
+  - "kafka"
+  "equipo": "plataforma"
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "3.88.60"
+  "responsable": "Federico Gaytán"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 24
+  "region": "us-west-2"
+  "cpu_limite_m": 273
+  "memoria_mb": 446
+  "salud":
+    "ruta": "/healthz"
+    "intervalo_s": 11
+    "reintentos": 4
+  "dependencias":
+  - "s3"
+  - "postgres"
+  "equipo": "identidad"
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "3.57.50"
+  "responsable": "Abigail Rentería"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 37
+  "region": "us-east-1"
+  "cpu_limite_m": 170
+  "memoria_mb": 129
+  "salud":
+    "ruta": "/health"
+    "intervalo_s": 49
+    "reintentos": 4
+  "dependencias":
+  - "redis"
+  "equipo": "plataforma"

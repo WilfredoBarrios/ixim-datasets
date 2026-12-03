@@ -1,0 +1,41 @@
+{
+  "id": "format-sample-json-advanced",
+  "title": "Customer with orders and lines",
+  "description": "The integrations team builds a service that receives customers with their orders and each order's lines in a single JSON, and must handle valid files, but broken ones too. This one brings three levels with totals that add up end to end and errors at the percentage you decide.",
+  "category": "format-sample",
+  "audience": [
+    "developers",
+    "qa"
+  ],
+  "difficulty": "advanced",
+  "tags": [
+    "json",
+    "advanced",
+    "format-sample"
+  ],
+  "formats": [
+    "json"
+  ],
+  "tables": [
+    "customer-with-orders-and-lines"
+  ],
+  "rows_per_table": {
+    "customer-with-orders-and-lines": 1000
+  },
+  "levels": 3,
+  "messenger_pairs": 2,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": true,
+  "dirty_data_details": "broken syntax 1.0%; duplicates 2.0%; inconsistent type 2.0%; missing extra 2.0%",
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "customer-with-orders-and-lines.json.iximx": "cfeb6f801d7a08d8a2feb577447ec22a9c286e5a0f10347c70369a2fbddcd211",
+    "data/customer-with-orders-and-lines.json": "edd414992eed359d81952f59d54c637117fd32ed4d36e0947fd7312323c62514"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "format-sample-tsv-intermediate",
+  "title": "Samples that make sense",
+  "description": "The clinical lab wants to test the results importer with believable samples: each analyte comes with its sample type, a repeated result carries its reason and the result never arrives before the collection. Random data breaks those rules and nobody knows whether the failure is in the system or in the file.",
+  "category": "format-sample",
+  "audience": [
+    "data-science",
+    "qa"
+  ],
+  "difficulty": "intermediate",
+  "tags": [
+    "tsv",
+    "intermediate",
+    "format-sample"
+  ],
+  "formats": [
+    "tsv"
+  ],
+  "tables": [
+    "samples-that-make-sense"
+  ],
+  "rows_per_table": {
+    "samples-that-make-sense": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/samples-that-make-sense.tsv": "7a26a5e2954d34ce6cd02977040b8ca6fb615020525339f080ed4afb1d82408f",
+    "samples-that-make-sense.tsv.iximx": "acabb667821c059399353fadcc59cdc574c32c467e47593f5f89ddf167b629c3"
+  }
+}

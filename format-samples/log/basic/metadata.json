@@ -1,0 +1,40 @@
+{
+  "id": "format-sample-log-basic",
+  "title": "Lines with a stable format",
+  "description": "An operations team tests its log analyzer, and production logs carry sensitive data and are hard to reproduce. This log has a fixed, believable format with fictitious data.",
+  "category": "format-sample",
+  "audience": [
+    "developers",
+    "qa"
+  ],
+  "difficulty": "basic",
+  "tags": [
+    "log",
+    "basic",
+    "format-sample"
+  ],
+  "formats": [
+    "log"
+  ],
+  "tables": [
+    "lines-with-a-stable-format"
+  ],
+  "rows_per_table": {
+    "lines-with-a-stable-format": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/lines-with-a-stable-format.log": "10071b58af37687c48e16fb62e8a014f9c0894ed0562b37b32fbdcc1ecd990e0",
+    "lines-with-a-stable-format.log.iximx": "c9f521abafb6bfce5261452f0c1aaae7f2b5f85868dd581d5950d9ecf11a76d4"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "format-sample-xlsx-advanced",
+  "title": "Two-sheet audit workbook",
+  "description": "An auditor receives a workbook with customers and quotes and must detect duplicates, blank rows, broken formulas and hidden rows nobody sees. To test their tool they need a workbook full of those known problems, on consistent data.",
+  "category": "format-sample",
+  "audience": [
+    "qa",
+    "teachers"
+  ],
+  "difficulty": "advanced",
+  "tags": [
+    "xlsx",
+    "advanced",
+    "format-sample"
+  ],
+  "formats": [
+    "xlsx"
+  ],
+  "tables": [
+    "Clientes",
+    "Cotizaciones"
+  ],
+  "rows_per_table": {
+    "Clientes": 200,
+    "Cotizaciones": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": true,
+  "dirty_data_details": "blank rows 1.0%; broken formula 1.0%; duplicates 2.0%; hidden rows 2.0%",
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "data/two-sheet-audit-workbook.xlsx": "f6e948054c58a5ed4b92ea6e11c724bda84755873751978bc4cccd2aa6850da1",
+    "two-sheet-audit-workbook.xlsx.iximx": "b58be905ae8931477e852fbefe3e3d6291ee792a5f5f57e67457565d91ef20f8"
+  }
+}

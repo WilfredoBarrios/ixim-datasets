@@ -1,0 +1,39 @@
+{
+  "id": "format-sample-pdf-advanced",
+  "title": "Batch with cards and pagination",
+  "description": "A data extraction project needs many pages with the same structure, with a card per record, to measure how well its OCR reads them. Producing them by hand is unthinkable.",
+  "category": "format-sample",
+  "audience": [
+    "qa"
+  ],
+  "difficulty": "advanced",
+  "tags": [
+    "pdf",
+    "advanced",
+    "format-sample"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "tables": [
+    "batch-with-cards-and-pagination"
+  ],
+  "rows_per_table": {
+    "batch-with-cards-and-pagination": 200
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "es_MX",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
+  "sha256": {
+    "batch-with-cards-and-pagination.pdf.iximx": "da733e6aa56674cf4923c59571d15b3495b7a3589b21ad687a7d9eab74f5e62d",
+    "data/batch-with-cards-and-pagination.pdf": "85b8d1a44aaa9313a36969c5187cc93a4b61b21c00d49edea44dcfb7c342aabf"
+  }
+}
