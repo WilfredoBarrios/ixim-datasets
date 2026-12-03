@@ -76,6 +76,10 @@
     "**Formulas on formulas:** list price → discount → net → billed amount → sales tax → invoice total.",
     "The email follows the contact name and every phone is in the fictional 555-0100 to 555-0199 range."
   ],
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
   "downloads": [
     {
       "format": "csv",
@@ -86,9 +90,5 @@
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/every-field-type/data/every-field-type.csv"
     }
   ],
-  "preview": {
-    "blueprint": "preview/blueprint.png",
-    "data": "README.md#data-preview"
-  },
   "complexity_level": "extreme"
 }

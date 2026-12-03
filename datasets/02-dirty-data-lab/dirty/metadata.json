@@ -39,7 +39,7 @@
   "dirty_data_details": "blank rows 1.0%; duplicates 3.0%; malformed 2.0%; noise on customer (extra_whitespace, mixed_casing 3.0%); noise on email (invalid_format 2.0%); noise on notes (nulls 30.0%); noise on order_date (mixed_formats 2.0%); noise on phone (nulls 5.0%); noise on quantity (out_of_range 1.0%); xlsx blank rows 1.0%; xlsx duplicates 3.0%",
   "sha256": {
     "data/dirty-data-lab-dirty.csv": "e0005cf6a6fdd230ffc0847f041657bfa04f164aee9d790d6ed7c6b1d248ed96",
-    "data/dirty-data-lab-dirty.xlsx": "ac5bf07de49f9ecf0557b58dd0e4656ec20605d9dedcbb55dfbb0da9d788c495",
+    "data/dirty-data-lab-dirty.xlsx": "10454dac29f3e9b2de14fc0c8f9c13c0de89195af8583322a2f98fb729fd9ff9",
     "dirty-data-lab-dirty.csv.iximx": "2fa3755f619d22069087236d4a65ee8214cd9c816451d0ccc05e02937b077867",
     "dirty-data-lab-dirty.xlsx.iximx": "582a1ce7a0cdcfa83ff8dc5f6d17464de1e8158930d2b572c2a50cfea73182bc",
     "preview/blueprint.png": "8bef08feb2d1c5d8a198011b9cad69b186021e1e1e5d03255b53cc1929d2e662"

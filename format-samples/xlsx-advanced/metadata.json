@@ -37,7 +37,7 @@
   "dirty_data_details": "blank rows 1.0%; broken formula 1.0%; duplicates 2.0%; hidden rows 2.0%",
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "data/two-sheet-audit-workbook.xlsx": "f6e948054c58a5ed4b92ea6e11c724bda84755873751978bc4cccd2aa6850da1",
+    "data/two-sheet-audit-workbook.xlsx": "332372feaa7ab9ee9f17a58ad01bfd4fd05d43e771f3bf2a8e6a667c83cf8360",
     "preview/blueprint.png": "ac2ec5741513aabcb14459ffbc0e647edcd1e35cdc73aed3514091521ec36118",
     "two-sheet-audit-workbook.xlsx.iximx": "b58be905ae8931477e852fbefe3e3d6291ee792a5f5f57e67457565d91ef20f8"
   },

@@ -330,7 +330,7 @@
         "noisy_fields": 0
       },
       "complexity_level": "extreme",
-      "description": "A SaaS subscription ledger with all 20 Ixim field types in one wide table, chained relations and formulas that depend on other formulas.",
+      "description": "A SaaS subscription ledger with all 20 Ixim field types in one wide table, one-to-many relations and formulas that depend on other formulas.",
       "downloads": [
         {
           "format": "csv",

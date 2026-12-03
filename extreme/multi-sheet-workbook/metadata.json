@@ -58,7 +58,7 @@
   "fictional": true,
   "dirty_data": false,
   "sha256": {
-    "data/multi-sheet-workbook.xlsx": "f5e83b00b92e6fafcb27479f52d90056cb8841118216916b10672346531fd1bc",
+    "data/multi-sheet-workbook.xlsx": "3d8a5fe74aa104f4ba471c1cb46fc60b726ac3db46c8a5f154b9850c7850288d",
     "multi-sheet-workbook.xlsx.iximx": "2c34da5d42cbaa2081f57d662b6e64ed7a62f8ff645019d35ac1b29ac48bac5b",
     "preview/blueprint.png": "726338adead30e1a73a05a74e5c52a1dc7f3040b666bced5874daa750a4b0dcc"
   },
@@ -86,6 +86,10 @@
     "**Formula chains on every sheet:** subtotal → tax → total, salary → bonus → total compensation, gross → withholding → net pay, and more.",
     "**Weighted categories everywhere:** segments, channels, terms, methods, tiers and severities with their own shares."
   ],
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
   "downloads": [
     {
       "format": "xlsx",
@@ -96,9 +100,5 @@
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/multi-sheet-workbook/data/multi-sheet-workbook.xlsx"
     }
   ],
-  "preview": {
-    "blueprint": "preview/blueprint.png",
-    "data": "README.md#data-preview"
-  },
   "complexity_level": "extreme"
 }

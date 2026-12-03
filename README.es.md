@@ -67,8 +67,7 @@ en un solo archivo `.iximx`. Los datos son el resultado; el plano es cómo volve
 
 Misma semilla + mismo plano + misma versión exacta de Ixim = los mismos bytes. El `metadata.json` de cada carpeta
 anota la versión de Ixim, la semilla, el idioma regional de los datos y el SHA-256 de cada archivo, para que puedas
-comprobar lo que generas. Los archivos de Excel son la excepción: un `.xlsx` anota el momento en que se creó,
-así que las celdas son las mismas pero los bytes no.
+comprobar lo que generas.
 
 ## Cada carpeta contiene
 

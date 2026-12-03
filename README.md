@@ -65,8 +65,7 @@ as one `.iximx` file. The data is the result; the blueprint is how to get it aga
 ## Reproducibility
 
 Same seed + same blueprint + same exact Ixim version = the same bytes. Each folder's `metadata.json` records the
-Ixim version, the seed, the data locale and the SHA-256 of every file, so you can check what you generate. Excel files are the one exception: an `.xlsx` records the moment it
-was created, so the cells are the same but the bytes are not.
+Ixim version, the seed, the data locale and the SHA-256 of every file, so you can check what you generate.
 
 ## Each folder contains
 

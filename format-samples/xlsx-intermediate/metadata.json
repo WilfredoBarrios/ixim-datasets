@@ -34,7 +34,7 @@
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "data/quotes-that-add-up.xlsx": "472ff2286ef86d7bc22737a03010aa84181934afcb485f383068014157e8c851",
+    "data/quotes-that-add-up.xlsx": "dc8f5d524ab1311b5577e6dd67b81030299e8e88732b9e5f1d22592867aae3d6",
     "preview/blueprint.png": "0b75e77fa56fb4d4683194401c54aa80493e095b9884920293d9c50383388131",
     "quotes-that-add-up.xlsx.iximx": "17bac4788e8845c6c6b6c0f502aa9eb908996c825b73e0629ea74d7f0a1f3f97"
   },

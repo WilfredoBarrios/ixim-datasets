@@ -69,6 +69,10 @@
     "**A relation on every level:** each name decides its code, each task its hours and status.",
     "Every record checks out: the audit recomputes every total at every level."
   ],
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
   "downloads": [
     {
       "format": "json",
@@ -79,9 +83,5 @@
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/15-level-nested-document/data/15-level-nested-document.json"
     }
   ],
-  "preview": {
-    "blueprint": "preview/blueprint.png",
-    "data": "README.md#data-preview"
-  },
   "complexity_level": "extreme"
 }
