@@ -49,6 +49,28 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 1,
+    "levels": 1,
+    "fields": 20,
+    "relations": 10,
+    "messenger_pairs": 0,
+    "formulas": 1,
+    "noisy_fields": 9
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → integer": 3,
+      "category → boolean": 1,
+      "category → category": 1,
+      "date → date": 1,
+      "date → category": 1,
+      "date → integer": 1,
+      "category → name": 1,
+      "category → email": 1
+    },
+    "messengers": {}
+  },
   "downloads": [
     {
       "format": "csv",
@@ -66,5 +88,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/dirty/dirty-data-lab-dirty.xlsx.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/dirty/data/dirty-data-lab-dirty.xlsx"
     }
-  ]
+  ],
+  "complexity_level": "advanced"
 }

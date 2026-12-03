@@ -40,6 +40,20 @@ An online store's QA team must test the module that imports orders from CSV file
 
 > Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.
 
+## Complexity
+
+Counted from the blueprint; level **Intermediate** ([how levels are defined](../../docs/complexity-levels.md)).
+
+| Measure | Count |
+|---|---|
+| Tables or sheets | 1 |
+| Nesting levels | 1 |
+| Fields | 16 |
+| Relations | 9 |
+| Messenger pairs | 0 |
+| Formulas | 1 |
+| Noisy fields and error scenarios | 0 |
+
 ## How to open it in Ixim
 
 1. Download the blueprint (`.iximx`) with the link above.

@@ -7,6 +7,53 @@ An online store in 8 related tables (regions, employees, promotions, products, c
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+## Why it's extreme
+
+- **8 related tables** (PostgreSQL and SQLite) with 9 foreign keys that always resolve.
+- **28 messenger pairs:** order lines add up to orders, orders to customers, employees and regions; tax rates and discounts flow down from regions and promotions to every line.
+- **Totals that add up in cascade** across tables: 318,532 checks, 0 differences.
+- **36 formulas** on top of the messengers, and 8 field relations.
+
+Counted from the blueprint; level **Extreme** ([how levels are defined](../../docs/complexity-levels.md)).
+
+| Measure | Count |
+|---|---|
+| Tables or sheets | 8 |
+| Nesting levels | 1 |
+| Fields | 132 |
+| Relations | 17 |
+| Messenger pairs | 28 |
+| Formulas | 36 |
+| Noisy fields and error scenarios | 2 |
+
+**Relations by kind**
+
+| Source → receiver | Count |
+|---|---|
+| foreign key | 9 |
+| category → category | 2 |
+| category → float | 2 |
+| category → name | 2 |
+| category → email | 1 |
+| date → date | 1 |
+
+**Messenger pairs by direction and operation**
+
+| Direction · operation | Count |
+|---|---|
+| down · value | 8 |
+| up · sum | 6 |
+| up · count_records | 4 |
+| up · combine | 2 |
+| up · count | 1 |
+| up · min | 1 |
+| up · max | 1 |
+| up · average | 1 |
+| up · first | 1 |
+| up · last | 1 |
+| up · concat | 1 |
+| up · package | 1 |
+
 ## Data preview
 
 Table **regiones**, first 10 rows:
@@ -68,7 +115,7 @@ Table **productos**, first 10 rows:
 | | |
 |---|---|
 | Format | SQL, SQLite |
-| Level | Advanced |
+| Level | Extreme |
 | Domain | Online store (8 tables) |
 | Rows | regiones: 4, empleados: 10, promociones: 8, productos: 25, clientes: 120, pedidos: 480, lineas: 1,920, pagos: 720 |
 | Seed | 20261201 |

@@ -45,6 +45,27 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 2,
+    "levels": 1,
+    "fields": 18,
+    "relations": 5,
+    "messenger_pairs": 1,
+    "formulas": 2,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → name": 1,
+      "category → email": 1,
+      "date → date": 1,
+      "date → category": 1,
+      "foreign key": 1
+    },
+    "messengers": {
+      "down · value": 1
+    }
+  },
   "downloads": [
     {
       "format": "sql",
@@ -54,5 +75,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/sql-intermediate/two-tables-with-a-foreign-key.sql.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/sql-intermediate/data/two-tables-with-a-foreign-key.sql"
     }
-  ]
+  ],
+  "complexity_level": "advanced"
 }

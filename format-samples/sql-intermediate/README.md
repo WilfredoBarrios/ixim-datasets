@@ -55,6 +55,20 @@ The backend team needs related customers and orders: every order must point to a
 
 > Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.
 
+## Complexity
+
+Counted from the blueprint; level **Intermediate** ([how levels are defined](../../docs/complexity-levels.md)).
+
+| Measure | Count |
+|---|---|
+| Tables or sheets | 2 |
+| Nesting levels | 1 |
+| Fields | 18 |
+| Relations | 5 |
+| Messenger pairs | 1 |
+| Formulas | 2 |
+| Noisy fields and error scenarios | 0 |
+
 ## How to open it in Ixim
 
 1. Download the blueprint (`.iximx`) with the link above.

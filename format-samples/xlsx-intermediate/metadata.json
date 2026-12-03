@@ -43,6 +43,25 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 1,
+    "levels": 1,
+    "fields": 14,
+    "relations": 6,
+    "messenger_pairs": 0,
+    "formulas": 2,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → integer": 2,
+      "category → float": 1,
+      "date → date": 1,
+      "date → category": 1,
+      "category → name": 1
+    },
+    "messengers": {}
+  },
   "downloads": [
     {
       "format": "xlsx",
@@ -52,5 +71,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/xlsx-intermediate/quotes-that-add-up.xlsx.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/xlsx-intermediate/data/quotes-that-add-up.xlsx"
     }
-  ]
+  ],
+  "complexity_level": "intermediate"
 }

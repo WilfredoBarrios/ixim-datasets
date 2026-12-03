@@ -50,6 +50,20 @@ A deployment pipeline was never tested against broken manifests, and the first Y
 
 > Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.
 
+## Complexity
+
+Counted from the blueprint; level **Advanced** ([how levels are defined](../../docs/complexity-levels.md)).
+
+| Measure | Count |
+|---|---|
+| Tables or sheets | 1 |
+| Nesting levels | 2 |
+| Fields | 20 |
+| Relations | 8 |
+| Messenger pairs | 0 |
+| Formulas | 0 |
+| Noisy fields and error scenarios | 4 |
+
 ## How to open it in Ixim
 
 1. Download the blueprint (`.iximx`) with the link above.

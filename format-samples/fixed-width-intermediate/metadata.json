@@ -43,6 +43,24 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 1,
+    "levels": 1,
+    "fields": 12,
+    "relations": 5,
+    "messenger_pairs": 0,
+    "formulas": 0,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → category": 2,
+      "category → name": 1,
+      "category → float": 1,
+      "category → date": 1
+    },
+    "messengers": {}
+  },
   "downloads": [
     {
       "format": "fixed_width",
@@ -52,5 +70,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/fixed-width-intermediate/records-that-make-sense.fixed-width.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/fixed-width-intermediate/data/records-that-make-sense.txt"
     }
-  ]
+  ],
+  "complexity_level": "intermediate"
 }

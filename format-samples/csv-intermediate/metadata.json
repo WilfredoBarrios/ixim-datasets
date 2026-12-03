@@ -43,6 +43,27 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 1,
+    "levels": 1,
+    "fields": 16,
+    "relations": 9,
+    "messenger_pairs": 0,
+    "formulas": 1,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → integer": 3,
+      "category → boolean": 1,
+      "category → category": 1,
+      "date → date": 1,
+      "date → category": 1,
+      "date → integer": 1,
+      "category → name": 1
+    },
+    "messengers": {}
+  },
   "downloads": [
     {
       "format": "csv",
@@ -52,5 +73,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/csv-intermediate/orders-that-add-up.csv.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/csv-intermediate/data/orders-that-add-up.csv"
     }
-  ]
+  ],
+  "complexity_level": "intermediate"
 }

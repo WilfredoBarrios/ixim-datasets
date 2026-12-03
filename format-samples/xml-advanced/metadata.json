@@ -44,6 +44,28 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 1,
+    "levels": 2,
+    "fields": 23,
+    "relations": 6,
+    "messenger_pairs": 2,
+    "formulas": 4,
+    "noisy_fields": 4
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → category": 2,
+      "date → date": 1,
+      "category → name": 1,
+      "category → integer": 1,
+      "category → float": 1
+    },
+    "messengers": {
+      "up · package": 1,
+      "down · value": 1
+    }
+  },
   "downloads": [
     {
       "format": "xml",
@@ -53,5 +75,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/xml-advanced/b2b-messages-against-a-schema.xml.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/xml-advanced/data/b2b-messages-against-a-schema.xml"
     }
-  ]
+  ],
+  "complexity_level": "advanced"
 }

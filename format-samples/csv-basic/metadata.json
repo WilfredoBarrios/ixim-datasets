@@ -43,6 +43,21 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 1,
+    "levels": 1,
+    "fields": 7,
+    "relations": 2,
+    "messenger_pairs": 0,
+    "formulas": 0,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → integer": 2
+    },
+    "messengers": {}
+  },
   "downloads": [
     {
       "format": "csv",
@@ -52,5 +67,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/csv-basic/codes-excel-wont-destroy.csv.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/csv-basic/data/codes-excel-wont-destroy.csv"
     }
-  ]
+  ],
+  "complexity_level": "basic"
 }

@@ -42,6 +42,22 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 1,
+    "levels": 1,
+    "fields": 6,
+    "relations": 2,
+    "messenger_pairs": 0,
+    "formulas": 0,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → integer": 1,
+      "category → float": 1
+    },
+    "messengers": {}
+  },
   "downloads": [
     {
       "format": "parquet",
@@ -51,5 +67,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/parquet-basic/types-that-travel-intact.parquet.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/parquet-basic/data/types-that-travel-intact.parquet"
     }
-  ]
+  ],
+  "complexity_level": "basic"
 }

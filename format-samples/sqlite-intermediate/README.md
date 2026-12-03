@@ -55,6 +55,20 @@ Each inspector makes visits, and the app must show the outcome and end time only
 
 > Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.
 
+## Complexity
+
+Counted from the blueprint; level **Intermediate** ([how levels are defined](../../docs/complexity-levels.md)).
+
+| Measure | Count |
+|---|---|
+| Tables or sheets | 2 |
+| Nesting levels | 1 |
+| Fields | 16 |
+| Relations | 5 |
+| Messenger pairs | 1 |
+| Formulas | 1 |
+| Noisy fields and error scenarios | 0 |
+
 ## How to open it in Ixim
 
 1. Download the blueprint (`.iximx`) with the link above.

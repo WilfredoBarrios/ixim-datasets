@@ -42,6 +42,21 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 1,
+    "levels": 1,
+    "fields": 6,
+    "relations": 1,
+    "messenger_pairs": 0,
+    "formulas": 0,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → integer": 1
+    },
+    "messengers": {}
+  },
   "downloads": [
     {
       "format": "yaml",
@@ -51,5 +66,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/yaml-basic/services-with-clear-types.yaml.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/yaml-basic/data/services-with-clear-types.yaml"
     }
-  ]
+  ],
+  "complexity_level": "basic"
 }

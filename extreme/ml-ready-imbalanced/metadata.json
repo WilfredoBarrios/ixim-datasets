@@ -1,0 +1,88 @@
+{
+  "id": "extreme-ml-ready-imbalanced",
+  "title": "ML-ready imbalanced",
+  "description": "Card transactions for fraud detection: a rare class of exactly 1%, numeric and categorical features that depend on it, engineered features and controlled missing values.",
+  "category": "extreme",
+  "audience": [
+    "developers",
+    "qa",
+    "data-science",
+    "teachers"
+  ],
+  "difficulty": "extreme",
+  "tags": [
+    "parquet",
+    "extreme",
+    "relations",
+    "messengers"
+  ],
+  "formats": [
+    "parquet"
+  ],
+  "tables": [
+    "ml-ready-imbalanced"
+  ],
+  "rows_per_table": {
+    "ml-ready-imbalanced": 2000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "en_US",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": true,
+  "dirty_data_details": "noise on account_age_days (nulls 2.0%); noise on distance_km (nulls 3.0%)",
+  "sha256": {
+    "data/ml-ready-imbalanced.parquet": "ea2c927152687ec82b65ea2d80f15ad5aeaca18ede2f4a6a29d3348ab4a10d74",
+    "ml-ready-imbalanced.parquet.iximx": "fd218c74bc63ba89e7f4cb9e828a040bc399bda7a7bd7b96afec4397f7a33e04",
+    "preview/blueprint.png": "301cb4d8163ed7716891c7b4042a7934e49ca6267ce0a33532feee9ed59cf7ab"
+  },
+  "domain": "Fraud detection",
+  "complexity": {
+    "tables": 1,
+    "levels": 1,
+    "fields": 27,
+    "relations": 15,
+    "messenger_pairs": 0,
+    "formulas": 8,
+    "noisy_fields": 2
+  },
+  "complexity_summary": {
+    "relations": {
+      "boolean → integer": 4,
+      "boolean → category": 3,
+      "boolean → decimal": 2,
+      "category → float": 2,
+      "category → integer": 2,
+      "boolean → time": 1,
+      "category → category": 1
+    },
+    "messengers": {}
+  },
+  "why_extreme": [
+    "**A rare class of exactly 1%** (20 of 2,000 rows, by quota): `is_fraud` and its numeric `label`.",
+    "**The class decides ten features through relations:** amount, distance, velocity, failed PIN attempts, account age, merchant category, entry mode, time of day, country match and label.",
+    "**The customer segment decides five more:** credit limit, income, age, cards held and rewards tier.",
+    "**Eight formulas:** the MCC code follows the merchant category and card-present follows the entry mode; six engineered features: amount to limit, available credit, income to limit, amount per card, PIN risk and velocity × amount.",
+    "**Controlled noise:** about 3% missing distance and 2% missing account age, as in real data."
+  ],
+  "downloads": [
+    {
+      "format": "parquet",
+      "label": "",
+      "blueprint": "ml-ready-imbalanced.parquet.iximx",
+      "data": "data/ml-ready-imbalanced.parquet",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/ml-ready-imbalanced/ml-ready-imbalanced.parquet.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/ml-ready-imbalanced/data/ml-ready-imbalanced.parquet"
+    }
+  ],
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "complexity_level": "extreme"
+}

@@ -43,6 +43,26 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 1,
+    "levels": 2,
+    "fields": 21,
+    "relations": 3,
+    "messenger_pairs": 3,
+    "formulas": 6,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → integer": 2,
+      "category → name": 1
+    },
+    "messengers": {
+      "up · sum": 1,
+      "up · count_records": 1,
+      "down · value": 1
+    }
+  },
   "downloads": [
     {
       "format": "json",
@@ -52,5 +72,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/json-intermediate/orders-with-totals.json.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/json-intermediate/data/orders-with-totals.json"
     }
-  ]
+  ],
+  "complexity_level": "intermediate"
 }

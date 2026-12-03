@@ -70,6 +70,20 @@ The team is migrating a database and needs a three-table schema with believable 
 
 > Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.
 
+## Complexity
+
+Counted from the blueprint; level **Advanced** ([how levels are defined](../../docs/complexity-levels.md)).
+
+| Measure | Count |
+|---|---|
+| Tables or sheets | 3 |
+| Nesting levels | 1 |
+| Fields | 24 |
+| Relations | 7 |
+| Messenger pairs | 2 |
+| Formulas | 3 |
+| Noisy fields and error scenarios | 0 |
+
 ## How to open it in Ixim
 
 1. Download the blueprint (`.iximx`) with the link above.

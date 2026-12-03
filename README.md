@@ -20,6 +20,18 @@ Everything here is synthetic: no real people, companies or transactions.
 | <a href="datasets/02-dirty-data-lab/dirty/"><img src="datasets/02-dirty-data-lab/dirty/preview/blueprint.png" width="160" alt="Dirty Data Lab"></a> | **[Dirty Data Lab](datasets/02-dirty-data-lab/)** — the same orders, clean and dirty | [⬇ .iximx (clean)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/clean/dirty-data-lab-clean.csv.iximx) · [⬇ .iximx (dirty)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/dirty/dirty-data-lab-dirty.csv.iximx) |
 | <a href="templates/blank-blueprint/"><img src="templates/blank-blueprint/preview/blueprint.png" width="160" alt="Blank Blueprint"></a> | **[Blank Blueprint](templates/blank-blueprint/)** — a three-field starting point | [⬇ .iximx](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/templates/blank-blueprint/blank-blueprint.csv.iximx) |
 
+## 🔥 Extreme cases
+
+Small files, extreme blueprints: deep nesting, many tables or sheets, one field deciding many others, and values that flow between levels through messenger pairs. Every case is audited: 0 incoherences. [How levels are measured →](docs/complexity-levels.md)
+
+| | Format | Case | Why it's extreme | Level | Key numbers | Blueprint |
+|---|---|---|---|---|---|---|
+| <a href="datasets/01-complete-store/"><img src="datasets/01-complete-store/preview/blueprint.png" width="140" alt="Complete Store"></a> | SQL + SQLite | **[Complete Store](datasets/01-complete-store/)** | 8 related tables whose totals add up in cascade through messenger pairs | ![Extreme](https://img.shields.io/badge/level-Extreme-d73a49) | 8 tables · 28 messenger pairs | [⬇ .iximx](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/complete-store.sql.iximx) |
+| <a href="extreme/15-level-nested-document/"><img src="extreme/15-level-nested-document/preview/blueprint.png" width="140" alt="15-level nested document"></a> | JSON | **[15-level nested document](extreme/15-level-nested-document/)** | A rate flows down 14 levels and totals add up 14 levels | ![Extreme](https://img.shields.io/badge/level-Extreme-d73a49) | 15 levels · 57 messenger pairs | [⬇ .iximx](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/15-level-nested-document/15-level-nested-document.json.iximx) |
+| <a href="extreme/every-field-type/"><img src="extreme/every-field-type/preview/blueprint.png" width="140" alt="Every field type"></a> | CSV | **[Every field type](extreme/every-field-type/)** | All 20 field types, 16 relations and a six-step formula chain | ![Extreme](https://img.shields.io/badge/level-Extreme-d73a49) | 20 field types · 16 relations | [⬇ .iximx](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/every-field-type/every-field-type.csv.iximx) |
+| <a href="extreme/multi-sheet-workbook/"><img src="extreme/multi-sheet-workbook/preview/blueprint.png" width="140" alt="Multi-sheet workbook"></a> | Excel (XLSX) | **[Multi-sheet workbook](extreme/multi-sheet-workbook/)** | 12 sheets, each with its own relations and formula chains | ![Extreme](https://img.shields.io/badge/level-Extreme-d73a49) | 12 sheets · 27 relations · 21 formulas | [⬇ .iximx](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/multi-sheet-workbook/multi-sheet-workbook.xlsx.iximx) |
+| <a href="extreme/ml-ready-imbalanced/"><img src="extreme/ml-ready-imbalanced/preview/blueprint.png" width="140" alt="ML-ready imbalanced"></a> | Parquet | **[ML-ready imbalanced](extreme/ml-ready-imbalanced/)** | A 1% rare class that decides ten features, plus engineered features | ![Extreme](https://img.shields.io/badge/level-Extreme-d73a49) | 1% rare class · 15 relations · 8 formulas | [⬇ .iximx](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/ml-ready-imbalanced/ml-ready-imbalanced.parquet.iximx) |
+
 ## Choose by profile
 
 | You are… | Start with | Why |
@@ -35,6 +47,8 @@ Everything here is synthetic: no real people, companies or transactions.
   up from their lines, with taxes and discounts coming down from regions and promotions.
 - **[Dirty Data Lab](datasets/02-dirty-data-lab/)** — one orders table in CSV and XLSX, generated clean and dirty
   from the same blueprint and seed.
+- **[Extreme cases](#-extreme-cases)** — four small files with extreme blueprints: 15 nesting levels, all 20
+  field types, 12 sheets and a 1% rare class.
 - **[Format samples](CATALOG.md)** — 45 samples: 15 formats × 3 levels (basic, intermediate, advanced).
 - **[Blank Blueprint](templates/blank-blueprint/)** — a three-field starting point.
 
@@ -51,7 +65,8 @@ as one `.iximx` file. The data is the result; the blueprint is how to get it aga
 ## Reproducibility
 
 Same seed + same blueprint + same exact Ixim version = the same bytes. Each folder's `metadata.json` records the
-Ixim version, the seed, the data locale and the SHA-256 of every file, so you can check what you generate.
+Ixim version, the seed, the data locale and the SHA-256 of every file, so you can check what you generate. Excel files are the one exception: an `.xlsx` records the moment it
+was created, so the cells are the same but the bytes are not.
 
 ## Each folder contains
 

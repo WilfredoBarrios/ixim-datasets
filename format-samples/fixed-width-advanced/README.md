@@ -41,6 +41,20 @@ A bank processes payroll batches in a fixed-position format with many fields, an
 
 > Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.
 
+## Complexity
+
+Counted from the blueprint; level **Advanced** ([how levels are defined](../../docs/complexity-levels.md)).
+
+| Measure | Count |
+|---|---|
+| Tables or sheets | 1 |
+| Nesting levels | 1 |
+| Fields | 19 |
+| Relations | 5 |
+| Messenger pairs | 0 |
+| Formulas | 1 |
+| Noisy fields and error scenarios | 0 |
+
 ## How to open it in Ixim
 
 1. Download the blueprint (`.iximx`) with the link above.

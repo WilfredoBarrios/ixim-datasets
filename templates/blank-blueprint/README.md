@@ -36,6 +36,20 @@ First 10 rows:
 | Ixim version | 2027.1.0 |
 | License | CC BY 4.0 · fictional data |
 
+## Complexity
+
+Counted from the blueprint; level **Basic** ([how levels are defined](../../docs/complexity-levels.md)).
+
+| Measure | Count |
+|---|---|
+| Tables or sheets | 1 |
+| Nesting levels | 1 |
+| Fields | 3 |
+| Relations | 0 |
+| Messenger pairs | 0 |
+| Formulas | 0 |
+| Noisy fields and error scenarios | 0 |
+
 ## How to open it in Ixim
 
 1. Download the blueprint (`.iximx`) with the link above.

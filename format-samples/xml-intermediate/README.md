@@ -60,6 +60,20 @@ The billing team needs test invoices whose subtotal, tax and total add up, with 
 
 > Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.
 
+## Complexity
+
+Counted from the blueprint; level **Intermediate** ([how levels are defined](../../docs/complexity-levels.md)).
+
+| Measure | Count |
+|---|---|
+| Tables or sheets | 1 |
+| Nesting levels | 2 |
+| Fields | 23 |
+| Relations | 6 |
+| Messenger pairs | 2 |
+| Formulas | 5 |
+| Noisy fields and error scenarios | 0 |
+
 ## How to open it in Ixim
 
 1. Download the blueprint (`.iximx`) with the link above.

@@ -47,6 +47,28 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 3,
+    "levels": 1,
+    "fields": 24,
+    "relations": 7,
+    "messenger_pairs": 2,
+    "formulas": 2,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "date → category": 2,
+      "foreign key": 2,
+      "category → name": 1,
+      "category → category": 1,
+      "date → time": 1
+    },
+    "messengers": {
+      "down · value": 1,
+      "up · count_records": 1
+    }
+  },
   "downloads": [
     {
       "format": "sqlite",
@@ -56,5 +78,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/sqlite-advanced/multi-table-database-with-integrity.sqlite.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/sqlite-advanced/data/multi-table-database-with-integrity.sqlite"
     }
-  ]
+  ],
+  "complexity_level": "advanced"
 }

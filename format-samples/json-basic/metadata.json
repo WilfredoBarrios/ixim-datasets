@@ -43,6 +43,22 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 1,
+    "levels": 1,
+    "fields": 6,
+    "relations": 2,
+    "messenger_pairs": 0,
+    "formulas": 0,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → name": 1,
+      "category → email": 1
+    },
+    "messengers": {}
+  },
   "downloads": [
     {
       "format": "json",
@@ -52,5 +68,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/json-basic/customer-fixture-with-stable-types.json.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/json-basic/data/customer-fixture-with-stable-types.json"
     }
-  ]
+  ],
+  "complexity_level": "basic"
 }

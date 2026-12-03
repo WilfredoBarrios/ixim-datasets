@@ -9,7 +9,7 @@
     "teachers",
     "data-science"
   ],
-  "difficulty": "advanced",
+  "difficulty": "extreme",
   "tags": [
     "sql",
     "sqlite",
@@ -65,6 +65,45 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 8,
+    "levels": 1,
+    "fields": 132,
+    "relations": 17,
+    "messenger_pairs": 28,
+    "formulas": 36,
+    "noisy_fields": 2
+  },
+  "complexity_summary": {
+    "relations": {
+      "foreign key": 9,
+      "category → category": 2,
+      "category → float": 2,
+      "category → name": 2,
+      "category → email": 1,
+      "date → date": 1
+    },
+    "messengers": {
+      "down · value": 8,
+      "up · sum": 6,
+      "up · count_records": 4,
+      "up · combine": 2,
+      "up · count": 1,
+      "up · min": 1,
+      "up · max": 1,
+      "up · average": 1,
+      "up · first": 1,
+      "up · last": 1,
+      "up · concat": 1,
+      "up · package": 1
+    }
+  },
+  "why_extreme": [
+    "**8 related tables** (PostgreSQL and SQLite) with 9 foreign keys that always resolve.",
+    "**28 messenger pairs:** order lines add up to orders, orders to customers, employees and regions; tax rates and discounts flow down from regions and promotions to every line.",
+    "**Totals that add up in cascade** across tables: 318,532 checks, 0 differences.",
+    "**36 formulas** on top of the messengers, and 8 field relations."
+  ],
   "downloads": [
     {
       "format": "sql",
@@ -82,5 +121,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/complete-store.sqlite.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/data/complete-store.sqlite"
     }
-  ]
+  ],
+  "complexity_level": "extreme"
 }

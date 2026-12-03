@@ -44,6 +44,19 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 1,
+    "levels": 1,
+    "fields": 3,
+    "relations": 0,
+    "messenger_pairs": 0,
+    "formulas": 0,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {},
+    "messengers": {}
+  },
   "downloads": [
     {
       "format": "csv",
@@ -53,5 +66,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/templates/blank-blueprint/blank-blueprint.csv.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/templates/blank-blueprint/data/blank-blueprint.csv"
     }
-  ]
+  ],
+  "complexity_level": "basic"
 }

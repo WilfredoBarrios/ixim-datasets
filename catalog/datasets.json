@@ -6,7 +6,7 @@
       "path": "datasets/01-complete-store",
       "title": "Complete Store",
       "category": "featured",
-      "difficulty": "advanced",
+      "difficulty": "extreme",
       "formats": [
         "sql",
         "sqlite"
@@ -55,6 +55,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 8,
+        "levels": 1,
+        "fields": 132,
+        "relations": 17,
+        "messenger_pairs": 28,
+        "formulas": 36,
+        "noisy_fields": 2
+      },
+      "complexity_level": "extreme",
       "description": "An online store in 8 related tables (regions, employees, promotions, products, customers, orders, order lines, payments) whose totals add up across tables.",
       "downloads": [
         {
@@ -114,6 +124,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 20,
+        "relations": 10,
+        "messenger_pairs": 0,
+        "formulas": 1,
+        "noisy_fields": 0
+      },
+      "complexity_level": "advanced",
       "description": "The orders table with noise and error scenarios turned off: every relation holds.",
       "downloads": [
         {
@@ -173,6 +193,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 20,
+        "relations": 10,
+        "messenger_pairs": 0,
+        "formulas": 1,
+        "noisy_fields": 9
+      },
+      "complexity_level": "advanced",
       "description": "The same orders, design and seed, with realistic problems added on purpose.",
       "downloads": [
         {
@@ -230,6 +260,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 3,
+        "relations": 0,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "A minimal CSV blueprint (3 fields, 10 rows) to open in Ixim and start editing.",
       "downloads": [
         {
@@ -239,6 +279,268 @@
           "data": "data/blank-blueprint.csv",
           "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/templates/blank-blueprint/blank-blueprint.csv.iximx",
           "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/templates/blank-blueprint/data/blank-blueprint.csv"
+        }
+      ]
+    },
+    {
+      "id": "extreme-every-field-type",
+      "path": "extreme/every-field-type",
+      "title": "Every field type",
+      "category": "extreme",
+      "difficulty": "extreme",
+      "formats": [
+        "csv"
+      ],
+      "audience": [
+        "developers",
+        "qa",
+        "data-science",
+        "teachers"
+      ],
+      "tags": [
+        "csv",
+        "extreme",
+        "relations",
+        "messengers"
+      ],
+      "tables": [
+        "every-field-type"
+      ],
+      "rows_per_table": {
+        "every-field-type": 1000
+      },
+      "domain": "SaaS subscriptions",
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "en_US",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 37,
+        "relations": 16,
+        "messenger_pairs": 0,
+        "formulas": 6,
+        "noisy_fields": 0
+      },
+      "complexity_level": "extreme",
+      "description": "A SaaS subscription ledger with all 20 Ixim field types in one wide table, chained relations and formulas that depend on other formulas.",
+      "downloads": [
+        {
+          "format": "csv",
+          "label": "",
+          "blueprint": "every-field-type.csv.iximx",
+          "data": "data/every-field-type.csv",
+          "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/every-field-type/every-field-type.csv.iximx",
+          "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/every-field-type/data/every-field-type.csv"
+        }
+      ]
+    },
+    {
+      "id": "extreme-multi-sheet-workbook",
+      "path": "extreme/multi-sheet-workbook",
+      "title": "Multi-sheet workbook",
+      "category": "extreme",
+      "difficulty": "extreme",
+      "formats": [
+        "xlsx"
+      ],
+      "audience": [
+        "developers",
+        "qa",
+        "data-science",
+        "teachers"
+      ],
+      "tags": [
+        "xlsx",
+        "extreme",
+        "relations",
+        "messengers"
+      ],
+      "tables": [
+        "Customers",
+        "Products",
+        "Orders",
+        "Invoices",
+        "Payments",
+        "Employees",
+        "Payroll",
+        "Inventory",
+        "Suppliers",
+        "Purchases",
+        "Shipments",
+        "Tickets"
+      ],
+      "rows_per_table": {
+        "Customers": 300,
+        "Products": 120,
+        "Orders": 1000,
+        "Invoices": 800,
+        "Payments": 800,
+        "Employees": 200,
+        "Payroll": 600,
+        "Inventory": 400,
+        "Suppliers": 80,
+        "Purchases": 500,
+        "Shipments": 700,
+        "Tickets": 900
+      },
+      "domain": "Business operations",
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "en_US",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "complexity": {
+        "tables": 12,
+        "levels": 1,
+        "fields": 76,
+        "relations": 27,
+        "messenger_pairs": 0,
+        "formulas": 21,
+        "noisy_fields": 0
+      },
+      "complexity_level": "extreme",
+      "description": "An operations workbook with 12 sheets: customers, products, orders, invoices, payments, staff, payroll, inventory, suppliers, purchases, shipments and tickets.",
+      "downloads": [
+        {
+          "format": "xlsx",
+          "label": "",
+          "blueprint": "multi-sheet-workbook.xlsx.iximx",
+          "data": "data/multi-sheet-workbook.xlsx",
+          "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/multi-sheet-workbook/multi-sheet-workbook.xlsx.iximx",
+          "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/multi-sheet-workbook/data/multi-sheet-workbook.xlsx"
+        }
+      ]
+    },
+    {
+      "id": "extreme-15-level-nested-document",
+      "path": "extreme/15-level-nested-document",
+      "title": "15-level nested document",
+      "category": "extreme",
+      "difficulty": "extreme",
+      "formats": [
+        "json"
+      ],
+      "audience": [
+        "developers",
+        "qa",
+        "data-science",
+        "teachers"
+      ],
+      "tags": [
+        "json",
+        "extreme",
+        "relations",
+        "messengers"
+      ],
+      "tables": [
+        "15-level-nested-document"
+      ],
+      "rows_per_table": {
+        "15-level-nested-document": 100
+      },
+      "domain": "Corporate cost roll-up",
+      "levels": 15,
+      "messenger_pairs": 57,
+      "seed": 2026,
+      "data_locale": "en_US",
+      "dirty_data": false,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 15,
+        "fields": 220,
+        "relations": 16,
+        "messenger_pairs": 57,
+        "formulas": 58,
+        "noisy_fields": 0
+      },
+      "complexity_level": "extreme",
+      "description": "A company cost roll-up nested 15 levels deep: an hourly rate flows down every level and hours, costs and task counts add up through all of them.",
+      "downloads": [
+        {
+          "format": "json",
+          "label": "",
+          "blueprint": "15-level-nested-document.json.iximx",
+          "data": "data/15-level-nested-document.json",
+          "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/15-level-nested-document/15-level-nested-document.json.iximx",
+          "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/15-level-nested-document/data/15-level-nested-document.json"
+        }
+      ]
+    },
+    {
+      "id": "extreme-ml-ready-imbalanced",
+      "path": "extreme/ml-ready-imbalanced",
+      "title": "ML-ready imbalanced",
+      "category": "extreme",
+      "difficulty": "extreme",
+      "formats": [
+        "parquet"
+      ],
+      "audience": [
+        "developers",
+        "qa",
+        "data-science",
+        "teachers"
+      ],
+      "tags": [
+        "parquet",
+        "extreme",
+        "relations",
+        "messengers"
+      ],
+      "tables": [
+        "ml-ready-imbalanced"
+      ],
+      "rows_per_table": {
+        "ml-ready-imbalanced": 2000
+      },
+      "domain": "Fraud detection",
+      "levels": 1,
+      "messenger_pairs": 0,
+      "seed": 2026,
+      "data_locale": "en_US",
+      "dirty_data": true,
+      "ixim_version": "2027.1.0",
+      "dataset_version": "0.1.0",
+      "status": "preview",
+      "license": "CC-BY-4.0",
+      "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 27,
+        "relations": 15,
+        "messenger_pairs": 0,
+        "formulas": 8,
+        "noisy_fields": 2
+      },
+      "complexity_level": "extreme",
+      "description": "Card transactions for fraud detection: a rare class of exactly 1%, numeric and categorical features that depend on it, engineered features and controlled missing values.",
+      "downloads": [
+        {
+          "format": "parquet",
+          "label": "",
+          "blueprint": "ml-ready-imbalanced.parquet.iximx",
+          "data": "data/ml-ready-imbalanced.parquet",
+          "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/ml-ready-imbalanced/ml-ready-imbalanced.parquet.iximx",
+          "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/ml-ready-imbalanced/data/ml-ready-imbalanced.parquet"
         }
       ]
     },
@@ -277,6 +579,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 7,
+        "relations": 2,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "An online store's operations team exports its orders to CSV and opens them in Excel before importing them. Excel strips the leading zeros from postal codes and order numbers, and the importer receives different codes than the store sent. With this file you test your importer against those cases from day one.",
       "downloads": [
         {
@@ -324,6 +636,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 16,
+        "relations": 9,
+        "messenger_pairs": 0,
+        "formulas": 1,
+        "noisy_fields": 0
+      },
+      "complexity_level": "intermediate",
       "description": "An online store's QA team must test the module that imports orders from CSV files. With random data, tests fail for the wrong reason: a cancelled order with a rating, a delivery before the order, or a “Business” customer paying cash. Here every order is logically correct, so any failure belongs to the importer.",
       "downloads": [
         {
@@ -371,6 +693,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 20,
+        "relations": 10,
+        "messenger_pairs": 0,
+        "formulas": 1,
+        "noisy_fields": 5
+      },
+      "complexity_level": "advanced",
       "description": "An online store's data team receives thousands of orders by CSV every night. One duplicated row, an extra column or a blank line stops the load halfway and leaves the database inconsistent. This file brings those defects on purpose, at a percentage you choose, on data that is otherwise consistent.",
       "downloads": [
         {
@@ -418,6 +750,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 6,
+        "relations": 2,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "A bioinformatics team receives lab results in tab-separated files and feeds them to a pipeline that tolerates neither mixed types nor decimal commas. Building clean test files by hand takes hours. This one generates results with consistent decimals and dates, ready for the pipeline.",
       "downloads": [
         {
@@ -465,6 +807,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 13,
+        "relations": 6,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "intermediate",
       "description": "The clinical lab wants to test the results importer with believable samples: each analyte comes with its sample type, a repeated result carries its reason and the result never arrives before the collection. Random data breaks those rules and nobody knows whether the failure is in the system or in the file.",
       "downloads": [
         {
@@ -512,6 +864,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 19,
+        "relations": 7,
+        "messenger_pairs": 0,
+        "formulas": 1,
+        "noisy_fields": 4
+      },
+      "complexity_level": "advanced",
       "description": "The lab system exports TSV with broken rows, the odd repeated sample and missing barcodes. Your ETL has to survive all of it without losing a single sample. This dataset reproduces those defects at the proportions you control, on results that are otherwise consistent.",
       "downloads": [
         {
@@ -559,6 +921,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 7,
+        "relations": 2,
+        "messenger_pairs": 0,
+        "formulas": 1,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "An ERP consultant is preparing a demo and needs a quotes sheet where dates are dates, numbers are numbers and the subtotal matches quantity and price. Building it by hand takes an afternoon and a value always slips in as text.",
       "downloads": [
         {
@@ -606,6 +978,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 14,
+        "relations": 6,
+        "messenger_pairs": 0,
+        "formulas": 2,
+        "noisy_fields": 0
+      },
+      "complexity_level": "intermediate",
       "description": "The ERP's test quotes have discounts that don't match the customer type, validity dates before the quote and statuses that don't match the dates. The consultant loses hours chasing false errors. Here everything adds up: if something fails, it's the system.",
       "downloads": [
         {
@@ -655,6 +1037,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 2,
+        "levels": 1,
+        "fields": 20,
+        "relations": 7,
+        "messenger_pairs": 0,
+        "formulas": 2,
+        "noisy_fields": 4
+      },
+      "complexity_level": "advanced",
       "description": "An auditor receives a workbook with customers and quotes and must detect duplicates, blank rows, broken formulas and hidden rows nobody sees. To test their tool they need a workbook full of those known problems, on consistent data.",
       "downloads": [
         {
@@ -702,6 +1094,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 6,
+        "relations": 2,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "An API developer needs a customer file for tests, and hand-made fixtures change type from one record to the next: a number here, text there, a null where it shouldn't be. The strict deserializer fails and nobody knows whether it's the API or the file. This JSON has the same type in every field of every record.",
       "downloads": [
         {
@@ -749,6 +1151,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 2,
+        "fields": 21,
+        "relations": 3,
+        "messenger_pairs": 3,
+        "formulas": 6,
+        "noisy_fields": 0
+      },
+      "complexity_level": "intermediate",
       "description": "The orders API QA team needs orders whose totals match their lines to the cent. By hand, a subtotal that doesn't add up its lines or a discount that changes from line to line makes tests fail for the wrong reason. Here every total comes from its lines.",
       "downloads": [
         {
@@ -796,6 +1208,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 3,
+        "fields": 23,
+        "relations": 7,
+        "messenger_pairs": 2,
+        "formulas": 3,
+        "noisy_fields": 4
+      },
+      "complexity_level": "advanced",
       "description": "The integrations team builds a service that receives customers with their orders and each order's lines in a single JSON, and must handle valid files, but broken ones too. This one brings three levels with totals that add up end to end and errors at the percentage you decide.",
       "downloads": [
         {
@@ -843,6 +1265,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 6,
+        "relations": 1,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "A data engineer feeds an ingestion pipeline that expects one valid JSON per line. Hand-made test files break with an unescaped line break or an extra comma. Here every line is a valid event with the same types.",
       "downloads": [
         {
@@ -890,6 +1322,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 12,
+        "relations": 5,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "intermediate",
       "description": "The product team analyzes purchase and search events, but the test data mixes everything up: “search” events with an amount, or “purchase” without a product. Analytics queries return nonsense. Here the event type decides which fields carry a value.",
       "downloads": [
         {
@@ -937,6 +1379,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 2,
+        "fields": 20,
+        "relations": 8,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 4
+      },
+      "complexity_level": "advanced",
       "description": "A single line with truncated JSON stops the ingestion of millions of events, and a schema change halfway through the file breaks the data lake's automatic inference. The data team needs files with those defects on purpose to test that the pipeline isolates them and keeps going.",
       "downloads": [
         {
@@ -984,6 +1436,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 7,
+        "relations": 1,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "The integrations team receives invoices in XML, and company names bring &, <, accents and quotes that break strict parsers when someone forgets to escape them. This file brings them on purpose and properly escaped, to test that your parser survives them.",
       "downloads": [
         {
@@ -1031,6 +1493,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 2,
+        "fields": 23,
+        "relations": 6,
+        "messenger_pairs": 2,
+        "formulas": 5,
+        "noisy_fields": 0
+      },
+      "complexity_level": "advanced",
       "description": "The billing team needs test invoices whose subtotal, tax and total add up, with due dates after the issue date and void invoices with their reason. Random data breaks those rules and tests fail without anyone knowing why.",
       "downloads": [
         {
@@ -1078,6 +1550,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 2,
+        "fields": 23,
+        "relations": 6,
+        "messenger_pairs": 2,
+        "formulas": 4,
+        "noisy_fields": 4
+      },
+      "complexity_level": "advanced",
       "description": "An enterprise message queue stops when an invoice arrives with a missing element, a duplicated node or an unclosed tag. The middleware team needs a batch with those known errors to test validation and quarantine, on invoices that are otherwise correct.",
       "downloads": [
         {
@@ -1124,6 +1606,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 6,
+        "relations": 1,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "A platform team starts its local environments from a YAML file of services, and a value like NO or on is read as a boolean by accident, or a port arrives as text. The environment doesn't come up and the morning is lost. This file brings clean, consistent types.",
       "downloads": [
         {
@@ -1170,6 +1662,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 13,
+        "relations": 7,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "intermediate",
       "description": "Development and production aren't configured the same: production has more replicas, TLS enabled and WARN logs. Random test files mix DEBUG in production and a single replica on a critical cluster. Here the environment decides how each service is configured.",
       "downloads": [
         {
@@ -1216,6 +1718,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 2,
+        "fields": 20,
+        "relations": 8,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 4
+      },
+      "complexity_level": "advanced",
       "description": "A deployment pipeline was never tested against broken manifests, and the first YAML with bad indentation or a repeated key stops the whole deployment. The SRE team needs a batch with those known errors, on configurations that are otherwise correct.",
       "downloads": [
         {
@@ -1263,6 +1775,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 6,
+        "relations": 2,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "A developer needs to populate a test database for their store, and hand-written scripts fail: an extra comma, an unquoted string, a type that doesn't exist in their engine. This script creates the table and fills it with properly escaped values.",
       "downloads": [
         {
@@ -1312,6 +1834,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 2,
+        "levels": 1,
+        "fields": 18,
+        "relations": 5,
+        "messenger_pairs": 1,
+        "formulas": 2,
+        "noisy_fields": 0
+      },
+      "complexity_level": "advanced",
       "description": "The backend team needs related customers and orders: every order must point to an existing customer, and delivery can't come before the order. With hand-made data, the foreign key constraint fails or the data makes no sense.",
       "downloads": [
         {
@@ -1363,6 +1895,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 3,
+        "levels": 1,
+        "fields": 24,
+        "relations": 7,
+        "messenger_pairs": 2,
+        "formulas": 3,
+        "noisy_fields": 0
+      },
+      "complexity_level": "advanced",
       "description": "The team is migrating a database and needs a three-table schema with believable data, to test the different dialects and verify that the constraints hold. Writing it by hand, with its keys and ranges, takes days.",
       "downloads": [
         {
@@ -1410,6 +1952,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 6,
+        "relations": 1,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "A mobile inspections app stores everything in SQLite, and the team needs a file with test data to open directly, without running scripts. This file comes with the table created and filled.",
       "downloads": [
         {
@@ -1459,6 +2011,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 2,
+        "levels": 1,
+        "fields": 16,
+        "relations": 5,
+        "messenger_pairs": 1,
+        "formulas": 1,
+        "noisy_fields": 0
+      },
+      "complexity_level": "intermediate",
       "description": "Each inspector makes visits, and the app must show the outcome and end time only for completed visits. With random data there are pending visits with an outcome or end times before the start. Here every visit is consistent.",
       "downloads": [
         {
@@ -1510,6 +2072,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 3,
+        "levels": 1,
+        "fields": 24,
+        "relations": 7,
+        "messenger_pairs": 2,
+        "formulas": 2,
+        "noisy_fields": 0
+      },
+      "complexity_level": "advanced",
       "description": "The team tests the app's sync against a database with three tables, foreign keys and consistent empty values, and wants a file that opens without errors. Building it by hand is slow and error-prone.",
       "downloads": [
         {
@@ -1556,6 +2128,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 6,
+        "relations": 2,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "A data engineer exports sales to a data lake, and the CSV files lose their types: amounts lose precision and dates become text. This Parquet keeps exact decimals and dates with their type.",
       "downloads": [
         {
@@ -1602,6 +2184,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 12,
+        "relations": 5,
+        "messenger_pairs": 0,
+        "formulas": 1,
+        "noisy_fields": 0
+      },
+      "complexity_level": "intermediate",
       "description": "The analytics team calculates revenue and can't trust columns where the sales rep is missing for no reason or the total doesn't match units × price. Here the total is calculated and nulls are real nulls, with a business reason.",
       "downloads": [
         {
@@ -1648,6 +2240,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 19,
+        "relations": 7,
+        "messenger_pairs": 0,
+        "formulas": 1,
+        "noisy_fields": 2
+      },
+      "complexity_level": "advanced",
       "description": "The data science team trains and validates a cleaning pipeline; it needs a realistic dataset with controlled noise (missing values and outliers) and exact types, not a perfect file. Here the noise is configurable and reproducible.",
       "downloads": [
         {
@@ -1694,6 +2296,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 6,
+        "relations": 0,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "A data scientist needs a feature matrix to test their code with np.load, with no cleaning or conversion. This NPY file is a flat numeric array with a single type.",
       "downloads": [
         {
@@ -1740,6 +2352,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 11,
+        "relations": 3,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "intermediate",
       "description": "To train a classifier you need the features and the churn label, and the label must carry signal: basic-plan customers churn more than premium ones. Random data has no signal and the model learns nothing.",
       "downloads": [
         {
@@ -1786,6 +2408,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 19,
+        "relations": 6,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "advanced",
       "description": "A machine learning team needs a set with dates, missing values and several arrays to test its preprocessing: imputation, scaling and train/test split. Building it by hand with statistical sense takes days.",
       "downloads": [
         {
@@ -1832,6 +2464,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 6,
+        "relations": 2,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "A back-office team tests its PDF reader with account statements, but real documents carry personal data and hand-made ones are few and repetitive. This PDF has a clear table with fictitious data.",
       "downloads": [
         {
@@ -1878,6 +2520,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 11,
+        "relations": 4,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "intermediate",
       "description": "Testing reconciliation needs transactions where a debit has no credit and vice versa, and the description matches the transaction type. With random data a purchase shows up as a deposit and nothing adds up.",
       "downloads": [
         {
@@ -1924,6 +2576,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 17,
+        "relations": 7,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "advanced",
       "description": "A data extraction project needs many pages with the same structure, with a card per record, to measure how well its OCR reads them. Producing them by hand is unthinkable.",
       "downloads": [
         {
@@ -1971,6 +2633,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 6,
+        "relations": 1,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "The HR team needs to test its document reader with employment certificates. Real PDFs carry personal data and hand-made ones are few and all alike. Here every certificate has a letterhead, text with different data and a signature, all fictitious.",
       "downloads": [
         {
@@ -2018,6 +2690,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 10,
+        "relations": 5,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "intermediate",
       "description": "The collections team tests receipt reading, but with random data a voided receipt shows a payment date and amounts have nothing to do with the concept. Here every receipt is consistent.",
       "downloads": [
         {
@@ -2065,6 +2747,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 2,
+        "fields": 24,
+        "relations": 8,
+        "messenger_pairs": 2,
+        "formulas": 4,
+        "noisy_fields": 0
+      },
+      "complexity_level": "advanced",
       "description": "The billing team needs hundreds of test invoices with a header, several product lines, totals that add up and a signature, to train its document reading system. Making them by hand takes days and the totals never match. Here every invoice brings its lines and its calculated totals.",
       "downloads": [
         {
@@ -2112,6 +2804,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 0,
+        "relations": 0,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "An operations team tests its log analyzer, and production logs carry sensitive data and are hard to reproduce. This log has a fixed, believable format with fictitious data.",
       "downloads": [
         {
@@ -2159,6 +2861,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 0,
+        "relations": 0,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "Testing a monitoring dashboard needs requests with a believable method, path and status code. Random logs mix a DELETE on an image or a 204 response with a body.",
       "downloads": [
         {
@@ -2206,6 +2918,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 0,
+        "relations": 0,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "A security and operations team rehearses incident detection: it needs a log excerpt where a service produces a burst of errors within minutes. Building it by hand with temporal sense takes hours.",
       "downloads": [
         {
@@ -2253,6 +2975,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 6,
+        "relations": 1,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "basic",
       "description": "A legacy system only reads files where each field takes exact positions: a one-character shift moves all the data. This file respects every position, padding and aligning as the system requires.",
       "downloads": [
         {
@@ -2300,6 +3032,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 12,
+        "relations": 5,
+        "messenger_pairs": 0,
+        "formulas": 0,
+        "noisy_fields": 0
+      },
+      "complexity_level": "intermediate",
       "description": "The payroll system checks that the salary is within its job's range and that there is no termination date if the employee is active. With random data the system rejects the whole batch.",
       "downloads": [
         {
@@ -2347,6 +3089,16 @@
       "status": "preview",
       "license": "CC-BY-4.0",
       "fictional": true,
+      "complexity": {
+        "tables": 1,
+        "levels": 1,
+        "fields": 19,
+        "relations": 5,
+        "messenger_pairs": 0,
+        "formulas": 1,
+        "noisy_fields": 0
+      },
+      "complexity_level": "advanced",
       "description": "A bank processes payroll batches in a fixed-position format with many fields, and one misplaced column rejects the whole batch. The team wants to test its load with a consistent batch that has the format's quirks.",
       "downloads": [
         {

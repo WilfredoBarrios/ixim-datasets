@@ -1,0 +1,87 @@
+{
+  "id": "extreme-15-level-nested-document",
+  "title": "15-level nested document",
+  "description": "A company cost roll-up nested 15 levels deep: an hourly rate flows down every level and hours, costs and task counts add up through all of them.",
+  "category": "extreme",
+  "audience": [
+    "developers",
+    "qa",
+    "data-science",
+    "teachers"
+  ],
+  "difficulty": "extreme",
+  "tags": [
+    "json",
+    "extreme",
+    "relations",
+    "messengers"
+  ],
+  "formats": [
+    "json"
+  ],
+  "tables": [
+    "15-level-nested-document"
+  ],
+  "rows_per_table": {
+    "15-level-nested-document": 100
+  },
+  "levels": 15,
+  "messenger_pairs": 57,
+  "seed": 2026,
+  "data_locale": "en_US",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "sha256": {
+    "15-level-nested-document.json.iximx": "2d377bf0185930d9780742f56dbdbc441ff7fa42a92b698326eb246a2370eb7b",
+    "data/15-level-nested-document.json": "ebf0db7971d4aefbc070cae5616a5e9674b0e039476329f13f1231daf051e08c",
+    "preview/blueprint.png": "3514881fb94c6d60a804a5f13c11dc976838dea0cd0507394968c975c1fe4d8f"
+  },
+  "domain": "Corporate cost roll-up",
+  "complexity": {
+    "tables": 1,
+    "levels": 15,
+    "fields": 220,
+    "relations": 16,
+    "messenger_pairs": 57,
+    "formulas": 58,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → category": 14,
+      "category → integer": 2
+    },
+    "messengers": {
+      "up · sum": 41,
+      "down · value": 14,
+      "up · count_records": 1,
+      "up · max": 1
+    }
+  },
+  "why_extreme": [
+    "**15 levels of nesting** (the root plus 14 objects and lists), the deepest tree Ixim allows by default.",
+    "**A value that flows down 14 levels:** the industry decides the hourly rate at the root, and every level receives it from its parent through a messenger pair.",
+    "**Totals that add up 14 levels:** hours, cost and task count rise from the tasks to the root, summed at every level by chained messenger pairs.",
+    "**A relation on every level:** each name decides its code, each task its hours and status.",
+    "Every record checks out: the audit recomputes every total at every level."
+  ],
+  "downloads": [
+    {
+      "format": "json",
+      "label": "",
+      "blueprint": "15-level-nested-document.json.iximx",
+      "data": "data/15-level-nested-document.json",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/15-level-nested-document/15-level-nested-document.json.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/15-level-nested-document/data/15-level-nested-document.json"
+    }
+  ],
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "complexity_level": "extreme"
+}

@@ -45,6 +45,26 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 2,
+    "levels": 1,
+    "fields": 16,
+    "relations": 5,
+    "messenger_pairs": 1,
+    "formulas": 1,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "date → category": 2,
+      "category → name": 1,
+      "date → time": 1,
+      "foreign key": 1
+    },
+    "messengers": {
+      "down · value": 1
+    }
+  },
   "downloads": [
     {
       "format": "sqlite",
@@ -54,5 +74,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/sqlite-intermediate/visits-that-make-sense.sqlite.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/sqlite-intermediate/data/visits-that-make-sense.sqlite"
     }
-  ]
+  ],
+  "complexity_level": "intermediate"
 }

@@ -40,6 +40,20 @@ The ERP's test quotes have discounts that don't match the customer type, validit
 
 > Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.
 
+## Complexity
+
+Counted from the blueprint; level **Intermediate** ([how levels are defined](../../docs/complexity-levels.md)).
+
+| Measure | Count |
+|---|---|
+| Tables or sheets | 1 |
+| Nesting levels | 1 |
+| Fields | 14 |
+| Relations | 6 |
+| Messenger pairs | 0 |
+| Formulas | 2 |
+| Noisy fields and error scenarios | 0 |
+
 ## How to open it in Ixim
 
 1. Download the blueprint (`.iximx`) with the link above.

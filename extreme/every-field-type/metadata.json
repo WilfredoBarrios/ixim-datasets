@@ -1,0 +1,94 @@
+{
+  "id": "extreme-every-field-type",
+  "title": "Every field type",
+  "description": "A SaaS subscription ledger with all 20 Ixim field types in one wide table, one-to-many relations and formulas that depend on other formulas.",
+  "category": "extreme",
+  "audience": [
+    "developers",
+    "qa",
+    "data-science",
+    "teachers"
+  ],
+  "difficulty": "extreme",
+  "tags": [
+    "csv",
+    "extreme",
+    "relations",
+    "messengers"
+  ],
+  "formats": [
+    "csv"
+  ],
+  "tables": [
+    "every-field-type"
+  ],
+  "rows_per_table": {
+    "every-field-type": 1000
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "en_US",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "notes": "City, state and ZIP code show the three location types; they are drawn independently, because a coherent city, state and ZIP needs a country catalog installed in Ixim.",
+  "sha256": {
+    "data/every-field-type.csv": "dc452b382a929cb57634e53f828f70297c727f49ac2676f50b8f2b28c84593a1",
+    "every-field-type.csv.iximx": "a792ca31b2555015cb6005cbe8a41217e35a0c6877fa04cd9370f23f431ff596",
+    "preview/blueprint.png": "af38acc1e3e0ba49cea5679734406293da94fdb38583e16b8d6a72aa7628bb86"
+  },
+  "domain": "SaaS subscriptions",
+  "complexity": {
+    "tables": 1,
+    "levels": 1,
+    "fields": 37,
+    "relations": 16,
+    "messenger_pairs": 0,
+    "formulas": 6,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → integer": 3,
+      "category → float": 2,
+      "category → name": 1,
+      "category → category": 1,
+      "category → time": 1,
+      "category → boolean": 1,
+      "category → text": 1,
+      "boolean → category": 1,
+      "date → integer": 1,
+      "boolean → decimal": 1,
+      "date → date": 1,
+      "date → datetime": 1,
+      "category → email": 1
+    },
+    "messengers": {}
+  },
+  "why_extreme": [
+    "**All 20 field types** in one table: text, name, email, phone, date, datetime, time, integer, float, price, boolean, category, region, city, postal code, UUID, company, address, sequence and regex.",
+    "**One source, many receivers:** the plan decides six fields at once (seats, price per seat, support tier, priority support, SLA hours and support start); the billing cycle decides three; the signup date decides the renewal, the last login and the onboarding calls.",
+    "**Relations from every kind of source:** category, boolean and date sources, with integer, decimal, boolean, category, time, date, datetime, text and email targets.",
+    "**Formulas on formulas:** list price → discount → net → billed amount → sales tax → invoice total.",
+    "The email follows the contact name and every phone is in the fictional 555-0100 to 555-0199 range."
+  ],
+  "downloads": [
+    {
+      "format": "csv",
+      "label": "",
+      "blueprint": "every-field-type.csv.iximx",
+      "data": "data/every-field-type.csv",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/every-field-type/every-field-type.csv.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/every-field-type/data/every-field-type.csv"
+    }
+  ],
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "complexity_level": "extreme"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "extreme-multi-sheet-workbook",
+  "title": "Multi-sheet workbook",
+  "description": "An operations workbook with 12 sheets: customers, products, orders, invoices, payments, staff, payroll, inventory, suppliers, purchases, shipments and tickets.",
+  "category": "extreme",
+  "audience": [
+    "developers",
+    "qa",
+    "data-science",
+    "teachers"
+  ],
+  "difficulty": "extreme",
+  "tags": [
+    "xlsx",
+    "extreme",
+    "relations",
+    "messengers"
+  ],
+  "formats": [
+    "xlsx"
+  ],
+  "tables": [
+    "Customers",
+    "Products",
+    "Orders",
+    "Invoices",
+    "Payments",
+    "Employees",
+    "Payroll",
+    "Inventory",
+    "Suppliers",
+    "Purchases",
+    "Shipments",
+    "Tickets"
+  ],
+  "rows_per_table": {
+    "Customers": 300,
+    "Products": 120,
+    "Orders": 1000,
+    "Invoices": 800,
+    "Payments": 800,
+    "Employees": 200,
+    "Payroll": 600,
+    "Inventory": 400,
+    "Suppliers": 80,
+    "Purchases": 500,
+    "Shipments": 700,
+    "Tickets": 900
+  },
+  "levels": 1,
+  "messenger_pairs": 0,
+  "seed": 2026,
+  "data_locale": "en_US",
+  "ixim_version": "2027.1.0",
+  "dataset_version": "0.1.0",
+  "status": "preview",
+  "license": "CC-BY-4.0",
+  "fictional": true,
+  "dirty_data": false,
+  "sha256": {
+    "data/multi-sheet-workbook.xlsx": "f5e83b00b92e6fafcb27479f52d90056cb8841118216916b10672346531fd1bc",
+    "multi-sheet-workbook.xlsx.iximx": "2c34da5d42cbaa2081f57d662b6e64ed7a62f8ff645019d35ac1b29ac48bac5b",
+    "preview/blueprint.png": "726338adead30e1a73a05a74e5c52a1dc7f3040b666bced5874daa750a4b0dcc"
+  },
+  "domain": "Business operations",
+  "complexity": {
+    "tables": 12,
+    "levels": 1,
+    "fields": 76,
+    "relations": 27,
+    "messenger_pairs": 0,
+    "formulas": 21,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → integer": 12,
+      "category → float": 11,
+      "category → boolean": 4
+    },
+    "messengers": {}
+  },
+  "why_extreme": [
+    "**12 sheets in one workbook**, each with its own fields, rows and rules.",
+    "**27 relations:** on every sheet, a weighted category decides two or three other fields (ranges, fixed rates and yes/no percentages).",
+    "**Formula chains on every sheet:** subtotal → tax → total, salary → bonus → total compensation, gross → withholding → net pay, and more.",
+    "**Weighted categories everywhere:** segments, channels, terms, methods, tiers and severities with their own shares."
+  ],
+  "downloads": [
+    {
+      "format": "xlsx",
+      "label": "",
+      "blueprint": "multi-sheet-workbook.xlsx.iximx",
+      "data": "data/multi-sheet-workbook.xlsx",
+      "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/multi-sheet-workbook/multi-sheet-workbook.xlsx.iximx",
+      "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/multi-sheet-workbook/data/multi-sheet-workbook.xlsx"
+    }
+  ],
+  "preview": {
+    "blueprint": "preview/blueprint.png",
+    "data": "README.md#data-preview"
+  },
+  "complexity_level": "extreme"
+}

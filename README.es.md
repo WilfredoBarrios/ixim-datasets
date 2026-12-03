@@ -21,6 +21,18 @@ tuyos. Todo es sintético: ninguna persona, empresa ni transacción real.
 | <a href="datasets/02-dirty-data-lab/dirty/"><img src="datasets/02-dirty-data-lab/dirty/preview/blueprint.png" width="160" alt="Dirty Data Lab"></a> | **[Dirty Data Lab](datasets/02-dirty-data-lab/)**: los mismos pedidos, limpios y sucios | [⬇ .iximx (limpio)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/clean/dirty-data-lab-clean.csv.iximx) · [⬇ .iximx (sucio)](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/dirty/dirty-data-lab-dirty.csv.iximx) |
 | <a href="templates/blank-blueprint/"><img src="templates/blank-blueprint/preview/blueprint.png" width="160" alt="Blank Blueprint"></a> | **[Plano en blanco](templates/blank-blueprint/)**: un punto de partida de tres campos | [⬇ .iximx](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/templates/blank-blueprint/blank-blueprint.csv.iximx) |
 
+## 🔥 Casos extremos
+
+Archivos pequeños, planos extremos: anidación profunda, muchas tablas u hojas, un campo que decide muchos otros y valores que viajan entre niveles con pares de mensajeros. Cada caso está auditado: 0 incoherencias. [Cómo se miden los niveles →](docs/complexity-levels.es.md)
+
+| | Formato | Caso | Por qué es extremo | Nivel | Números clave | Plano |
+|---|---|---|---|---|---|---|
+| <a href="datasets/01-complete-store/"><img src="datasets/01-complete-store/preview/blueprint.png" width="140" alt="Complete Store"></a> | SQL + SQLite | **[Complete Store](datasets/01-complete-store/)** | 8 tablas relacionadas cuyos totales cuadran en cascada con pares de mensajeros | ![Extreme](https://img.shields.io/badge/level-Extreme-d73a49) | 8 tablas · 28 pares de mensajeros | [⬇ .iximx](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/01-complete-store/complete-store.sql.iximx) |
+| <a href="extreme/15-level-nested-document/"><img src="extreme/15-level-nested-document/preview/blueprint.png" width="140" alt="15-level nested document"></a> | JSON | **[15-level nested document](extreme/15-level-nested-document/)** | Una tarifa baja 14 niveles y los totales suben 14 niveles | ![Extreme](https://img.shields.io/badge/level-Extreme-d73a49) | 15 niveles · 57 pares de mensajeros | [⬇ .iximx](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/15-level-nested-document/15-level-nested-document.json.iximx) |
+| <a href="extreme/every-field-type/"><img src="extreme/every-field-type/preview/blueprint.png" width="140" alt="Every field type"></a> | CSV | **[Every field type](extreme/every-field-type/)** | Los 20 tipos de campo, 16 relaciones y una cadena de seis fórmulas | ![Extreme](https://img.shields.io/badge/level-Extreme-d73a49) | 20 tipos de campo · 16 relaciones | [⬇ .iximx](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/every-field-type/every-field-type.csv.iximx) |
+| <a href="extreme/multi-sheet-workbook/"><img src="extreme/multi-sheet-workbook/preview/blueprint.png" width="140" alt="Multi-sheet workbook"></a> | Excel (XLSX) | **[Multi-sheet workbook](extreme/multi-sheet-workbook/)** | 12 hojas, cada una con sus relaciones y cadenas de fórmulas | ![Extreme](https://img.shields.io/badge/level-Extreme-d73a49) | 12 hojas · 27 relaciones · 21 fórmulas | [⬇ .iximx](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/multi-sheet-workbook/multi-sheet-workbook.xlsx.iximx) |
+| <a href="extreme/ml-ready-imbalanced/"><img src="extreme/ml-ready-imbalanced/preview/blueprint.png" width="140" alt="ML-ready imbalanced"></a> | Parquet | **[ML-ready imbalanced](extreme/ml-ready-imbalanced/)** | Una clase rara del 1 % que decide diez variables, más variables derivadas | ![Extreme](https://img.shields.io/badge/level-Extreme-d73a49) | clase rara del 1 % · 15 relaciones · 8 fórmulas | [⬇ .iximx](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/extreme/ml-ready-imbalanced/ml-ready-imbalanced.parquet.iximx) |
+
 ## Elige según tu perfil
 
 | Eres… | Empieza por | Por qué |
@@ -36,6 +48,8 @@ tuyos. Todo es sintético: ninguna persona, empresa ni transacción real.
   pedidos suben desde sus líneas y los impuestos y descuentos bajan desde regiones y promociones.
 - **[Dirty Data Lab](datasets/02-dirty-data-lab/)**: una tabla de pedidos en CSV y XLSX, generada limpia y sucia con
   el mismo plano y la misma semilla.
+- **[Casos extremos](#-casos-extremos)**: cuatro archivos pequeños con planos extremos: 15 niveles de
+  anidación, los 20 tipos de campo, 12 hojas y una clase rara del 1 %.
 - **[Ejemplos de formato](CATALOG.md)**: 45 ejemplos, 15 formatos × 3 niveles (básico, intermedio, avanzado).
 - **[Plano en blanco](templates/blank-blueprint/)**: un punto de partida de tres campos.
 
@@ -53,7 +67,8 @@ en un solo archivo `.iximx`. Los datos son el resultado; el plano es cómo volve
 
 Misma semilla + mismo plano + misma versión exacta de Ixim = los mismos bytes. El `metadata.json` de cada carpeta
 anota la versión de Ixim, la semilla, el idioma regional de los datos y el SHA-256 de cada archivo, para que puedas
-comprobar lo que generas.
+comprobar lo que generas. Los archivos de Excel son la excepción: un `.xlsx` anota el momento en que se creó,
+así que las celdas son las mismas pero los bytes no.
 
 ## Cada carpeta contiene
 

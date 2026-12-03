@@ -43,6 +43,22 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 1,
+    "levels": 1,
+    "fields": 6,
+    "relations": 2,
+    "messenger_pairs": 0,
+    "formulas": 0,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {
+      "category → float": 1,
+      "category → category": 1
+    },
+    "messengers": {}
+  },
   "downloads": [
     {
       "format": "tsv",
@@ -52,5 +68,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/tsv-basic/results-ready-for-your-pipeline.tsv.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/tsv-basic/data/results-ready-for-your-pipeline.tsv"
     }
-  ]
+  ],
+  "complexity_level": "basic"
 }

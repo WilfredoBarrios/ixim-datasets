@@ -39,6 +39,20 @@ The integrations team receives invoices in XML, and company names bring &, <, ac
 
 > Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.
 
+## Complexity
+
+Counted from the blueprint; level **Basic** ([how levels are defined](../../docs/complexity-levels.md)).
+
+| Measure | Count |
+|---|---|
+| Tables or sheets | 1 |
+| Nesting levels | 1 |
+| Fields | 7 |
+| Relations | 1 |
+| Messenger pairs | 0 |
+| Formulas | 0 |
+| Noisy fields and error scenarios | 0 |
+
 ## How to open it in Ixim
 
 1. Download the blueprint (`.iximx`) with the link above.

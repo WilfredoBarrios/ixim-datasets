@@ -43,6 +43,19 @@
     "blueprint": "preview/blueprint.png",
     "data": "README.md#data-preview"
   },
+  "complexity": {
+    "tables": 1,
+    "levels": 1,
+    "fields": 0,
+    "relations": 0,
+    "messenger_pairs": 0,
+    "formulas": 0,
+    "noisy_fields": 0
+  },
+  "complexity_summary": {
+    "relations": {},
+    "messengers": {}
+  },
   "downloads": [
     {
       "format": "log",
@@ -52,5 +65,6 @@
       "blueprint_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/log-advanced/incident-with-a-burst-of-errors.log.iximx",
       "data_url": "https://github.com/WilfredoBarrios/ixim-datasets/raw/main/format-samples/log-advanced/data/incident-with-a-burst-of-errors.log"
     }
-  ]
+  ],
+  "complexity_level": "basic"
 }
