@@ -33,8 +33,8 @@
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "data/features-and-label.npz": "94b5644875a82a40cf78174d912700389ca0866c83617690319544048d147539",
-    "features-and-label.numpy.iximx": "233b5e96d74070fc2767361254f58b469823578e0c764a37b71bc2af8e984a39",
+    "data/features-and-label.npz": "5c9ad21fe14c50dfc5faf53e02e7a17a0182ae02e4ef03c0a42c8f6a89eb87fc",
+    "features-and-label.numpy.iximx": "3833b7da8f7228a6c86770a6034647f37f49472674f9a6086a9882387a81610f",
     "preview/blueprint.png": "f82f178cf69730fd5875c3f31227d2457071395ad3b4ccc4ff53ce448e1fc89b"
   },
   "domain": "Machine learning",

@@ -12,12 +12,12 @@ First record:
 
 ```json
 {
-  "cliente_id": "985ede05-1d22-4aa8-9b2c-4feb7c6f87ee",
+  "cliente_id": "bb1dfc42-38b0-436e-be66-a0876d826383",
   "sexo": "Femenino",
-  "cliente": "Florencia Torres",
-  "correo": "florencia.torres@correo.test",
+  "cliente": "Cristina Ledesma",
+  "correo": "cristina.ledesma@example.net",
   "segmento": "Estándar",
-  "fecha_alta": "2024-03-13"
+  "fecha_alta": "2024-08-22"
 }
 ```
 

@@ -33,9 +33,9 @@
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "data/services-with-clear-types.yaml": "4c0857cb03d751b1781ad0f860572726f1239f6aa1d2b257aff725136fba8a73",
+    "data/services-with-clear-types.yaml": "d6635991ac8e5a2af6fd60d1dbd26f0b9cfbd7ddd0969d8e2bef1f8d1b49efad",
     "preview/blueprint.png": "ff31b8c3f9e73390a8b9be7031ada017a49f741b37bbc441f0bd7bb82e6f1169",
-    "services-with-clear-types.yaml.iximx": "ccf25ce95afa4992a583369d08c949066d76255d9b0bf8b2a0dc30b9b3de2585"
+    "services-with-clear-types.yaml.iximx": "22d9f1baee4cd258a0aac73a1caedae1b3178ef93dcead337834c8d16c4174d7"
   },
   "domain": "DevOps config",
   "preview": {

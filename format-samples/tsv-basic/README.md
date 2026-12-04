@@ -12,16 +12,16 @@ First 10 rows:
 
 | muestra_id | fecha_toma | paciente | analito | valor | unidad |
 |---|---|---|---|---|---|
-| M-000001 | 2026-09-14 | Virginia Acevedo | Colesterol | 177.33 | mg/dL |
-| M-000002 | 2026-04-12 | Francisco Riojas | Hemoglobina | 12.14 | g/dL |
-| M-000003 | 2026-05-12 | Silvia Cortez | Hemoglobina | 12.05 | g/dL |
-| M-000004 | 2026-11-04 | Miriam Villagómez | Glucosa | 128.37 | mg/dL |
-| M-000005 | 2026-04-19 | Florencia Esquivel | Glucosa | 113.20 | mg/dL |
-| M-000006 | 2026-01-17 | Darío Godoy | Hemoglobina | 13.32 | g/dL |
-| M-000007 | 2026-05-07 | Santiago Adame | Colesterol | 234.96 | mg/dL |
-| M-000008 | 2026-07-30 | Guillermina Jurado | Hemoglobina | 13.10 | g/dL |
-| M-000009 | 2026-11-12 | Ángel Ferrer | Colesterol | 219.08 | mg/dL |
-| M-000010 | 2026-09-02 | Pablo Ojeda | Glucosa | 115.61 | mg/dL |
+| M-000001 | 2026-10-31 | Rodolfo Cuellar | Glucosa | 85.85 | mg/dL |
+| M-000002 | 2026-11-04 | Ramiro Feliciano | Colesterol | 181.44 | mg/dL |
+| M-000003 | 2026-02-12 | Laura Nieto | Glucosa | 73.03 | mg/dL |
+| M-000004 | 2026-04-13 | Miguel Ángel Rivera | Colesterol | 150.39 | mg/dL |
+| M-000005 | 2026-04-09 | Manuel Feliciano | Glucosa | 111.04 | mg/dL |
+| M-000006 | 2026-07-09 | Judith Osorio | Colesterol | 145.67 | mg/dL |
+| M-000007 | 2026-09-22 | Paola Pelayo | Hemoglobina | 11.03 | g/dL |
+| M-000008 | 2026-06-19 | Marco Antonio Escobar | Hemoglobina | 13.66 | g/dL |
+| M-000009 | 2026-07-29 | Yuridia Monroy | Colesterol | 218.21 | mg/dL |
+| M-000010 | 2026-05-23 | Gregorio Mireles | Hemoglobina | 11.04 | g/dL |
 
 ## Details
 

@@ -34,8 +34,8 @@
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "data/invoices-that-add-up.xml": "937b70d2a0aefec5bfd6f4da6465c90cd9d7aca5a96ccf6d8461be0ceb015076",
-    "invoices-that-add-up.xml.iximx": "1932e648932d483cb61c3c5f18399e2b861f6c2e0e90aecd9455ec51d6f84c5d",
+    "data/invoices-that-add-up.xml": "27a4dd0d120235ff7094c867e75acfef3a6dd3cc63bbbc15b3ee8ab36a0353c5",
+    "invoices-that-add-up.xml.iximx": "0c82d55a1215eb9399443dbf9c620997c2a5d5e7c849c7d5f5edb44cc1a838cf",
     "preview/blueprint.png": "e7d756541720147ce77f831a17c4338013953001ed751e2fab3ee95bf047251a"
   },
   "domain": "Invoicing",

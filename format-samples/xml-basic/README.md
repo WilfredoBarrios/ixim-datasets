@@ -13,12 +13,12 @@ First record:
 ```xml
 <factura>
   <factura_id>1</factura_id>
-  <fecha_emision>2026-03-07</fecha_emision>
-  <cliente>Tech &lt;Labs&gt; Ltda.</cliente>
-  <tipo_documento>Factura</tipo_documento>
-  <serie>F</serie>
+  <fecha_emision>2026-04-07</fecha_emision>
+  <cliente>Café &amp; Té del Lago</cliente>
+  <tipo_documento>Nota de débito</tipo_documento>
+  <serie>ND</serie>
   <moneda>GTQ</moneda>
-  <total>10452.35</total>
+  <total>18953.99</total>
 </factura>
 ```
 

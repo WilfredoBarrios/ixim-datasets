@@ -11,17 +11,17 @@ The payroll system checks that the salary is within its job's range and that the
 First 10 rows (fixed-width text):
 
 ```text
-000001Felix Báez                              MasculinoFinanzas            16/10/2022         3158.40Contador            N3                  Baja  24/07/2026          CC5966        Banco Central Cooperativo
-000002Lourdes Ozuna                           Femenino Operaciones         14/02/2022          925.91Operador de almacén N1                  Activo                    CC8240        Banco del Valle          
-000003Josefina Saldaña                        Femenino Operaciones         18/02/2017         1208.16Operador de almacén N1                  Activo                    CC4779        Banco Central Cooperativo
-000004Sandra Olivares                         Femenino Operaciones         12/10/2024         5085.27Gerente de área     N4                  Activo                    CC0190        Banco Central Cooperativo
-000005Luis Sanches                            MasculinoFinanzas            27/11/2019         2361.56Contador            N3                  Activo                    CC6037        Banco Rural              
-000006Linda Abreu                             Femenino Ventas              14/07/2021         2423.87Ejecutivo de ventas N2                  Activo                    CC1998        Banco del Valle          
-000007Óscar Espino                            MasculinoOperaciones         15/12/2019         1090.48Operador de almacén N1                  Activo                    CC8057        Banco del Valle          
-000008Trinidad Gaytán                         Femenino Ventas              02/11/2019         1788.26Ejecutivo de ventas N2                  Activo                    CC8546        Banco Rural              
-000009Abigail Urrutia                         Femenino Sistemas            12/01/2018         2611.91Analista de sistemasN3                  Activo                    CC7312        Banco Central Cooperativo
-000010Rocío Narváez                           Femenino Finanzas            29/12/2016         2122.13Contador            N3                  Activo                    CC5982        Banco del Valle          
-000011Yeni Mares                              Femenino Operaciones         03/05/2020         1144.37Operador de almacén N1                  Activo                    CC7688        Banco del Valle          
+000001Miguel Ángel Soliz                      MasculinoOperaciones         07/07/2019          976.86Operador de almacén N1                  Activo                    CC9998        Banco del Valle          
+000002Berta Villaseñor                        Femenino Operaciones         08/07/2019         6536.88Gerente de área     N4                  Activo                    CC5427        Banco Rural              
+000003Octavio Ávalos                          MasculinoVentas              22/07/2023         2293.16Ejecutivo de ventas N2                  Activo                    CC7884        Banco del Valle          
+000004Lilia Limón                             Femenino Sistemas            02/04/2023         4018.05Analista de sistemasN3                  Activo                    CC1701        Banco del Valle          
+000005Lourdes Prieto                          Femenino Operaciones         11/06/2017         1046.05Operador de almacén N1                  Activo                    CC7720        Banco del Valle          
+000006Joaquín Collado                         MasculinoSistemas            21/06/2024         3378.67Analista de sistemasN3                  Activo                    CC4116        Banco Rural              
+000007Rubén León                              MasculinoVentas              27/11/2024         2481.26Ejecutivo de ventas N2                  Activo                    CC6915        Banco del Valle          
+000008Gonzalo Toledo                          MasculinoSistemas            12/01/2021         2800.89Analista de sistemasN3                  Activo                    CC6262        Banco Rural              
+000009Homero Ávila                            MasculinoOperaciones         21/01/2019         1278.46Operador de almacén N1                  Activo                    CC4864        Banco Rural              
+000010Miguel Candelaria                       MasculinoFinanzas            07/12/2016         2779.22Contador            N3                  Activo                    CC3191        Banco Central Cooperativo
+000011Lorenzo Velázquez                       MasculinoVentas              09/05/2023         1467.88Ejecutivo de ventas N2                  Baja  25/02/2026          CC6416        Banco Central Cooperativo
 ```
 
 ## Details

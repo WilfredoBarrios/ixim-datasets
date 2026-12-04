@@ -12,11 +12,11 @@ To train a classifier you need the features and the churn label, and the label m
 
 | antiguedad_meses | ingreso_mensual | visitas_mes | tickets_soporte | descuento_pct | puntuacion | mensualidad | limite_datos_gb | meses_sin_pago | abandono |
 |---|---|---|---|---|---|---|---|---|---|
-| 32 | 8766.39 | 17 | 5 | 22 | 0.421 | 55.29 | 155 | 0 | False |
-| 4 | 8497.4 | 4 | 2 | 23 | 0.813 | 25.54 | 34 | 0 | True |
-| 42 | 3331.7 | 21 | 4 | 9 | 0.723 | 14.81 | 7 | 1 | False |
-| 58 | 2684.48 | 0 | 1 | 21 | 0.21 | 28.61 | 43 | 2 | False |
-| 51 | 3830.55 | 7 | 7 | 23 | 0.703 | 31.67 | 35 | 1 | False |
+| 57 | 5444.45 | 20 | 6 | 23 | 0.084 | 10.57 | 10 | 2 | False |
+| 44 | 7085.96 | 8 | 8 | 12 | 0.126 | 10.91 | 10 | 4 | False |
+| 26 | 3919.28 | 0 | 0 | 16 | 0.294 | 22.31 | 28 | 1 | False |
+| 9 | 8745.63 | 16 | 5 | 5 | 0.627 | 34.1 | 47 | 0 | False |
+| 44 | 1666.17 | 3 | 0 | 14 | 0.255 | 33.43 | 21 | 2 | False |
 
 ## Details
 

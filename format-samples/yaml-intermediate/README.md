@@ -11,19 +11,19 @@ Development and production aren't configured the same: production has more repli
 First record:
 
 ```yaml
-servicio: auth
+servicio: busqueda
 ambiente: produccion
-puerto: 8001
+puerto: 8005
 activo: false
-version: 2.16.4
-responsable: Karina Zapata
-replicas: 6
-nivel_log: WARN
+version: 1.96.74
+responsable: Leonor Pacheco
+replicas: 5
+nivel_log: INFO
 tls: true
-timeout_s: 9
-region: us-west-2
-cpu_limite_m: 305
-memoria_mb: 508
+timeout_s: 15
+region: sa-east-1
+cpu_limite_m: 544
+memoria_mb: 1648
 ```
 
 ## Details

@@ -38,9 +38,9 @@
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "data/schema-ready-to-migrate.sql": "8ffb8bd1270736d8c21e2fe27b4ad8d9e4cf5a618ff57be26601323b91e69a66",
+    "data/schema-ready-to-migrate.sql": "8337919c4c2fe8c4a3b17ce49869ea790b62287d1bbd58b012370295a5b89574",
     "preview/blueprint.png": "9cad241737db334ed066836bc2bd37261ebbbcec275952231be0e9eb8c53e5d5",
-    "schema-ready-to-migrate.sql.iximx": "3d453533101e7dfba7ef739157d7c52713f76856a65d5a29e7eccfd636d5b0fc"
+    "schema-ready-to-migrate.sql.iximx": "0a248953cb3da67b7281e842bcb6ec4915ec5c60a1a7c52fdfe2cd6bbf160537"
   },
   "domain": "Retail database",
   "preview": {

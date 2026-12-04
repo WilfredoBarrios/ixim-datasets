@@ -12,16 +12,16 @@ Sheet **Cotizaciones**, first 10 rows:
 
 | cotizacion_id | fecha_cotizacion | cliente | producto | cantidad | precio_unitario | subtotal |
 |---|---|---|---|---|---|---|
-| 5001 | 2026-04-04 00:00:00 | Maya-Sandoval | Licencia de usuario | 44 | 48.84 | 2148.96 |
-| 5002 | 2026-08-05 00:00:00 | Garica-Zaragoza | Licencia de usuario | 77 | 56.91 | 4382.07 |
-| 5003 | 2026-05-08 00:00:00 | Vega, Trujillo y Salas | Licencia de usuario | 45 | 49.07 | 2208.15 |
-| 5004 | 2026-11-12 00:00:00 | Grijalva y Acevedo S. R.L. de C.V. | Soporte anual | 1 | 2281.63 | 2281.63 |
-| 5005 | 2026-02-17 00:00:00 | Carranza-Loera | Horas de consultoría | 37 | 123.84 | 4582.08 |
-| 5006 | 2026-11-21 00:00:00 | Rascón-Alba | Licencia de usuario | 49 | 52.44 | 2569.56 |
-| 5007 | 2026-02-05 00:00:00 | Martínez y Gaitán S.C. | Licencia de usuario | 45 | 52.4 | 2358 |
-| 5008 | 2026-11-25 00:00:00 | Corporacin Munguía, Ocampo y Serna | Módulo de inventario | 1 | 1751.87 | 1751.87 |
-| 5009 | 2026-03-04 00:00:00 | Molina-Burgos | Horas de consultoría | 53 | 127.19 | 6741.07 |
-| 5010 | 2026-03-20 00:00:00 | Corporacin Reyna, Cisneros y Vélez | Horas de consultoría | 54 | 145.57 | 7860.78 |
+| 5001 | 2026-08-12 00:00:00 | Maya-Sandoval | Licencia de usuario | 55 | 79.67 | 4381.85 |
+| 5002 | 2026-06-05 00:00:00 | Garica-Zaragoza | Soporte anual | 1 | 1848.15 | 1848.15 |
+| 5003 | 2026-08-18 00:00:00 | Vega, Trujillo y Salas | Módulo de inventario | 1 | 1868.15 | 1868.15 |
+| 5004 | 2025-12-04 00:00:00 | Grijalva y Acevedo S. R.L. de C.V. | Licencia de usuario | 53 | 82.41 | 4367.73 |
+| 5005 | 2026-08-16 00:00:00 | Carranza-Loera | Licencia de usuario | 89 | 84.06 | 7481.34 |
+| 5006 | 2026-11-14 00:00:00 | Rascón-Alba | Licencia de usuario | 67 | 78.17 | 5237.39 |
+| 5007 | 2026-10-22 00:00:00 | Martínez y Gaitán S.C. | Horas de consultoría | 15 | 72.47 | 1087.05 |
+| 5008 | 2026-10-09 00:00:00 | Corporacin Munguía, Ocampo y Serna | Capacitación por persona | 6 | 292.38 | 1754.28 |
+| 5009 | 2026-11-12 00:00:00 | Molina-Burgos | Licencia de usuario | 77 | 49.2 | 3788.4 |
+| 5010 | 2026-10-17 00:00:00 | Corporacin Reyna, Cisneros y Vélez | Módulo de inventario | 1 | 2039.18 | 2039.18 |
 
 ## Details
 

@@ -12,31 +12,31 @@ Table **inspectores**, first 10 rows:
 
 | inspector_id | nombre | sexo | zona | telefono | fecha_ingreso |
 |---|---|---|---|---|---|
-| 1 | Rodolfo Casillas | Masculino | Centro | 1-928-492-9227 | 2024-10-27 |
-| 2 | Ariadna Sánchez | Femenino | Sur | 1-722-640-1543 | 2021-04-14 |
-| 3 | Adriana Medrano | Femenino | Sur | 520-007-4582x6707 | 2023-11-10 |
-| 4 | Jonás Jaramillo | Masculino | Centro | (595)041-1290x3169 | 2022-04-04 |
-| 5 | Fabiola Nieto | Femenino | Sur | 1-316-067-0209x509 | 2018-10-16 |
-| 6 | Noemí de Jesús | Femenino | Sur | (581)389-3712 | 2020-11-21 |
-| 7 | César Baca | Masculino | Norte | 1-436-292-8323x73433 | 2019-11-17 |
-| 8 | Julio Báez | Masculino | Oeste | 1-398-693-7425 | 2022-10-10 |
-| 9 | Dulce Lovato | Femenino | Oeste | (498)080-2099 | 2019-11-06 |
-| 10 | Bernabé Covarrubias | Masculino | Centro | 1-669-452-5527x76891 | 2023-05-20 |
+| 1 | Ramón Valdivia | Masculino | Oeste | 1-928-492-9227 | 2020-05-10 |
+| 2 | Susana Limón | Femenino | Norte | 1-722-640-1543 | 2021-08-03 |
+| 3 | Porfirio Calderón | Masculino | Centro | 520-007-4582x6707 | 2025-03-03 |
+| 4 | Gilberto Huerta | Masculino | Centro | (595)041-1290x3169 | 2017-04-14 |
+| 5 | Jacinto Mejía | Masculino | Sur | 1-316-067-0209x509 | 2021-02-03 |
+| 6 | Porfirio Ceja | Masculino | Norte | (581)389-3712 | 2019-01-15 |
+| 7 | Jesús Urrutia | Masculino | Oeste | 1-436-292-8323x73433 | 2024-06-20 |
+| 8 | Cynthia Carrasco | Femenino | Norte | 1-398-693-7425 | 2022-10-27 |
+| 9 | Reina Longoria | Femenino | Sur | (498)080-2099 | 2024-03-21 |
+| 10 | Gonzalo Collado | Masculino | Norte | 1-669-452-5527x76891 | 2017-11-17 |
 
 Table **visitas**, first 10 rows:
 
 | visita_id | inspector_id | fecha_visita | hora_inicio | hora_cierre | estado | resultado | zona_visita |
 |---|---|---|---|---|---|---|---|
-| 1 | 25 | 2026-10-10 | 11:30:00 | 15:45:00 | Completada | Aprobada | Norte |
-| 2 | 26 | 2026-11-21 | 10:45:00 |  | Cancelada |  | Centro |
-| 3 | 15 | 2026-10-09 | 10:30:00 | 15:15:00 | Completada | Aprobada | Oeste |
-| 4 | 36 | 2026-08-04 | 11:00:00 | 14:30:00 | Completada | Con observaciones | Norte |
-| 5 | 25 | 2026-09-12 | 09:45:00 | 14:00:00 | Completada | Rechazada | Norte |
-| 6 | 33 | 2026-04-28 | 09:45:00 | 15:45:00 | Completada | Rechazada | Centro |
-| 7 | 39 | 2026-02-05 | 10:00:00 | 12:00:00 | Completada | Con observaciones | Centro |
-| 8 | 29 | 2026-11-08 | 09:45:00 | 13:45:00 | Completada | Aprobada | Norte |
-| 9 | 11 | 2026-09-09 | 10:45:00 | 16:30:00 | Completada | Con observaciones | Oeste |
-| 10 | 4 | 2026-01-13 | 09:30:00 | 14:45:00 | Completada | Aprobada | Centro |
+| 1 | 25 | 2026-10-14 | 10:00:00 | 16:15:00 | Completada | Rechazada | Sur |
+| 2 | 26 | 2026-12-21 | 10:15:00 |  | Pendiente |  | Sur |
+| 3 | 15 | 2026-01-27 | 08:00:00 | 12:30:00 | Completada | Con observaciones | Centro |
+| 4 | 36 | 2026-06-08 | 08:00:00 | 16:45:00 | Completada | Aprobada | Centro |
+| 5 | 25 | 2026-04-13 | 09:00:00 | 15:45:00 | Completada | Con observaciones | Sur |
+| 6 | 33 | 2026-11-29 | 09:45:00 |  | Pendiente |  | Centro |
+| 7 | 39 | 2026-02-02 | 08:15:00 | 16:45:00 | Completada | Aprobada | Centro |
+| 8 | 29 | 2026-02-02 | 09:30:00 | 12:15:00 | Completada | Aprobada | Oeste |
+| 9 | 11 | 2026-10-21 | 08:30:00 | 16:45:00 | Completada | Aprobada | Centro |
+| 10 | 4 | 2026-11-20 | 09:15:00 |  | Cancelada |  | Centro |
 
 ## Details
 

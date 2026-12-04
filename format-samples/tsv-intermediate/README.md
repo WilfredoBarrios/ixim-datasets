@@ -12,16 +12,16 @@ First 10 rows:
 
 | muestra_id | fecha_toma | sexo | paciente | edad | analito | tipo_muestra | valor | unidad | estado | motivo_repeticion | fecha_resultado | laboratorio |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M-000001 | 2026-03-18 | Masculino | Ignacio Lozada | 44 | Glucosa | Plasma | 71.34 | mg/dL | Validado |  | 2026-03-21 | Central |
-| M-000002 | 2026-05-08 | Masculino | Sergio Rendón | 57 | Colesterol | Suero | 186.98 | mg/dL | Validado |  | 2026-05-10 | Sur |
-| M-000003 | 2026-03-06 | Femenino | Natalia Gastélum | 20 | Hemoglobina | Sangre total | 14.97 | g/dL | Validado |  | 2026-03-06 | Central |
-| M-000004 | 2026-03-26 | Femenino | Dulce María Esquibel | 75 | Glucosa | Plasma | 79.34 | mg/dL | Validado |  | 2026-03-28 | Sur |
-| M-000005 | 2026-11-17 | Masculino | Camilo Dávila | 58 | Glucosa | Plasma | 127.03 | mg/dL | Validado |  | 2026-11-20 | Central |
-| M-000006 | 2026-03-02 | Masculino | Alejandro Esparza | 92 | Glucosa | Plasma | 101.51 | mg/dL | Repetido | Etiqueta ilegible | 2026-03-02 | Central |
-| M-000007 | 2026-08-06 | Masculino | Héctor Espinal | 58 | Colesterol | Suero | 189.23 | mg/dL | Validado |  | 2026-08-07 | Sur |
-| M-000008 | 2026-05-10 | Femenino | Indira Soto | 58 | Hemoglobina | Sangre total | 11.04 | g/dL | Validado |  | 2026-05-11 | Central |
-| M-000009 | 2026-01-11 | Masculino | Gonzalo Saiz | 12 | Hemoglobina | Sangre total | 12.45 | g/dL | Validado |  | 2026-01-11 | Central |
-| M-000010 | 2026-07-06 | Masculino | Armando Ocasio | 63 | Glucosa | Plasma | 123.81 | mg/dL | Validado |  | 2026-07-08 | Norte |
+| M-000001 | 2026-08-30 | Masculino | Sergio Fuentes | 39 | Colesterol | Suero | 220.39 | mg/dL | Validado |  | 2026-09-01 | Norte |
+| M-000002 | 2026-03-03 | Masculino | Joaquín Carrión | 67 | Glucosa | Plasma | 92.64 | mg/dL | Validado |  | 2026-03-05 | Central |
+| M-000003 | 2025-12-30 | Femenino | Jaqueline Niño | 23 | Colesterol | Suero | 210.17 | mg/dL | Validado |  | 2025-12-31 | Central |
+| M-000004 | 2026-05-06 | Femenino | Sara Magaña | 67 | Colesterol | Suero | 194.92 | mg/dL | Validado |  | 2026-05-08 | Central |
+| M-000005 | 2026-08-10 | Masculino | Joaquín Archuleta | 42 | Glucosa | Plasma | 116.99 | mg/dL | Repetido | Etiqueta ilegible | 2026-08-11 | Norte |
+| M-000006 | 2026-04-25 | Masculino | Bruno Zapata | 53 | Hemoglobina | Sangre total | 13.57 | g/dL | Validado |  | 2026-04-26 | Central |
+| M-000007 | 2025-12-21 | Femenino | Rocío Miramontes | 89 | Hemoglobina | Sangre total | 12.60 | g/dL | Repetido | Etiqueta ilegible | 2025-12-22 | Sur |
+| M-000008 | 2026-01-25 | Femenino | Francisca Posada | 25 | Colesterol | Suero | 190.64 | mg/dL | Validado |  | 2026-01-28 | Central |
+| M-000009 | 2026-01-17 | Masculino | Luis Manuel Balderas | 30 | Colesterol | Suero | 143.77 | mg/dL | Validado |  | 2026-01-20 | Central |
+| M-000010 | 2026-01-24 | Femenino | María Elena Bustamante | 94 | Glucosa | Plasma | 121.12 | mg/dL | Validado |  | 2026-01-25 | Central |
 
 ## Details
 

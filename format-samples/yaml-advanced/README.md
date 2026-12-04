@@ -11,26 +11,26 @@ A deployment pipeline was never tested against broken manifests, and the first Y
 First record:
 
 ```yaml
-servicio: notificaciones
+servicio: catalogo
 ambiente: pruebas
-puerto: 8004
+puerto: 8003
 activo: false
-version: 2.23.36
-responsable: Héctor Barragán
+version: 4.31.5
+responsable: Alma Gonzales
 replicas: 2
 nivel_log: INFO
 tls: true
-timeout_s: 16
-region: us-east-1
-cpu_limite_m: 131
-memoria_mb: 196
+timeout_s: 19
+region: us-west-2
+cpu_limite_m: 341
+memoria_mb: 614
 salud:
   ruta: /health
-  intervalo_s: 60
-  reintentos: 4
+  intervalo_s: 22
+  reintentos: 3
 dependencias:
 - redis
-equipo: plataforma
+equipo: comercio
 ```
 
 ## Details

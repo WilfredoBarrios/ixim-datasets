@@ -12,16 +12,16 @@ First 10 rows:
 
 | venta_id | fecha_venta | tienda | producto | unidades | precio_unitario | promocion | descuento_pct | total | canal | vendedor | hora_venta |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-05-11 | Tienda Ciudad de México | Lámpara de escritorio | 4 | 35.51 | Liquidación | 27 | 103.6892 | Tienda física | Judith Angulo | 09:00:10 |
-| 2 | 2026-04-18 | Tienda Monterrey | Botella térmica | 2 | 25.55 | Ninguna | 0 | 51.1 | Tienda física | Vanesa Ríos | 20:13:11 |
-| 3 | 2026-03-01 | Tienda Monterrey | Botella térmica | 4 | 29.37 | Temporada | 16 | 98.6832 | Tienda física | Óscar Colón | 13:40:12 |
-| 4 | 2026-09-23 | Tienda Guadalajara | Audífonos | 2 | 56.20 | Temporada | 5 | 106.78 | Tienda física | María Luisa Castillo | 12:22:45 |
-| 5 | 2025-11-25 | Tienda en línea | Mochila | 1 | 38.48 | Ninguna | 0 | 38.48 | En línea |  | 13:01:42 |
-| 6 | 2025-12-11 | Tienda Monterrey | Audífonos | 3 | 45.44 | Ninguna | 0 | 136.32 | Tienda física | Ana Luisa Luna | 14:17:03 |
-| 7 | 2026-08-10 | Tienda en línea | Audífonos | 1 | 19.76 | Ninguna | 0 | 19.76 | En línea |  | 16:29:46 |
-| 8 | 2026-08-03 | Tienda Guadalajara | Mochila | 1 | 33.83 | Temporada | 14 | 29.0938 | Tienda física | Luis Corrales | 12:49:44 |
-| 9 | 2026-11-09 | Tienda Ciudad de México | Cafetera | 1 | 78.31 | Ninguna | 0 | 78.31 | Tienda física | Nancy Peña | 15:14:19 |
-| 10 | 2026-07-22 | Tienda Guadalajara | Mochila | 1 | 68.41 | Temporada | 18 | 56.0962 | Tienda física | Gerardo Trejo | 17:33:57 |
+| 1 | 2025-12-14 | Tienda Guadalajara | Cafetera | 2 | 87.96 | Ninguna | 0 | 175.92 | Tienda física | Esmeralda Narváez | 14:42:14 |
+| 2 | 2026-01-20 | Tienda Ciudad de México | Lámpara de escritorio | 2 | 28.28 | Temporada | 8 | 52.0352 | Tienda física | Homero Corral | 10:09:13 |
+| 3 | 2025-11-29 | Tienda Ciudad de México | Lámpara de escritorio | 3 | 18.25 | Ninguna | 0 | 54.75 | Tienda física | Ruby Corral | 11:54:51 |
+| 4 | 2026-11-06 | Tienda Ciudad de México | Lámpara de escritorio | 4 | 23.66 | Temporada | 12 | 83.2832 | Tienda física | Samuel Montemayor | 13:06:46 |
+| 5 | 2026-10-23 | Tienda Guadalajara | Botella térmica | 4 | 21.29 | Temporada | 9 | 77.4956 | Tienda física | Daniel Quiñónez | 14:59:49 |
+| 6 | 2026-08-14 | Tienda en línea | Botella térmica | 3 | 22.47 | Ninguna | 0 | 67.41 | En línea |  | 18:15:41 |
+| 7 | 2026-11-22 | Tienda Ciudad de México | Cafetera | 2 | 112.30 | Temporada | 16 | 188.664 | Tienda física | Sessa Fonseca | 12:04:03 |
+| 8 | 2026-03-11 | Tienda Monterrey | Lámpara de escritorio | 2 | 44.11 | Liquidación | 38 | 54.6964 | Tienda física | Bianca Alva | 17:14:24 |
+| 9 | 2026-03-29 | Tienda Ciudad de México | Lámpara de escritorio | 2 | 57.78 | Ninguna | 0 | 115.56 | Tienda física | Irene Prado | 15:40:42 |
+| 10 | 2026-01-31 | Tienda Guadalajara | Audífonos | 1 | 36.42 | Ninguna | 0 | 36.42 | Tienda física | Frida Peralta | 20:18:47 |
 
 ## Details
 

@@ -12,12 +12,12 @@ First record:
 
 ```json
 {
-  "evento_id": "83dea515-7249-40e0-9939-c4060056cc16",
-  "usuario_id": 332,
-  "tipo_evento": "ver_producto",
-  "plataforma": "iOS",
-  "version_app": "ios-5.2.0",
-  "fecha_hora": "2026-11-19T23:33:19"
+  "evento_id": "52ae3c87-d19f-49cb-a06e-dd67196171dc",
+  "usuario_id": 3900,
+  "tipo_evento": "buscar",
+  "plataforma": "Android",
+  "version_app": "android-5.3.0",
+  "fecha_hora": "2026-11-16T03:18:27"
 }
 ```
 

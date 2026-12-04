@@ -12,31 +12,31 @@ Table **clientes**, first 10 rows:
 
 | cliente_id | nombre | sexo | correo | ciudad | fecha_alta |
 |---|---|---|---|---|---|
-| 1 | Leticia Saucedo | Femenino | leticia.saucedo@correo.test | Puebla | 2025-03-14 |
-| 2 | Rosa Pichardo | Femenino | rosa.pichardo@example.com | Guadalajara | 2023-07-28 |
-| 3 | Concepción Jimínez | Femenino | concepcion.jiminez@ejemplo.test | Guadalajara | 2023-02-15 |
-| 4 | Leticia Serrano | Femenino | leticia.serrano@ejemplo.test | Querétaro | 2025-10-20 |
-| 5 | Julia Sisneros | Femenino | julia.sisneros@ejemplo.test | Puebla | 2024-12-09 |
-| 6 | Abel Vásquez | Masculino | abel.vasquez@ejemplo.test | Querétaro | 2025-06-28 |
-| 7 | Sara Zedillo | Femenino | sara.zedillo@example.com | Puebla | 2025-04-29 |
-| 8 | Olga Castellanos | Femenino | olga.castellanos@ejemplo.test | Monterrey | 2022-10-08 |
-| 9 | José Manuél Ornelas | Masculino | jose.manuel@example.com | Querétaro | 2022-04-27 |
-| 10 | Armando Orta | Masculino | armando.orta@example.org | Puebla | 2022-10-22 |
+| 1 | María Lemus | Femenino | maria.lemus@example.net | Ciudad de México | 2022-03-29 |
+| 2 | Liliana Cabrera | Femenino | liliana.cabrera@example.com | Querétaro | 2024-08-19 |
+| 3 | Gloria Batista | Femenino | gloria.batista@correo.test | Querétaro | 2023-03-31 |
+| 4 | Leonardo Narváez | Masculino | leonardo.narvaez@example.net | Mérida | 2023-02-09 |
+| 5 | Tania Villalobos | Femenino | tania.villalobos@example.org | Querétaro | 2024-12-12 |
+| 6 | Joaquín Malave | Masculino | joaquin.malave@ejemplo.test | Ciudad de México | 2024-11-14 |
+| 7 | Gerardo Contreras | Masculino | gerardo.contreras@example.net | Guadalajara | 2023-05-13 |
+| 8 | Úrsula Baca | Femenino | ursula.baca@example.com | Ciudad de México | 2022-06-12 |
+| 9 | Gabino Caraballo | Masculino | gabino.caraballo@example.com | Mérida | 2023-05-30 |
+| 10 | Adalberto Orozco | Masculino | adalberto.orozco@ejemplo.test | Ciudad de México | 2023-09-29 |
 
 Table **pedidos**, first 10 rows:
 
 | pedido_id | cliente_id | fecha_pedido | fecha_entrega_estimada | estado | cantidad | precio_unitario | descuento_pct | total | ciudad_envio |
 |---|---|---|---|---|---|---|---|---|---|
-| 1001 | 136 | 2025-12-27 | 2026-01-02 | Entregado | 3 | 1448.19 | 9 | 3953.56 | Querétaro |
-| 1002 | 2 | 2026-05-27 | 2026-06-06 | Entregado | 2 | 484.54 | 7 | 901.24 | Guadalajara |
-| 1003 | 160 | 2026-01-26 | 2026-01-29 | Entregado | 3 | 384.32 | 11 | 1026.13 | Monterrey |
-| 1004 | 73 | 2026-01-27 | 2026-02-04 | Entregado | 3 | 1341.46 | 14 | 3460.97 | Guadalajara |
-| 1005 | 12 | 2026-03-18 | 2026-03-27 | Entregado | 1 | 343.36 | 10 | 309.02 | Puebla |
-| 1006 | 25 | 2026-11-24 | 2026-12-01 | Pendiente | 5 | 818.47 | 4 | 3928.66 | Ciudad de México |
-| 1007 | 101 | 2026-10-26 | 2026-11-02 | Entregado | 3 | 913.01 | 6 | 2574.69 | Mérida |
-| 1008 | 93 | 2026-04-17 | 2026-04-27 | Entregado | 5 | 206.85 | 12 | 910.14 | Querétaro |
-| 1009 | 153 | 2026-10-22 | 2026-10-29 | Entregado | 5 | 154.77 | 6 | 727.42 | Monterrey |
-| 1010 | 96 | 2026-01-22 | 2026-01-25 | Entregado | 5 | 1372.80 | 12 | 6040.32 | Querétaro |
+| 1001 | 136 | 2026-10-23 | 2026-10-25 | Entregado | 3 | 799.55 | 10 | 2158.79 | Guadalajara |
+| 1002 | 2 | 2026-11-19 | 2026-11-22 | Enviado | 4 | 256.52 | 6 | 964.52 | Querétaro |
+| 1003 | 160 | 2026-10-08 | 2026-10-10 | Entregado | 1 | 549.46 | 1 | 543.97 | Mérida |
+| 1004 | 73 | 2026-09-11 | 2026-09-14 | Entregado | 4 | 700.41 | 4 | 2689.57 | Querétaro |
+| 1005 | 12 | 2026-11-19 | 2026-11-21 | Enviado | 2 | 167.63 | 10 | 301.73 | Monterrey |
+| 1006 | 25 | 2026-06-09 | 2026-06-12 | Entregado | 3 | 346.02 | 8 | 955.02 | Querétaro |
+| 1007 | 101 | 2026-05-08 | 2026-05-15 | Entregado | 5 | 646.21 | 15 | 2746.39 | Monterrey |
+| 1008 | 93 | 2026-02-12 | 2026-02-19 | Entregado | 3 | 43.97 | 12 | 116.08 | Mérida |
+| 1009 | 153 | 2026-10-07 | 2026-10-10 | Entregado | 2 | 1479.49 | 0 | 2958.98 | Guadalajara |
+| 1010 | 96 | 2026-11-11 | 2026-11-16 | Cancelado | 5 | 339.38 | 10 | 1527.21 | Guadalajara |
 
 ## Details
 

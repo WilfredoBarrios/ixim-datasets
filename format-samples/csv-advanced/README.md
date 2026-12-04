@@ -12,16 +12,16 @@ First 10 rows:
 
 | pedido_id | fecha_pedido | cliente | codigo_postal | segmento | metodo_pago | envio_gratis | producto | cantidad | precio_unitario | total | descuento_pct | estado | calificacion | fecha_entrega_estimada | correo | telefono | canal_venta | notas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 000101 | 2026-03-10 | Noelia Serrato | 02718 | Estándar | Efectivo | No | Teclado | 2 | 53 | 104.94 | 1 | Entregado | 2 | 2026-03-18 | noelia.serrato@correo.test | 05881399869 | App | Envolver para regalo |
-| 000102 | 2025-12-13 | Miguel Murillo | 19078 | Premium | Débito | Sí | Monitor | 3 | 382 | 1031.40 | 10 | Entregado | 1 | 2025-12-23 | miguel.murillo@example.org | (797)309-1141x7075 | App |  |
-| 000103 | 2026-03-31 | Alvaro Mata | 02363 | Estándar | Crédito | No | Laptop | 2 | 1024 | 2048.00 | 0 | Entregado | 5 | 2026-04-09 | alvaro.mata@ejemplo.test | 1-645-568-1518 | Web | Entregar en recepción |
-| 000104 | 2026-05-07 | Iván Villalpando | 85170 | Estándar | Efectivo | No | Laptop | 2 | 764 | 1528.00 | 0 | Entregado | 3 | 2026-05-16 | ivan.villalpando@example.net | (447)294-0557x6169 | App | Entregar por la tarde |
-| 000105 | 2026-08-25 | Jerónimo de la Rosa | 05116 | Estándar | Efectivo | No | Silla | 2 | 384 | 752.64 | 2 | Entregado | 5 | 2026-08-29 | jeronimo.delarosa@example.net | (716)897-6846x9788 | Tienda |  |
-| 000106 | 2026-07-07 | Arturo Meraz | 09094 | Estándar | Crédito | No | Laptop | 1 | 735 | 712.95 | 3 | Entregado | 1 | 2026-07-13 | arturo.meraz@example.org | '+93(2)0819672731 | Web | Llamar antes de entregar |
-| 000107 | 2026-01-27 | Silvia Marroquín | 09863 | Estándar | Crédito | No | Monitor | 1 | 426 | 408.96 | 4 | Entregado | 2 | 2026-02-03 | silvia.marroquin@example.org | 778-486-4887x66344 | Web | Llamar antes de entregar |
-| 000108 | 2026-01-27 | Hernán Soliz | 46041 | Estándar | Crédito | No | Monitor | 3 | 375 | 1091.25 | 3 | Entregado | 4 | 2026-02-01 | hernan.soliz@example.org | '+02(9)7875347787 | App |  |
-| 000109 | 2026-02-06 | Porfirio Guillen | 01090 | Premium | Crédito | Sí | Monitor | 1 | 452 | 384.20 | 15 | Entregado | 4 | 2026-02-10 | porfirio.guillen@example.org | (804)571-7847x267 | Web | Envolver para regalo |
-| 000110 | 2026-06-11 | Rocío Benítez | 05925 | Premium | Crédito | Sí | Laptop | 1 | 1322 | 1123.70 | 15 | Entregado | 1 | 2026-06-20 | rocio.benitez@correo.test | 04751362701 | App | Revisar el paquete al recibir |
+| 000101 | 2026-08-20 | Raquel Rojas | 09517 | Premium | Débito | Sí | Monitor | 1 | 442 | 384.54 | 13 | Entregado | 2 | 2026-08-30 | raquel.rojas@correo.test | 05881399869 | Web | Llamar antes de entregar |
+| 000102 | 2026-03-07 | Darío Esquivel | 04865 | Estándar | Crédito | Sí | Silla | 2 | 82 | 157.44 | 4 | Entregado | 3 | 2026-03-14 | dario.esquivel@example.net | (797)309-1141x7075 | Tienda |  |
+| 000103 | 2026-04-21 | Mateo Juárez | 08456 | Premium | Crédito | Sí | Laptop | 2 | 604 | 1038.88 | 14 | Entregado | 2 | 2026-04-26 | mateo.juarez@example.com | 1-645-568-1518 | Tienda | Revisar el paquete al recibir |
+| 000104 | 2026-11-14 | Homero Corrales | 03531 | Premium | Crédito | Sí | Laptop | 2 | 1038 | 1764.60 | 15 | Entregado |  | 2026-11-21 | homero.corrales@example.com | (447)294-0557x6169 | Web |  |
+| 000105 | 2026-09-11 | María Elena Polanco | 04480 | Estándar | Crédito | Sí | Monitor | 3 | 177 | 504.45 | 5 | Entregado | 1 | 2026-09-15 | maria.elena@example.com | (716)897-6846x9788 | App | Entregar en recepción |
+| 000106 | 2026-11-18 | Laura Colunga | 88242 | Empresa | Transferencia | Sí | Silla | 2 | 373 | 566.96 | 24 | Enviado |  | 2026-11-24 | laura.colunga@correo.test | '+93(2)0819672731 | Web | Dejar con el vigilante |
+| 000107 | 2026-11-25 | Pablo Olivera | 62225 | Premium | Crédito | Sí | Teclado | 4 | 62 | 218.24 | 12 | Pendiente |  | 2026-12-02 | pablo.olivera@example.net | 778-486-4887x66344 | Teléfono | Revisar el paquete al recibir |
+| 000108 | 2026-03-15 | Amalia Soria | 01846 | Estándar | Débito | No | Silla | 1 | 317 | 317.00 | 0 | Entregado | 5 | 2026-03-25 | amalia.soria@example.org | '+02(9)7875347787 | App | Revisar el paquete al recibir |
+| 000109 | 2026-10-28 | Ariadna Maestas | 29613 | Premium | Crédito | Sí | Laptop | 1 | 605 | 544.50 | 10 | Entregado |  | 2026-11-01 | ariadna.maestas@example.com | (804)571-7847x267 | Web | Revisar el paquete al recibir |
+| 000110 | 2026-03-17 | Graciela Bonilla | 38722 | Estándar | Efectivo | No | Teclado | 4 | 53 | 205.64 | 3 | Entregado | 2 | 2026-03-20 | graciela.bonilla@example.net | 04751362701 | App | Dejar con el vigilante |
 
 ## Details
 

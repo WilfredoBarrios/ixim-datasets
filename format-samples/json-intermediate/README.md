@@ -13,43 +13,29 @@ First record:
 ```json
 {
   "pedido_id": 1001,
-  "fecha_pedido": "2026-05-23",
-  "cliente": "Isaac Villalobos",
-  "segmento": "Premium",
+  "fecha_pedido": "2026-11-24",
+  "cliente": "Josefina Armas",
+  "segmento": "Estándar",
   "lineas": [
     {
-      "producto": "Ratón",
-      "cantidad": 3,
-      "precio_unitario": 25,
-      "descuento_pct": 10,
-      "importe": 67.5
-    },
-    {
-      "producto": "Monitor",
+      "producto": "Laptop",
       "cantidad": 1,
-      "precio_unitario": 289,
-      "descuento_pct": 10,
-      "importe": 260.1
-    },
-    {
-      "producto": "Teclado",
-      "cantidad": 2,
-      "precio_unitario": 45,
-      "descuento_pct": 10,
-      "importe": 81.0
+      "precio_unitario": 1199,
+      "descuento_pct": 0,
+      "importe": 1199.0
     },
     {
       "producto": "Laptop",
       "cantidad": 1,
       "precio_unitario": 1199,
-      "descuento_pct": 10,
-      "importe": 1079.1
+      "descuento_pct": 0,
+      "importe": 1199.0
     }
   ],
-  "subtotal": 1487.7,
-  "impuesto": 238.03,
-  "total": 1725.73,
-  "articulos": 4
+  "subtotal": 2398.0,
+  "impuesto": 383.68,
+  "total": 2781.68,
+  "articulos": 2
 }
 ```
 

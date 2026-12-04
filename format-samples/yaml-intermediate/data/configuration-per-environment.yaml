@@ -1,3900 +1,3900 @@
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": false
-  "version": "2.16.4"
-  "responsable": "Karina Zapata"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 9
-  "region": "us-west-2"
-  "cpu_limite_m": 305
-  "memoria_mb": 508
-- "servicio": "notificaciones"
-  "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": false
-  "version": "3.3.20"
-  "responsable": "Úrsula Zarate"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 28
-  "region": "us-east-1"
-  "cpu_limite_m": 162
-  "memoria_mb": 179
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": false
-  "version": "4.6.97"
-  "responsable": "Carla Cisneros"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 50
-  "region": "us-west-2"
-  "cpu_limite_m": 600
-  "memoria_mb": 546
-- "servicio": "catalogo"
-  "ambiente": "desarrollo"
-  "puerto": 8003
-  "activo": false
-  "version": "1.7.8"
-  "responsable": "Francisco de Jesús"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 47
-  "region": "us-west-2"
-  "cpu_limite_m": 549
-  "memoria_mb": 1863
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": false
-  "version": "1.20.0"
-  "responsable": "Dolores Villanueva"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 12
-  "region": "sa-east-1"
-  "cpu_limite_m": 137
-  "memoria_mb": 220
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": false
-  "version": "4.5.61"
-  "responsable": "Gloria Navarro"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 19
-  "region": "us-east-1"
-  "cpu_limite_m": 336
-  "memoria_mb": 436
 - "servicio": "busqueda"
   "ambiente": "produccion"
   "puerto": 8005
-  "activo": true
-  "version": "3.63.18"
-  "responsable": "Abraham del Río"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 8
-  "region": "us-west-2"
-  "cpu_limite_m": 1329
-  "memoria_mb": 1782
-- "servicio": "auth"
-  "ambiente": "desarrollo"
-  "puerto": 8001
-  "activo": true
-  "version": "3.3.99"
-  "responsable": "David Lucio"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 50
-  "region": "us-east-1"
-  "cpu_limite_m": 439
-  "memoria_mb": 433
-- "servicio": "busqueda"
-  "ambiente": "pruebas"
-  "puerto": 8005
-  "activo": true
-  "version": "4.9.9"
-  "responsable": "Sandra Acosta"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 17
-  "region": "us-west-2"
-  "cpu_limite_m": 949
-  "memoria_mb": 2923
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
   "activo": false
-  "version": "2.79.3"
-  "responsable": "Alma Moreno"
-  "replicas": 2
+  "version": "1.96.74"
+  "responsable": "Leonor Pacheco"
+  "replicas": 5
   "nivel_log": "INFO"
   "tls": true
   "timeout_s": 15
-  "region": "us-east-1"
-  "cpu_limite_m": 631
-  "memoria_mb": 1614
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
-  "activo": true
-  "version": "3.2.9"
-  "responsable": "Esteban Urbina"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 24
-  "region": "us-east-1"
-  "cpu_limite_m": 715
-  "memoria_mb": 795
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": false
-  "version": "2.56.5"
-  "responsable": "Francisco Javier Gaytán"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 13
-  "region": "us-west-2"
-  "cpu_limite_m": 900
-  "memoria_mb": 778
-- "servicio": "busqueda"
-  "ambiente": "pruebas"
-  "puerto": 8005
-  "activo": true
-  "version": "4.3.15"
-  "responsable": "Zeferino Balderas"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 18
-  "region": "us-east-1"
-  "cpu_limite_m": 841
-  "memoria_mb": 1401
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": true
-  "version": "1.29.00"
-  "responsable": "Ramón Serrano"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 8
-  "region": "us-east-1"
-  "cpu_limite_m": 604
-  "memoria_mb": 791
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": false
-  "version": "3.66.1"
-  "responsable": "Francisca Rojo"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 30
   "region": "sa-east-1"
-  "cpu_limite_m": 656
-  "memoria_mb": 1788
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": false
-  "version": "2.94.2"
-  "responsable": "Hernán Vanegas"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 44
-  "region": "us-west-2"
-  "cpu_limite_m": 874
-  "memoria_mb": 723
+  "cpu_limite_m": 544
+  "memoria_mb": 1648
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "1.9.60"
+  "responsable": "Adriana Reynoso"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 11
+  "region": "sa-east-1"
+  "cpu_limite_m": 622
+  "memoria_mb": 1425
 - "servicio": "catalogo"
   "ambiente": "desarrollo"
   "puerto": 8003
-  "activo": true
-  "version": "4.85.45"
-  "responsable": "Mateo Viera"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 55
-  "region": "us-west-2"
-  "cpu_limite_m": 409
-  "memoria_mb": 686
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
   "activo": false
-  "version": "4.60.06"
-  "responsable": "Israel Dávila"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 28
-  "region": "sa-east-1"
-  "cpu_limite_m": 572
-  "memoria_mb": 906
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": true
-  "version": "4.8.01"
-  "responsable": "Karina Vega"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 27
-  "region": "us-east-1"
-  "cpu_limite_m": 292
-  "memoria_mb": 340
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
-  "activo": true
-  "version": "1.7.7"
-  "responsable": "Elvia Samaniego"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 25
-  "region": "us-east-1"
-  "cpu_limite_m": 986
-  "memoria_mb": 898
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": false
-  "version": "2.80.7"
-  "responsable": "Gregorio Delgadillo"
+  "version": "3.8.25"
+  "responsable": "Asunción Abrego"
   "replicas": 1
   "nivel_log": "DEBUG"
   "tls": false
-  "timeout_s": 47
+  "timeout_s": 43
   "region": "us-east-1"
-  "cpu_limite_m": 216
-  "memoria_mb": 171
-- "servicio": "auth"
-  "ambiente": "desarrollo"
-  "puerto": 8001
-  "activo": true
-  "version": "3.90.9"
-  "responsable": "Darío Arteaga"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 39
-  "region": "us-west-2"
-  "cpu_limite_m": 399
-  "memoria_mb": 362
+  "cpu_limite_m": 519
+  "memoria_mb": 725
 - "servicio": "busqueda"
   "ambiente": "desarrollo"
   "puerto": 8005
   "activo": false
-  "version": "3.10.3"
-  "responsable": "David Berríos"
+  "version": "3.1.33"
+  "responsable": "José María Ríos"
   "replicas": 1
   "nivel_log": "DEBUG"
   "tls": false
-  "timeout_s": 53
-  "region": "sa-east-1"
-  "cpu_limite_m": 928
-  "memoria_mb": 3294
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": true
-  "version": "3.4.5"
-  "responsable": "Jorge Rojas"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 29
-  "region": "us-east-1"
-  "cpu_limite_m": 288
-  "memoria_mb": 485
-- "servicio": "notificaciones"
+  "timeout_s": 38
+  "region": "us-west-2"
+  "cpu_limite_m": 1443
+  "memoria_mb": 2567
+- "servicio": "catalogo"
   "ambiente": "desarrollo"
-  "puerto": 8004
+  "puerto": 8003
   "activo": false
-  "version": "1.4.5"
-  "responsable": "Claudio Zelaya"
+  "version": "1.22.30"
+  "responsable": "Abigail Rosas"
   "replicas": 1
   "nivel_log": "DEBUG"
   "tls": false
   "timeout_s": 40
-  "region": "us-east-1"
-  "cpu_limite_m": 232
-  "memoria_mb": 245
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
-  "activo": false
-  "version": "4.6.91"
-  "responsable": "Flavio Padilla"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 27
-  "region": "us-east-1"
-  "cpu_limite_m": 932
-  "memoria_mb": 960
-- "servicio": "auth"
+  "region": "sa-east-1"
+  "cpu_limite_m": 662
+  "memoria_mb": 1234
+- "servicio": "busqueda"
   "ambiente": "desarrollo"
-  "puerto": 8001
-  "activo": true
-  "version": "4.75.8"
-  "responsable": "Clemente Barajas"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 39
-  "region": "sa-east-1"
-  "cpu_limite_m": 292
-  "memoria_mb": 469
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": true
-  "version": "2.93.5"
-  "responsable": "Guillermo Espinosa"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 11
-  "region": "sa-east-1"
-  "cpu_limite_m": 692
-  "memoria_mb": 1028
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "2.39.88"
-  "responsable": "Alvaro Montenegro"
-  "replicas": 3
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 14
-  "region": "us-east-1"
-  "cpu_limite_m": 427
-  "memoria_mb": 1173
-- "servicio": "notificaciones"
-  "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": true
-  "version": "1.00.7"
-  "responsable": "Judith Reséndez"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 15
-  "region": "us-west-2"
-  "cpu_limite_m": 158
-  "memoria_mb": 219
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": false
-  "version": "4.33.29"
-  "responsable": "Marcela Calvillo"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 18
-  "region": "sa-east-1"
-  "cpu_limite_m": 489
-  "memoria_mb": 1923
-- "servicio": "catalogo"
-  "ambiente": "desarrollo"
-  "puerto": 8003
-  "activo": false
-  "version": "4.41.1"
-  "responsable": "Germán de León"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 47
-  "region": "sa-east-1"
-  "cpu_limite_m": 309
-  "memoria_mb": 988
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": false
-  "version": "3.7.68"
-  "responsable": "Claudia Limón"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 6
-  "region": "us-east-1"
-  "cpu_limite_m": 222
-  "memoria_mb": 174
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": true
-  "version": "1.8.70"
-  "responsable": "Eduardo Anguiano"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 13
-  "region": "us-east-1"
-  "cpu_limite_m": 234
-  "memoria_mb": 140
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": true
-  "version": "4.3.59"
-  "responsable": "Gonzalo Cisneros"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 13
-  "region": "us-east-1"
-  "cpu_limite_m": 571
-  "memoria_mb": 3291
-- "servicio": "busqueda"
-  "ambiente": "pruebas"
   "puerto": 8005
   "activo": false
-  "version": "2.63.21"
-  "responsable": "Isaac Maestas"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 21
-  "region": "us-east-1"
-  "cpu_limite_m": 722
-  "memoria_mb": 3732
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": true
-  "version": "3.42.8"
-  "responsable": "Teresa Casas"
-  "replicas": 4
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 10
-  "region": "sa-east-1"
-  "cpu_limite_m": 473
-  "memoria_mb": 453
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": true
-  "version": "1.5.6"
-  "responsable": "María Eugenia Mendoza"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 18
-  "region": "us-east-1"
-  "cpu_limite_m": 274
-  "memoria_mb": 502
-- "servicio": "catalogo"
-  "ambiente": "desarrollo"
-  "puerto": 8003
-  "activo": false
-  "version": "3.28.36"
-  "responsable": "Débora Mayorga"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 51
-  "region": "sa-east-1"
-  "cpu_limite_m": 412
-  "memoria_mb": 1167
-- "servicio": "catalogo"
-  "ambiente": "desarrollo"
-  "puerto": 8003
-  "activo": true
-  "version": "4.15.2"
-  "responsable": "Dulce María Gaytán"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 55
-  "region": "sa-east-1"
-  "cpu_limite_m": 525
-  "memoria_mb": 854
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": true
-  "version": "2.1.73"
-  "responsable": "Rebeca Díaz"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 15
-  "region": "us-west-2"
-  "cpu_limite_m": 1237
-  "memoria_mb": 3863
-- "servicio": "busqueda"
-  "ambiente": "pruebas"
-  "puerto": 8005
-  "activo": false
-  "version": "2.11.3"
-  "responsable": "Amalia Cuellar"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 30
-  "region": "sa-east-1"
-  "cpu_limite_m": 1021
-  "memoria_mb": 3234
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": true
-  "version": "2.69.63"
-  "responsable": "Lorena Montenegro"
+  "version": "2.7.85"
+  "responsable": "José Manuél Páez"
   "replicas": 1
   "nivel_log": "DEBUG"
   "tls": false
   "timeout_s": 45
   "region": "us-east-1"
-  "cpu_limite_m": 216
-  "memoria_mb": 129
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
-  "activo": false
-  "version": "2.48.2"
-  "responsable": "Vanesa Cervantes"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 44
-  "region": "us-east-1"
-  "cpu_limite_m": 1188
-  "memoria_mb": 3949
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": true
-  "version": "4.35.78"
-  "responsable": "Luis Manuel Preciado"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 35
-  "region": "us-west-2"
-  "cpu_limite_m": 867
-  "memoria_mb": 550
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": true
-  "version": "3.8.00"
-  "responsable": "Abigail Collado"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 13
-  "region": "sa-east-1"
-  "cpu_limite_m": 677
-  "memoria_mb": 2089
-- "servicio": "auth"
-  "ambiente": "desarrollo"
-  "puerto": 8001
-  "activo": false
-  "version": "3.50.89"
-  "responsable": "Amalia Longoria"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 35
-  "region": "us-east-1"
-  "cpu_limite_m": 414
-  "memoria_mb": 442
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": false
-  "version": "4.4.8"
-  "responsable": "Elvia Riojas"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 15
-  "region": "us-west-2"
-  "cpu_limite_m": 554
-  "memoria_mb": 965
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": false
-  "version": "3.69.68"
-  "responsable": "Miguel Ángel Quiroz"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 5
-  "region": "us-west-2"
-  "cpu_limite_m": 814
-  "memoria_mb": 637
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": true
-  "version": "2.7.3"
-  "responsable": "Nicolás Alvarez"
-  "replicas": 3
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 8
-  "region": "sa-east-1"
-  "cpu_limite_m": 459
-  "memoria_mb": 492
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": false
-  "version": "2.21.1"
-  "responsable": "Oswaldo Navarrete"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 14
-  "region": "us-west-2"
-  "cpu_limite_m": 545
-  "memoria_mb": 960
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": false
-  "version": "3.25.60"
-  "responsable": "Camila Marín"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 31
-  "region": "sa-east-1"
-  "cpu_limite_m": 157
-  "memoria_mb": 158
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "1.09.9"
-  "responsable": "Citlali Colunga"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 9
-  "region": "us-east-1"
-  "cpu_limite_m": 341
-  "memoria_mb": 1419
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "3.56.34"
-  "responsable": "Estela Saucedo"
-  "replicas": 3
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 7
-  "region": "us-west-2"
-  "cpu_limite_m": 1028
-  "memoria_mb": 3395
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": false
-  "version": "3.65.05"
-  "responsable": "Josefina Santacruz"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 5
-  "region": "us-west-2"
-  "cpu_limite_m": 715
-  "memoria_mb": 582
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "1.38.3"
-  "responsable": "Emiliano Ojeda"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 14
-  "region": "us-west-2"
-  "cpu_limite_m": 382
-  "memoria_mb": 636
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": true
-  "version": "3.4.37"
-  "responsable": "Paola Casanova"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 48
-  "region": "us-east-1"
-  "cpu_limite_m": 135
-  "memoria_mb": 194
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": false
-  "version": "3.6.24"
-  "responsable": "Berta Cadena"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 7
-  "region": "us-east-1"
-  "cpu_limite_m": 153
-  "memoria_mb": 173
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": false
-  "version": "2.3.15"
-  "responsable": "Laura Mena"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 22
-  "region": "us-east-1"
-  "cpu_limite_m": 304
-  "memoria_mb": 504
-- "servicio": "notificaciones"
-  "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": false
-  "version": "3.08.9"
-  "responsable": "Raúl Reyes"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 22
-  "region": "us-east-1"
-  "cpu_limite_m": 248
-  "memoria_mb": 208
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": true
-  "version": "1.98.92"
-  "responsable": "Laura Rico"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 14
-  "region": "sa-east-1"
-  "cpu_limite_m": 394
-  "memoria_mb": 493
-- "servicio": "notificaciones"
-  "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": false
-  "version": "1.9.9"
-  "responsable": "Julio Correa"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 23
-  "region": "us-west-2"
-  "cpu_limite_m": 218
-  "memoria_mb": 240
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": true
-  "version": "4.2.8"
-  "responsable": "Alvaro Flores"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 13
-  "region": "us-east-1"
-  "cpu_limite_m": 813
-  "memoria_mb": 2710
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "2.5.17"
-  "responsable": "Rocío Moya"
-  "replicas": 3
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 7
-  "region": "us-east-1"
-  "cpu_limite_m": 1086
-  "memoria_mb": 3095
-- "servicio": "auth"
-  "ambiente": "desarrollo"
-  "puerto": 8001
-  "activo": false
-  "version": "3.0.04"
-  "responsable": "Timoteo Mondragón"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 59
-  "region": "us-east-1"
-  "cpu_limite_m": 469
-  "memoria_mb": 394
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": true
-  "version": "1.1.22"
-  "responsable": "Magdalena Esquibel"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 10
-  "region": "us-west-2"
-  "cpu_limite_m": 1000
-  "memoria_mb": 852
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": false
-  "version": "3.2.11"
-  "responsable": "Eric Rentería"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 39
-  "region": "sa-east-1"
-  "cpu_limite_m": 679
-  "memoria_mb": 977
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "2.24.59"
-  "responsable": "Paola Garay"
-  "replicas": 3
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 9
-  "region": "us-east-1"
-  "cpu_limite_m": 319
-  "memoria_mb": 1891
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "3.11.47"
-  "responsable": "Benito Sánchez"
-  "replicas": 4
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 13
-  "region": "us-east-1"
-  "cpu_limite_m": 1241
-  "memoria_mb": 2847
-- "servicio": "notificaciones"
-  "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": true
-  "version": "2.7.4"
-  "responsable": "Zoé Terrazas"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 23
-  "region": "us-west-2"
-  "cpu_limite_m": 125
-  "memoria_mb": 233
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": true
-  "version": "2.62.2"
-  "responsable": "Aurora Rojas"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 14
-  "region": "sa-east-1"
-  "cpu_limite_m": 1248
-  "memoria_mb": 3952
-- "servicio": "catalogo"
-  "ambiente": "desarrollo"
-  "puerto": 8003
-  "activo": false
-  "version": "1.44.14"
-  "responsable": "Benito Rael"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 35
-  "region": "us-east-1"
-  "cpu_limite_m": 324
-  "memoria_mb": 1206
-- "servicio": "notificaciones"
-  "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": false
-  "version": "3.2.85"
-  "responsable": "Bruno Adame"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 26
-  "region": "us-west-2"
-  "cpu_limite_m": 129
-  "memoria_mb": 208
+  "cpu_limite_m": 1319
+  "memoria_mb": 2668
 - "servicio": "catalogo"
   "ambiente": "desarrollo"
   "puerto": 8003
   "activo": true
-  "version": "4.57.7"
-  "responsable": "Alfonso Echeverría"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 44
-  "region": "us-east-1"
-  "cpu_limite_m": 483
-  "memoria_mb": 1319
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": false
-  "version": "4.4.50"
-  "responsable": "Óliver Verdugo"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 8
-  "region": "us-east-1"
-  "cpu_limite_m": 216
-  "memoria_mb": 205
-- "servicio": "auth"
-  "ambiente": "desarrollo"
-  "puerto": 8001
-  "activo": false
-  "version": "2.27.68"
-  "responsable": "Gilberto Villareal"
+  "version": "4.9.9"
+  "responsable": "Gloria Ordóñez"
   "replicas": 1
   "nivel_log": "DEBUG"
   "tls": false
   "timeout_s": 32
-  "region": "sa-east-1"
-  "cpu_limite_m": 311
-  "memoria_mb": 356
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": false
-  "version": "4.8.5"
-  "responsable": "Bernardo Patiño"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 10
-  "region": "us-east-1"
-  "cpu_limite_m": 237
-  "memoria_mb": 249
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": true
-  "version": "4.44.0"
-  "responsable": "Nelly Abreu"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 44
-  "region": "sa-east-1"
-  "cpu_limite_m": 132
-  "memoria_mb": 155
-- "servicio": "notificaciones"
+  "region": "us-west-2"
+  "cpu_limite_m": 431
+  "memoria_mb": 828
+- "servicio": "auth"
   "ambiente": "pruebas"
-  "puerto": 8004
+  "puerto": 8001
   "activo": false
-  "version": "1.18.9"
-  "responsable": "María Cristina Terrazas"
+  "version": "4.5.7"
+  "responsable": "Yuridia Quiroz"
   "replicas": 2
   "nivel_log": "INFO"
   "tls": true
-  "timeout_s": 26
-  "region": "us-west-2"
-  "cpu_limite_m": 144
-  "memoria_mb": 239
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": true
-  "version": "4.19.56"
-  "responsable": "Concepción Gutiérrez"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 9
-  "region": "us-east-1"
-  "cpu_limite_m": 629
-  "memoria_mb": 4048
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": false
-  "version": "2.88.75"
-  "responsable": "Gonzalo Armas"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 5
+  "timeout_s": 27
   "region": "sa-east-1"
-  "cpu_limite_m": 189
-  "memoria_mb": 131
-- "servicio": "auth"
-  "ambiente": "desarrollo"
-  "puerto": 8001
-  "activo": false
-  "version": "4.1.77"
-  "responsable": "Martha Balderas"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 50
-  "region": "us-east-1"
-  "cpu_limite_m": 457
-  "memoria_mb": 490
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "4.39.7"
-  "responsable": "Rodrigo Sanabria"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 7
-  "region": "sa-east-1"
-  "cpu_limite_m": 667
-  "memoria_mb": 3452
+  "cpu_limite_m": 356
+  "memoria_mb": 409
 - "servicio": "pagos"
   "ambiente": "produccion"
   "puerto": 8002
   "activo": false
-  "version": "3.8.3"
-  "responsable": "Javier Puga"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 6
-  "region": "us-east-1"
-  "cpu_limite_m": 574
-  "memoria_mb": 861
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": false
-  "version": "1.4.6"
-  "responsable": "Ángela Rangel"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 28
-  "region": "us-east-1"
-  "cpu_limite_m": 564
-  "memoria_mb": 676
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": false
-  "version": "3.2.55"
-  "responsable": "Amelia Segovia"
-  "replicas": 4
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 12
-  "region": "us-east-1"
-  "cpu_limite_m": 929
-  "memoria_mb": 997
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": false
-  "version": "3.86.83"
-  "responsable": "Natividad Marín"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 14
-  "region": "us-west-2"
-  "cpu_limite_m": 223
-  "memoria_mb": 160
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "1.67.93"
-  "responsable": "Daniel Rodríguez"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 7
-  "region": "us-west-2"
-  "cpu_limite_m": 529
-  "memoria_mb": 1516
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
-  "activo": false
-  "version": "2.46.37"
-  "responsable": "Fernando Brito"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 46
-  "region": "us-west-2"
-  "cpu_limite_m": 1430
-  "memoria_mb": 1470
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "1.8.0"
-  "responsable": "Lorenzo Collado"
-  "replicas": 6
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 9
-  "region": "us-east-1"
-  "cpu_limite_m": 687
-  "memoria_mb": 1835
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": false
-  "version": "3.61.62"
-  "responsable": "Gregorio Roldán"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 14
-  "region": "sa-east-1"
-  "cpu_limite_m": 151
-  "memoria_mb": 238
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "3.25.10"
-  "responsable": "Micaela Hurtado"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 11
-  "region": "sa-east-1"
-  "cpu_limite_m": 501
-  "memoria_mb": 1933
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": false
-  "version": "2.5.88"
-  "responsable": "Berta Caraballo"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 8
-  "region": "sa-east-1"
-  "cpu_limite_m": 459
-  "memoria_mb": 398
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": true
-  "version": "2.59.66"
-  "responsable": "Laura Llamas"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 7
-  "region": "us-west-2"
-  "cpu_limite_m": 241
-  "memoria_mb": 215
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "3.2.15"
-  "responsable": "Oswaldo Herrera"
+  "version": "2.0.62"
+  "responsable": "Aldo Acevedo"
   "replicas": 3
   "nivel_log": "WARN"
   "tls": true
   "timeout_s": 6
-  "region": "us-west-2"
-  "cpu_limite_m": 302
-  "memoria_mb": 786
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": true
-  "version": "1.8.04"
-  "responsable": "José Jiménez"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 38
-  "region": "sa-east-1"
-  "cpu_limite_m": 515
-  "memoria_mb": 819
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": true
-  "version": "2.8.05"
-  "responsable": "Rodolfo Villalpando"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 10
-  "region": "sa-east-1"
-  "cpu_limite_m": 772
-  "memoria_mb": 885
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": false
-  "version": "4.0.93"
-  "responsable": "Aida Galarza"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 58
   "region": "us-east-1"
-  "cpu_limite_m": 572
-  "memoria_mb": 764
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
+  "cpu_limite_m": 725
+  "memoria_mb": 881
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
   "activo": false
-  "version": "4.38.65"
-  "responsable": "Helena Rangel"
-  "replicas": 4
+  "version": "1.34.99"
+  "responsable": "Bruno Alcaraz"
+  "replicas": 2
   "nivel_log": "INFO"
   "tls": true
-  "timeout_s": 14
+  "timeout_s": 15
+  "region": "us-west-2"
+  "cpu_limite_m": 426
+  "memoria_mb": 829
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "2.1.63"
+  "responsable": "Óscar Ortega"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 53
   "region": "us-east-1"
-  "cpu_limite_m": 285
-  "memoria_mb": 275
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": true
-  "version": "3.4.99"
-  "responsable": "Jaqueline de Jesús"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 13
-  "region": "us-west-2"
-  "cpu_limite_m": 1018
-  "memoria_mb": 2190
-- "servicio": "catalogo"
-  "ambiente": "desarrollo"
-  "puerto": 8003
-  "activo": true
-  "version": "1.72.26"
-  "responsable": "Carla Montes"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 30
-  "region": "us-west-2"
-  "cpu_limite_m": 715
-  "memoria_mb": 1550
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
-  "activo": true
-  "version": "4.9.48"
-  "responsable": "Francisco Segovia"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 49
-  "region": "sa-east-1"
-  "cpu_limite_m": 651
-  "memoria_mb": 2535
+  "cpu_limite_m": 229
+  "memoria_mb": 186
 - "servicio": "pagos"
   "ambiente": "desarrollo"
   "puerto": 8002
   "activo": false
-  "version": "2.5.17"
-  "responsable": "Serafín Rodarte"
+  "version": "4.58.76"
+  "responsable": "José Manuél Valles"
   "replicas": 1
   "nivel_log": "DEBUG"
   "tls": false
   "timeout_s": 55
   "region": "us-west-2"
-  "cpu_limite_m": 734
-  "memoria_mb": 792
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": true
-  "version": "4.39.2"
-  "responsable": "Evelio Alcala"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 13
-  "region": "sa-east-1"
-  "cpu_limite_m": 910
-  "memoria_mb": 979
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": true
-  "version": "2.1.93"
-  "responsable": "Karla Rodríquez"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 42
-  "region": "us-east-1"
-  "cpu_limite_m": 106
-  "memoria_mb": 217
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "4.9.38"
-  "responsable": "José Eduardo Tirado"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 10
-  "region": "us-west-2"
-  "cpu_limite_m": 1021
-  "memoria_mb": 2223
-- "servicio": "catalogo"
-  "ambiente": "desarrollo"
-  "puerto": 8003
-  "activo": false
-  "version": "2.05.2"
-  "responsable": "Adriana Vallejo"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 40
-  "region": "us-west-2"
-  "cpu_limite_m": 662
-  "memoria_mb": 2005
+  "cpu_limite_m": 696
+  "memoria_mb": 929
 - "servicio": "pagos"
   "ambiente": "pruebas"
   "puerto": 8002
   "activo": true
-  "version": "4.7.48"
-  "responsable": "Ernesto Ontiveros"
+  "version": "2.01.2"
+  "responsable": "Josefina Esquivel"
   "replicas": 2
   "nivel_log": "INFO"
   "tls": true
-  "timeout_s": 22
+  "timeout_s": 30
   "region": "us-west-2"
-  "cpu_limite_m": 656
-  "memoria_mb": 764
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": true
-  "version": "1.22.28"
-  "responsable": "Hilda Suárez"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 15
-  "region": "sa-east-1"
-  "cpu_limite_m": 439
-  "memoria_mb": 1335
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": true
-  "version": "1.6.31"
-  "responsable": "Esther Mota"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 37
-  "region": "us-east-1"
-  "cpu_limite_m": 554
-  "memoria_mb": 964
-- "servicio": "catalogo"
-  "ambiente": "desarrollo"
-  "puerto": 8003
-  "activo": true
-  "version": "2.82.37"
-  "responsable": "Magdalena Mata"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 43
-  "region": "us-east-1"
-  "cpu_limite_m": 316
-  "memoria_mb": 950
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": false
-  "version": "1.5.7"
-  "responsable": "Amanda Carrillo"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 5
-  "region": "us-west-2"
-  "cpu_limite_m": 291
-  "memoria_mb": 332
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": true
-  "version": "4.8.95"
-  "responsable": "Samuel Corona"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 20
-  "region": "us-east-1"
-  "cpu_limite_m": 709
-  "memoria_mb": 1837
+  "cpu_limite_m": 774
+  "memoria_mb": 660
 - "servicio": "busqueda"
   "ambiente": "pruebas"
   "puerto": 8005
-  "activo": true
-  "version": "2.8.22"
-  "responsable": "Judith Raya"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 21
-  "region": "us-east-1"
-  "cpu_limite_m": 733
-  "memoria_mb": 2752
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": true
-  "version": "4.5.58"
-  "responsable": "Linda Alcántar"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 16
-  "region": "sa-east-1"
-  "cpu_limite_m": 627
-  "memoria_mb": 1021
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
   "activo": false
-  "version": "4.3.99"
-  "responsable": "Lilia Olivares"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 6
-  "region": "us-east-1"
-  "cpu_limite_m": 504
-  "memoria_mb": 996
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
-  "activo": false
-  "version": "1.9.1"
-  "responsable": "Diana Dávila"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 48
-  "region": "us-east-1"
-  "cpu_limite_m": 1406
-  "memoria_mb": 2672
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": true
-  "version": "2.3.85"
-  "responsable": "Ángela Muñiz"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 37
-  "region": "sa-east-1"
-  "cpu_limite_m": 249
-  "memoria_mb": 196
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
-  "activo": true
-  "version": "3.9.50"
-  "responsable": "Juan Carlos Tejada"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 24
-  "region": "us-east-1"
-  "cpu_limite_m": 981
-  "memoria_mb": 912
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": true
-  "version": "4.74.76"
-  "responsable": "María Luisa Barela"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 26
-  "region": "us-east-1"
-  "cpu_limite_m": 269
-  "memoria_mb": 393
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": true
-  "version": "1.5.7"
-  "responsable": "Amelia Valdez"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 14
-  "region": "sa-east-1"
-  "cpu_limite_m": 967
-  "memoria_mb": 571
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": false
-  "version": "3.8.9"
-  "responsable": "Aida Alonzo"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 23
-  "region": "sa-east-1"
-  "cpu_limite_m": 479
-  "memoria_mb": 1762
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
-  "activo": true
-  "version": "4.8.12"
-  "responsable": "Úrsula Roque"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 58
-  "region": "sa-east-1"
-  "cpu_limite_m": 851
-  "memoria_mb": 4085
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": false
-  "version": "4.94.10"
-  "responsable": "Reina Casillas"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 5
-  "region": "us-west-2"
-  "cpu_limite_m": 141
-  "memoria_mb": 137
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": false
-  "version": "4.96.3"
-  "responsable": "Mayte Vallejo"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 12
-  "region": "us-west-2"
-  "cpu_limite_m": 570
-  "memoria_mb": 713
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": false
-  "version": "1.51.4"
-  "responsable": "Aida Almonte"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 26
-  "region": "us-east-1"
-  "cpu_limite_m": 259
-  "memoria_mb": 1391
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": true
-  "version": "2.33.8"
-  "responsable": "Emilio Concepción"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 8
-  "region": "us-west-2"
-  "cpu_limite_m": 173
-  "memoria_mb": 227
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": true
-  "version": "3.55.36"
-  "responsable": "Berta Meraz"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 21
-  "region": "us-west-2"
-  "cpu_limite_m": 405
-  "memoria_mb": 415
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
-  "activo": true
-  "version": "2.77.0"
-  "responsable": "Gerardo Ponce"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 21
-  "region": "us-west-2"
-  "cpu_limite_m": 996
-  "memoria_mb": 625
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": false
-  "version": "2.58.60"
-  "responsable": "Anel Escobar"
-  "replicas": 3
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 8
-  "region": "sa-east-1"
-  "cpu_limite_m": 198
-  "memoria_mb": 189
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": false
-  "version": "2.0.1"
-  "responsable": "Conchita Castillo"
-  "replicas": 3
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 12
-  "region": "us-east-1"
-  "cpu_limite_m": 319
-  "memoria_mb": 499
-- "servicio": "busqueda"
-  "ambiente": "pruebas"
-  "puerto": 8005
-  "activo": true
-  "version": "3.16.6"
-  "responsable": "Arturo Leyva"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 16
-  "region": "us-east-1"
-  "cpu_limite_m": 1300
-  "memoria_mb": 2094
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": false
-  "version": "2.4.5"
-  "responsable": "Zacarías Zelaya"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 24
-  "region": "us-west-2"
-  "cpu_limite_m": 366
-  "memoria_mb": 349
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": false
-  "version": "3.94.16"
-  "responsable": "Wendolin Narváez"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 12
-  "region": "sa-east-1"
-  "cpu_limite_m": 276
-  "memoria_mb": 1778
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": false
-  "version": "3.07.4"
-  "responsable": "Abraham Ávila"
-  "replicas": 6
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 8
-  "region": "us-east-1"
-  "cpu_limite_m": 169
-  "memoria_mb": 212
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": true
-  "version": "2.65.71"
-  "responsable": "Ramiro Pelayo"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 18
-  "region": "us-west-2"
-  "cpu_limite_m": 327
-  "memoria_mb": 715
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": false
-  "version": "2.9.4"
-  "responsable": "Jaqueline Roldán"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 29
-  "region": "sa-east-1"
-  "cpu_limite_m": 392
-  "memoria_mb": 438
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": true
-  "version": "3.81.3"
-  "responsable": "Carlota Rosales"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 15
-  "region": "us-east-1"
-  "cpu_limite_m": 463
-  "memoria_mb": 371
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": true
-  "version": "1.0.96"
-  "responsable": "Dulce María Solorio"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 32
-  "region": "sa-east-1"
-  "cpu_limite_m": 980
-  "memoria_mb": 835
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "3.10.7"
-  "responsable": "Héctor Vélez"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 5
-  "region": "sa-east-1"
-  "cpu_limite_m": 455
-  "memoria_mb": 1052
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": false
-  "version": "2.0.84"
-  "responsable": "Abigail Colón"
-  "replicas": 3
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 5
-  "region": "us-west-2"
-  "cpu_limite_m": 946
-  "memoria_mb": 577
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "4.4.8"
-  "responsable": "Leticia Almaraz"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 5
-  "region": "us-east-1"
-  "cpu_limite_m": 1255
-  "memoria_mb": 3830
-- "servicio": "notificaciones"
-  "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": true
-  "version": "3.7.55"
-  "responsable": "Alejandro de la O"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 22
-  "region": "sa-east-1"
-  "cpu_limite_m": 196
-  "memoria_mb": 240
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": true
-  "version": "3.1.75"
-  "responsable": "Jerónimo Muro"
-  "replicas": 3
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 11
-  "region": "sa-east-1"
-  "cpu_limite_m": 179
-  "memoria_mb": 134
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
-  "activo": true
-  "version": "1.60.0"
-  "responsable": "Sara Palomo"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 38
-  "region": "us-east-1"
-  "cpu_limite_m": 647
-  "memoria_mb": 4091
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": false
-  "version": "3.41.4"
-  "responsable": "Abel Arenas"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 31
-  "region": "sa-east-1"
-  "cpu_limite_m": 974
-  "memoria_mb": 640
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": true
-  "version": "4.3.94"
-  "responsable": "Susana Rascón"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 40
-  "region": "us-east-1"
-  "cpu_limite_m": 888
-  "memoria_mb": 814
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": false
-  "version": "3.7.77"
-  "responsable": "Teresa Crespo"
+  "version": "4.85.77"
+  "responsable": "Eugenia Arroyo"
   "replicas": 2
   "nivel_log": "INFO"
   "tls": true
   "timeout_s": 17
-  "region": "sa-east-1"
-  "cpu_limite_m": 628
-  "memoria_mb": 1993
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
-  "activo": false
-  "version": "1.0.89"
-  "responsable": "Samuel Caldera"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 40
-  "region": "us-east-1"
-  "cpu_limite_m": 1021
-  "memoria_mb": 3535
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": false
-  "version": "3.85.8"
-  "responsable": "Gloria Muñiz"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 8
-  "region": "sa-east-1"
-  "cpu_limite_m": 247
-  "memoria_mb": 218
-- "servicio": "notificaciones"
-  "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": false
-  "version": "1.2.02"
-  "responsable": "Gloria Guzmán"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 20
   "region": "us-west-2"
-  "cpu_limite_m": 192
-  "memoria_mb": 194
-- "servicio": "notificaciones"
+  "cpu_limite_m": 558
+  "memoria_mb": 2302
+- "servicio": "pagos"
   "ambiente": "pruebas"
-  "puerto": 8004
+  "puerto": 8002
   "activo": true
-  "version": "1.1.8"
-  "responsable": "Elsa Linares"
+  "version": "3.2.8"
+  "responsable": "Clara Porras"
   "replicas": 2
   "nivel_log": "INFO"
   "tls": true
-  "timeout_s": 26
-  "region": "us-west-2"
-  "cpu_limite_m": 168
-  "memoria_mb": 201
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": true
-  "version": "3.6.3"
-  "responsable": "Mario Angulo"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 32
-  "region": "sa-east-1"
-  "cpu_limite_m": 128
-  "memoria_mb": 155
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "3.8.68"
-  "responsable": "Aldonza Rael"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 10
-  "region": "sa-east-1"
-  "cpu_limite_m": 1088
-  "memoria_mb": 3633
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": true
-  "version": "1.6.48"
-  "responsable": "Noemí Cuellar"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 51
+  "timeout_s": 19
   "region": "us-east-1"
-  "cpu_limite_m": 228
-  "memoria_mb": 240
-- "servicio": "auth"
+  "cpu_limite_m": 883
+  "memoria_mb": 649
+- "servicio": "notificaciones"
   "ambiente": "produccion"
-  "puerto": 8001
+  "puerto": 8004
   "activo": true
-  "version": "1.61.0"
-  "responsable": "Pamela Aguilar"
+  "version": "2.7.8"
+  "responsable": "Linda Cantú"
   "replicas": 3
   "nivel_log": "WARN"
   "tls": true
-  "timeout_s": 5
-  "region": "us-west-2"
-  "cpu_limite_m": 476
-  "memoria_mb": 495
+  "timeout_s": 15
+  "region": "us-east-1"
+  "cpu_limite_m": 126
+  "memoria_mb": 242
 - "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": true
-  "version": "4.3.07"
-  "responsable": "Fidel Ochoa"
-  "replicas": 4
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 10
-  "region": "us-east-1"
-  "cpu_limite_m": 347
-  "memoria_mb": 363
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": false
-  "version": "4.39.29"
-  "responsable": "Irene Carrión"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 50
-  "region": "us-west-2"
-  "cpu_limite_m": 701
-  "memoria_mb": 550
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": true
-  "version": "3.9.0"
-  "responsable": "Miguel Arellano"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 38
-  "region": "us-east-1"
-  "cpu_limite_m": 734
-  "memoria_mb": 592
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": true
-  "version": "4.86.6"
-  "responsable": "Victoria de León"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 42
-  "region": "us-east-1"
-  "cpu_limite_m": 177
-  "memoria_mb": 173
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "2.0.04"
-  "responsable": "Perla Cazares"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 6
-  "region": "us-west-2"
-  "cpu_limite_m": 695
-  "memoria_mb": 731
-- "servicio": "notificaciones"
   "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": false
-  "version": "4.4.18"
-  "responsable": "Ricardo Nájera"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 29
-  "region": "sa-east-1"
-  "cpu_limite_m": 200
-  "memoria_mb": 215
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": true
-  "version": "3.48.21"
-  "responsable": "Santiago Robles"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 31
-  "region": "us-east-1"
-  "cpu_limite_m": 623
-  "memoria_mb": 668
-- "servicio": "auth"
-  "ambiente": "desarrollo"
   "puerto": 8001
-  "activo": true
-  "version": "3.0.0"
-  "responsable": "Eloy Villaseñor"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 60
-  "region": "us-west-2"
-  "cpu_limite_m": 477
-  "memoria_mb": 272
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": true
-  "version": "4.00.6"
-  "responsable": "Amador Ulibarri"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 56
-  "region": "us-east-1"
-  "cpu_limite_m": 142
-  "memoria_mb": 222
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
   "activo": false
-  "version": "1.13.42"
-  "responsable": "Cristobal Páez"
+  "version": "3.3.7"
+  "responsable": "Julio Serrato"
   "replicas": 2
   "nivel_log": "INFO"
   "tls": true
   "timeout_s": 23
   "region": "sa-east-1"
-  "cpu_limite_m": 589
-  "memoria_mb": 1493
+  "cpu_limite_m": 462
+  "memoria_mb": 481
 - "servicio": "pagos"
-  "ambiente": "produccion"
+  "ambiente": "pruebas"
   "puerto": 8002
   "activo": false
-  "version": "1.33.41"
-  "responsable": "Alberto Camacho"
-  "replicas": 3
-  "nivel_log": "WARN"
+  "version": "1.4.73"
+  "responsable": "Dulce María Menéndez"
+  "replicas": 2
+  "nivel_log": "INFO"
   "tls": true
-  "timeout_s": 6
+  "timeout_s": 19
   "region": "us-east-1"
-  "cpu_limite_m": 801
-  "memoria_mb": 802
-- "servicio": "auth"
+  "cpu_limite_m": 654
+  "memoria_mb": 728
+- "servicio": "busqueda"
   "ambiente": "pruebas"
-  "puerto": 8001
+  "puerto": 8005
   "activo": false
-  "version": "3.2.2"
-  "responsable": "Olga Quintero"
+  "version": "4.63.1"
+  "responsable": "Luz Lucio"
   "replicas": 2
   "nivel_log": "INFO"
   "tls": false
-  "timeout_s": 19
+  "timeout_s": 15
   "region": "us-east-1"
-  "cpu_limite_m": 477
-  "memoria_mb": 275
+  "cpu_limite_m": 1162
+  "memoria_mb": 3605
 - "servicio": "catalogo"
-  "ambiente": "pruebas"
+  "ambiente": "desarrollo"
   "puerto": 8003
-  "activo": true
-  "version": "3.17.65"
-  "responsable": "Eduardo Tijerina"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 24
-  "region": "sa-east-1"
-  "cpu_limite_m": 474
-  "memoria_mb": 698
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": true
-  "version": "2.26.7"
-  "responsable": "Rosa Espinosa"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 26
-  "region": "us-east-1"
-  "cpu_limite_m": 306
-  "memoria_mb": 1448
+  "activo": false
+  "version": "2.13.2"
+  "responsable": "Yuridia Cano"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 55
+  "region": "us-west-2"
+  "cpu_limite_m": 588
+  "memoria_mb": 1585
 - "servicio": "busqueda"
   "ambiente": "desarrollo"
   "puerto": 8005
   "activo": false
-  "version": "1.5.0"
-  "responsable": "Sonia Coronado"
+  "version": "2.3.2"
+  "responsable": "Nicolás Vallejo"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 58
+  "region": "us-east-1"
+  "cpu_limite_m": 926
+  "memoria_mb": 3175
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "2.3.2"
+  "responsable": "María Elena Terán"
   "replicas": 1
   "nivel_log": "DEBUG"
   "tls": false
   "timeout_s": 43
-  "region": "us-west-2"
-  "cpu_limite_m": 602
-  "memoria_mb": 1239
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
+  "region": "us-east-1"
+  "cpu_limite_m": 609
+  "memoria_mb": 1775
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
   "activo": false
-  "version": "1.4.75"
-  "responsable": "Esther Ramos"
+  "version": "2.1.8"
+  "responsable": "Jacinto Casares"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 46
+  "region": "us-east-1"
+  "cpu_limite_m": 519
+  "memoria_mb": 1834
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "1.74.6"
+  "responsable": "Adriana Vázquez"
   "replicas": 2
   "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 27
+  "region": "sa-east-1"
+  "cpu_limite_m": 489
+  "memoria_mb": 307
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "3.35.30"
+  "responsable": "Renato Pizarro"
+  "replicas": 1
+  "nivel_log": "DEBUG"
   "tls": false
-  "timeout_s": 30
+  "timeout_s": 57
   "region": "us-east-1"
-  "cpu_limite_m": 773
-  "memoria_mb": 600
+  "cpu_limite_m": 437
+  "memoria_mb": 267
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "4.7.59"
+  "responsable": "Yolanda Menéndez"
+  "replicas": 6
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 12
+  "region": "us-west-2"
+  "cpu_limite_m": 233
+  "memoria_mb": 253
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "1.02.0"
+  "responsable": "Lilia Tello"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 14
+  "region": "us-west-2"
+  "cpu_limite_m": 395
+  "memoria_mb": 1068
 - "servicio": "busqueda"
   "ambiente": "produccion"
   "puerto": 8005
   "activo": true
-  "version": "2.32.9"
-  "responsable": "Adela Velásquez"
+  "version": "2.16.0"
+  "responsable": "Esteban Carbajal"
   "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 12
+  "region": "us-east-1"
+  "cpu_limite_m": 1356
+  "memoria_mb": 3468
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "3.0.04"
+  "responsable": "Elvia Delgado"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 33
+  "region": "sa-east-1"
+  "cpu_limite_m": 272
+  "memoria_mb": 369
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "2.4.0"
+  "responsable": "María Cristina Cabrera"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 19
+  "region": "us-east-1"
+  "cpu_limite_m": 890
+  "memoria_mb": 3465
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "2.5.75"
+  "responsable": "Minerva Munguía"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 60
+  "region": "sa-east-1"
+  "cpu_limite_m": 960
+  "memoria_mb": 830
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "3.02.84"
+  "responsable": "Federico Villanueva"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 11
+  "region": "us-west-2"
+  "cpu_limite_m": 813
+  "memoria_mb": 524
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "3.8.7"
+  "responsable": "Frida Rolón"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 14
+  "region": "us-west-2"
+  "cpu_limite_m": 209
+  "memoria_mb": 180
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "2.71.80"
+  "responsable": "Eugenio Alemán"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 52
+  "region": "us-east-1"
+  "cpu_limite_m": 401
+  "memoria_mb": 319
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "2.3.41"
+  "responsable": "Alberto Pacheco"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-east-1"
+  "cpu_limite_m": 172
+  "memoria_mb": 185
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "4.61.2"
+  "responsable": "Abel Collado"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 25
+  "region": "us-east-1"
+  "cpu_limite_m": 552
+  "memoria_mb": 1885
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "1.6.5"
+  "responsable": "Verónica Muro"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 27
+  "region": "us-east-1"
+  "cpu_limite_m": 150
+  "memoria_mb": 188
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "3.4.25"
+  "responsable": "Isabela Mayorga"
+  "replicas": 6
   "nivel_log": "WARN"
   "tls": true
   "timeout_s": 13
   "region": "us-east-1"
-  "cpu_limite_m": 530
-  "memoria_mb": 2453
+  "cpu_limite_m": 344
+  "memoria_mb": 367
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "4.4.8"
+  "responsable": "Susana Miramontes"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 30
+  "region": "sa-east-1"
+  "cpu_limite_m": 348
+  "memoria_mb": 399
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "3.02.41"
+  "responsable": "Gilberto Farías"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 27
+  "region": "sa-east-1"
+  "cpu_limite_m": 878
+  "memoria_mb": 660
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "3.2.7"
+  "responsable": "Mónica Esparza"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 31
+  "region": "us-east-1"
+  "cpu_limite_m": 720
+  "memoria_mb": 1257
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "4.70.6"
+  "responsable": "Dolores Porras"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "sa-east-1"
+  "cpu_limite_m": 525
+  "memoria_mb": 1067
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "1.02.37"
+  "responsable": "Cecilia Alcántar"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 29
+  "region": "us-west-2"
+  "cpu_limite_m": 155
+  "memoria_mb": 170
 - "servicio": "notificaciones"
   "ambiente": "desarrollo"
   "puerto": 8004
+  "activo": true
+  "version": "3.47.8"
+  "responsable": "Irma Pelayo"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 35
+  "region": "sa-east-1"
+  "cpu_limite_m": 198
+  "memoria_mb": 174
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "2.63.09"
+  "responsable": "Clara Gutiérrez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 21
+  "region": "sa-east-1"
+  "cpu_limite_m": 362
+  "memoria_mb": 1835
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "3.9.5"
+  "responsable": "Ilse Pérez"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 14
+  "region": "us-east-1"
+  "cpu_limite_m": 668
+  "memoria_mb": 1007
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "2.83.2"
+  "responsable": "Jacobo Ayala"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 23
+  "region": "us-west-2"
+  "cpu_limite_m": 288
+  "memoria_mb": 1565
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
   "activo": false
-  "version": "2.2.40"
-  "responsable": "Mónica Casárez"
+  "version": "1.2.56"
+  "responsable": "Fidel Espinoza"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 21
+  "region": "sa-east-1"
+  "cpu_limite_m": 1468
+  "memoria_mb": 4052
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "4.6.0"
+  "responsable": "Claudio Navarro"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 12
+  "region": "us-east-1"
+  "cpu_limite_m": 696
+  "memoria_mb": 795
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "1.1.3"
+  "responsable": "Israel Loera"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 53
+  "region": "us-east-1"
+  "cpu_limite_m": 749
+  "memoria_mb": 742
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "1.80.2"
+  "responsable": "Francisco Javier Pérez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 58
+  "region": "us-west-2"
+  "cpu_limite_m": 450
+  "memoria_mb": 939
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "1.0.1"
+  "responsable": "Claudia Perales"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 49
+  "region": "us-west-2"
+  "cpu_limite_m": 1434
+  "memoria_mb": 3509
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "4.60.5"
+  "responsable": "Pascual Casanova"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 13
+  "region": "us-east-1"
+  "cpu_limite_m": 911
+  "memoria_mb": 533
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "1.48.70"
+  "responsable": "Ana Villegas"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 53
+  "region": "sa-east-1"
+  "cpu_limite_m": 477
+  "memoria_mb": 1908
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "3.2.5"
+  "responsable": "Guadalupe Carvajal"
   "replicas": 1
   "nivel_log": "DEBUG"
   "tls": false
   "timeout_s": 53
   "region": "us-west-2"
-  "cpu_limite_m": 221
-  "memoria_mb": 197
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": false
-  "version": "3.12.06"
-  "responsable": "Lilia Castellanos"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 13
-  "region": "sa-east-1"
-  "cpu_limite_m": 446
-  "memoria_mb": 1535
-- "servicio": "notificaciones"
+  "cpu_limite_m": 356
+  "memoria_mb": 287
+- "servicio": "auth"
   "ambiente": "pruebas"
-  "puerto": 8004
+  "puerto": 8001
   "activo": true
-  "version": "3.8.8"
-  "responsable": "Miriam Cuellar"
+  "version": "2.0.36"
+  "responsable": "Omar Matos"
   "replicas": 2
   "nivel_log": "INFO"
   "tls": true
-  "timeout_s": 26
-  "region": "sa-east-1"
-  "cpu_limite_m": 141
-  "memoria_mb": 154
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": true
-  "version": "3.1.51"
-  "responsable": "Patricio Meza"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 11
-  "region": "us-east-1"
-  "cpu_limite_m": 469
-  "memoria_mb": 377
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": false
-  "version": "3.4.06"
-  "responsable": "Nancy Arevalo"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 14
+  "timeout_s": 20
   "region": "us-west-2"
-  "cpu_limite_m": 684
-  "memoria_mb": 1792
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "2.73.2"
-  "responsable": "Noelia Lerma"
-  "replicas": 3
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 13
-  "region": "sa-east-1"
-  "cpu_limite_m": 313
-  "memoria_mb": 1081
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
-  "activo": false
-  "version": "4.96.14"
-  "responsable": "Delia Gallegos"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 17
-  "region": "sa-east-1"
-  "cpu_limite_m": 923
-  "memoria_mb": 517
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": true
-  "version": "1.8.0"
-  "responsable": "Enrique Lira"
-  "replicas": 4
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 8
-  "region": "us-west-2"
-  "cpu_limite_m": 239
-  "memoria_mb": 166
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": false
-  "version": "1.63.24"
-  "responsable": "Daniel Botello"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 60
-  "region": "us-west-2"
-  "cpu_limite_m": 206
-  "memoria_mb": 197
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "3.4.84"
-  "responsable": "Esperanza Garrido"
-  "replicas": 4
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 10
-  "region": "us-east-1"
-  "cpu_limite_m": 494
-  "memoria_mb": 1542
-- "servicio": "auth"
-  "ambiente": "desarrollo"
-  "puerto": 8001
-  "activo": false
-  "version": "3.94.87"
-  "responsable": "Catalina Concepción"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 56
-  "region": "us-west-2"
-  "cpu_limite_m": 291
+  "cpu_limite_m": 372
   "memoria_mb": 447
 - "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": false
-  "version": "1.4.00"
-  "responsable": "Gabino Briseño"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 9
-  "region": "us-west-2"
-  "cpu_limite_m": 347
-  "memoria_mb": 300
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": false
-  "version": "1.09.87"
-  "responsable": "Araceli Cisneros"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 11
-  "region": "sa-east-1"
-  "cpu_limite_m": 272
-  "memoria_mb": 385
-- "servicio": "auth"
-  "ambiente": "desarrollo"
-  "puerto": 8001
-  "activo": true
-  "version": "4.4.1"
-  "responsable": "Carmen Urías"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 38
-  "region": "us-east-1"
-  "cpu_limite_m": 274
-  "memoria_mb": 499
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": false
-  "version": "1.5.46"
-  "responsable": "Amelia Irizarry"
-  "replicas": 3
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 8
-  "region": "us-west-2"
-  "cpu_limite_m": 168
-  "memoria_mb": 185
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
-  "activo": false
-  "version": "2.24.4"
-  "responsable": "Homero Medrano"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 16
-  "region": "sa-east-1"
-  "cpu_limite_m": 974
-  "memoria_mb": 701
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": false
-  "version": "2.5.95"
-  "responsable": "Homero Olivárez"
-  "replicas": 6
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 7
-  "region": "us-east-1"
-  "cpu_limite_m": 818
-  "memoria_mb": 688
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "3.7.17"
-  "responsable": "Aldonza Alba"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 6
-  "region": "sa-east-1"
-  "cpu_limite_m": 837
-  "memoria_mb": 3684
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": false
-  "version": "1.3.1"
-  "responsable": "Graciela Vera"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 19
-  "region": "us-west-2"
-  "cpu_limite_m": 719
-  "memoria_mb": 1998
-- "servicio": "auth"
   "ambiente": "pruebas"
   "puerto": 8001
   "activo": true
-  "version": "1.3.78"
-  "responsable": "Julia Murillo"
+  "version": "2.64.83"
+  "responsable": "Homero Barrios"
   "replicas": 2
   "nivel_log": "INFO"
   "tls": false
-  "timeout_s": 21
-  "region": "us-east-1"
-  "cpu_limite_m": 296
-  "memoria_mb": 405
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": true
-  "version": "1.10.1"
-  "responsable": "Oswaldo Arce"
-  "replicas": 3
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 8
-  "region": "sa-east-1"
-  "cpu_limite_m": 1407
-  "memoria_mb": 1604
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "4.1.34"
-  "responsable": "Karina Trujillo"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 13
-  "region": "sa-east-1"
-  "cpu_limite_m": 1176
-  "memoria_mb": 3310
-- "servicio": "auth"
-  "ambiente": "desarrollo"
-  "puerto": 8001
-  "activo": true
-  "version": "3.1.9"
-  "responsable": "María Cristina Lira"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 33
-  "region": "us-west-2"
-  "cpu_limite_m": 305
-  "memoria_mb": 321
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "1.30.11"
-  "responsable": "Jos Arenas"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 5
-  "region": "us-east-1"
-  "cpu_limite_m": 475
-  "memoria_mb": 1515
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": true
-  "version": "2.63.64"
-  "responsable": "Arcelia Sanches"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 24
-  "region": "sa-east-1"
-  "cpu_limite_m": 397
-  "memoria_mb": 355
-- "servicio": "auth"
-  "ambiente": "desarrollo"
-  "puerto": 8001
-  "activo": false
-  "version": "1.80.3"
-  "responsable": "Fidel Arreola"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 38
-  "region": "us-east-1"
-  "cpu_limite_m": 440
-  "memoria_mb": 507
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": false
-  "version": "2.2.22"
-  "responsable": "Ángela Mendoza"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 35
-  "region": "sa-east-1"
-  "cpu_limite_m": 116
-  "memoria_mb": 231
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": false
-  "version": "3.2.57"
-  "responsable": "Antonia Rico"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 15
-  "region": "us-east-1"
-  "cpu_limite_m": 394
-  "memoria_mb": 1698
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "2.4.6"
-  "responsable": "Gabriela Ayala"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 5
-  "region": "us-east-1"
-  "cpu_limite_m": 1402
-  "memoria_mb": 2799
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "1.6.90"
-  "responsable": "Hugo de la Rosa"
-  "replicas": 5
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 15
-  "region": "us-east-1"
-  "cpu_limite_m": 863
-  "memoria_mb": 3468
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "4.0.74"
-  "responsable": "Clemente Henríquez"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 6
-  "region": "us-west-2"
-  "cpu_limite_m": 338
-  "memoria_mb": 1345
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": true
-  "version": "2.26.94"
-  "responsable": "Cristal Delgadillo"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 24
-  "region": "sa-east-1"
-  "cpu_limite_m": 331
-  "memoria_mb": 1128
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": true
-  "version": "4.10.9"
-  "responsable": "Wendolin Lira"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 9
-  "region": "sa-east-1"
-  "cpu_limite_m": 758
-  "memoria_mb": 893
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
-  "activo": false
-  "version": "3.9.3"
-  "responsable": "Marisela Padrón"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
   "timeout_s": 19
   "region": "sa-east-1"
-  "cpu_limite_m": 815
-  "memoria_mb": 661
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": true
-  "version": "4.06.9"
-  "responsable": "Mariano Ureña"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 19
-  "region": "us-west-2"
-  "cpu_limite_m": 443
-  "memoria_mb": 1547
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
-  "activo": true
-  "version": "2.21.3"
-  "responsable": "Aurora Patiño"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 39
-  "region": "us-west-2"
-  "cpu_limite_m": 1245
-  "memoria_mb": 3160
-- "servicio": "busqueda"
-  "ambiente": "pruebas"
-  "puerto": 8005
-  "activo": false
-  "version": "4.8.15"
-  "responsable": "Alicia de Jesús"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 28
-  "region": "us-east-1"
-  "cpu_limite_m": 521
-  "memoria_mb": 2412
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": false
-  "version": "1.17.0"
-  "responsable": "Teodoro Hernandes"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 9
-  "region": "us-east-1"
-  "cpu_limite_m": 299
-  "memoria_mb": 451
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": false
-  "version": "1.19.1"
-  "responsable": "Joaquín Ozuna"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 30
-  "region": "sa-east-1"
-  "cpu_limite_m": 106
-  "memoria_mb": 132
-- "servicio": "busqueda"
-  "ambiente": "pruebas"
-  "puerto": 8005
-  "activo": false
-  "version": "3.28.2"
-  "responsable": "Rodrigo Ramón"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 29
-  "region": "us-east-1"
-  "cpu_limite_m": 1203
-  "memoria_mb": 1864
-- "servicio": "notificaciones"
-  "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": false
-  "version": "4.17.21"
-  "responsable": "Jorge Griego"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 30
-  "region": "us-west-2"
-  "cpu_limite_m": 173
-  "memoria_mb": 172
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "2.5.3"
-  "responsable": "Liliana Garay"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 13
-  "region": "us-east-1"
-  "cpu_limite_m": 538
-  "memoria_mb": 3038
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": true
-  "version": "3.6.9"
-  "responsable": "Gregorio Sepúlveda"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 15
-  "region": "us-east-1"
-  "cpu_limite_m": 492
-  "memoria_mb": 1156
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": true
-  "version": "2.4.34"
-  "responsable": "Itzel Baca"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 28
-  "region": "us-west-2"
-  "cpu_limite_m": 383
-  "memoria_mb": 284
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": false
-  "version": "2.36.11"
-  "responsable": "René Quiñónez"
-  "replicas": 3
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 13
-  "region": "sa-east-1"
-  "cpu_limite_m": 439
-  "memoria_mb": 352
-- "servicio": "notificaciones"
-  "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": true
-  "version": "2.7.66"
-  "responsable": "Silvia Esquibel"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 18
-  "region": "us-west-2"
-  "cpu_limite_m": 247
-  "memoria_mb": 240
+  "cpu_limite_m": 425
+  "memoria_mb": 458
 - "servicio": "pagos"
   "ambiente": "produccion"
   "puerto": 8002
   "activo": false
-  "version": "3.44.7"
-  "responsable": "Roberto Ferrer"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 7
-  "region": "us-west-2"
-  "cpu_limite_m": 853
-  "memoria_mb": 770
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": false
-  "version": "2.78.10"
-  "responsable": "Jorge Luis Guajardo"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 6
-  "region": "us-west-2"
-  "cpu_limite_m": 762
-  "memoria_mb": 1012
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": true
-  "version": "1.6.41"
-  "responsable": "Federico Baeza"
-  "replicas": 3
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 6
-  "region": "us-east-1"
-  "cpu_limite_m": 144
-  "memoria_mb": 154
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
-  "activo": true
-  "version": "3.95.4"
-  "responsable": "Daniela Nava"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 55
-  "region": "us-west-2"
-  "cpu_limite_m": 857
-  "memoria_mb": 3032
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
-  "activo": false
-  "version": "3.34.8"
-  "responsable": "María José Apodaca"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 29
-  "region": "us-west-2"
-  "cpu_limite_m": 775
-  "memoria_mb": 979
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": true
-  "version": "2.6.11"
-  "responsable": "Sessa Regalado"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 56
-  "region": "us-east-1"
-  "cpu_limite_m": 965
-  "memoria_mb": 676
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
-  "activo": false
-  "version": "4.5.9"
-  "responsable": "Carolina Angulo"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 38
-  "region": "us-east-1"
-  "cpu_limite_m": 996
-  "memoria_mb": 3413
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": true
-  "version": "1.57.0"
-  "responsable": "Helena Ayala"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 24
-  "region": "us-east-1"
-  "cpu_limite_m": 434
-  "memoria_mb": 319
-- "servicio": "notificaciones"
-  "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": false
-  "version": "1.82.06"
-  "responsable": "Cristina Olivo"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 29
-  "region": "us-west-2"
-  "cpu_limite_m": 222
-  "memoria_mb": 198
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": false
-  "version": "1.3.73"
-  "responsable": "Andrés Lugo"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 8
-  "region": "us-west-2"
-  "cpu_limite_m": 446
-  "memoria_mb": 269
-- "servicio": "notificaciones"
-  "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": false
-  "version": "4.46.59"
-  "responsable": "Indira Sepúlveda"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 25
-  "region": "sa-east-1"
-  "cpu_limite_m": 221
-  "memoria_mb": 212
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": false
-  "version": "3.1.6"
-  "responsable": "Flavio Carrasco"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 22
-  "region": "us-east-1"
-  "cpu_limite_m": 411
-  "memoria_mb": 291
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": true
-  "version": "2.9.27"
-  "responsable": "Isabel Fajardo"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 18
-  "region": "us-west-2"
-  "cpu_limite_m": 467
-  "memoria_mb": 390
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "1.2.7"
-  "responsable": "Irene Segura"
+  "version": "1.57.74"
+  "responsable": "Serafín Bernal"
   "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 7
-  "region": "us-west-2"
-  "cpu_limite_m": 720
-  "memoria_mb": 626
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": true
-  "version": "3.47.48"
-  "responsable": "Claudio Valentín"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 22
-  "region": "sa-east-1"
-  "cpu_limite_m": 392
-  "memoria_mb": 279
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": true
-  "version": "2.5.2"
-  "responsable": "Esteban Salcedo"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 22
-  "region": "us-west-2"
-  "cpu_limite_m": 729
-  "memoria_mb": 1997
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
-  "activo": true
-  "version": "1.50.1"
-  "responsable": "Mariana Zarate"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 34
-  "region": "us-east-1"
-  "cpu_limite_m": 1359
-  "memoria_mb": 3761
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": false
-  "version": "1.9.8"
-  "responsable": "Josefina Velasco"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 9
-  "region": "sa-east-1"
-  "cpu_limite_m": 408
-  "memoria_mb": 1462
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": false
-  "version": "1.62.35"
-  "responsable": "Conchita Cabán"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 20
-  "region": "sa-east-1"
-  "cpu_limite_m": 521
-  "memoria_mb": 1982
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": true
-  "version": "3.63.94"
-  "responsable": "René Llamas"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 8
-  "region": "sa-east-1"
-  "cpu_limite_m": 804
-  "memoria_mb": 788
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
-  "activo": false
-  "version": "4.21.8"
-  "responsable": "Aurora Santana"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 30
-  "region": "us-east-1"
-  "cpu_limite_m": 1224
-  "memoria_mb": 2094
-- "servicio": "busqueda"
-  "ambiente": "pruebas"
-  "puerto": 8005
-  "activo": false
-  "version": "3.14.32"
-  "responsable": "Arturo Quintero"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 26
-  "region": "sa-east-1"
-  "cpu_limite_m": 1006
-  "memoria_mb": 1504
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": false
-  "version": "3.0.5"
-  "responsable": "Alonso Díaz"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 38
-  "region": "sa-east-1"
-  "cpu_limite_m": 122
-  "memoria_mb": 176
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
-  "activo": false
-  "version": "2.5.29"
-  "responsable": "Omar Malave"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 57
-  "region": "us-east-1"
-  "cpu_limite_m": 1464
-  "memoria_mb": 1620
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": false
-  "version": "2.6.2"
-  "responsable": "Aida Sepúlveda"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 56
-  "region": "sa-east-1"
-  "cpu_limite_m": 577
-  "memoria_mb": 744
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": true
-  "version": "2.67.2"
-  "responsable": "Abelardo Jaimes"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 9
-  "region": "us-east-1"
-  "cpu_limite_m": 591
-  "memoria_mb": 611
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "1.95.64"
-  "responsable": "Gabriel Ybarra"
-  "replicas": 6
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 9
-  "region": "us-east-1"
-  "cpu_limite_m": 1317
-  "memoria_mb": 1690
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": false
-  "version": "2.12.8"
-  "responsable": "Guillermo Campos"
-  "replicas": 6
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 13
-  "region": "sa-east-1"
-  "cpu_limite_m": 868
-  "memoria_mb": 824
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": false
-  "version": "4.05.9"
-  "responsable": "Martha Quintanilla"
-  "replicas": 4
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 8
-  "region": "us-east-1"
-  "cpu_limite_m": 458
-  "memoria_mb": 451
-- "servicio": "catalogo"
-  "ambiente": "desarrollo"
-  "puerto": 8003
-  "activo": true
-  "version": "2.30.20"
-  "responsable": "Cornelio Anguiano"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 43
-  "region": "us-east-1"
-  "cpu_limite_m": 617
-  "memoria_mb": 1615
-- "servicio": "notificaciones"
-  "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": true
-  "version": "4.51.05"
-  "responsable": "Francisco Javier Páez"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 30
-  "region": "sa-east-1"
-  "cpu_limite_m": 236
-  "memoria_mb": 175
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
-  "activo": false
-  "version": "3.90.0"
-  "responsable": "Francisco Javier Jaramillo"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 40
-  "region": "us-west-2"
-  "cpu_limite_m": 528
-  "memoria_mb": 1197
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": false
-  "version": "3.45.4"
-  "responsable": "Irene Rolón"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 27
-  "region": "us-east-1"
-  "cpu_limite_m": 468
-  "memoria_mb": 327
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": false
-  "version": "3.1.3"
-  "responsable": "Nayeli Sáenz"
-  "replicas": 3
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 15
-  "region": "sa-east-1"
-  "cpu_limite_m": 436
-  "memoria_mb": 2015
-- "servicio": "catalogo"
-  "ambiente": "pruebas"
-  "puerto": 8003
-  "activo": true
-  "version": "3.63.3"
-  "responsable": "Mauricio Treviño"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 18
-  "region": "us-east-1"
-  "cpu_limite_m": 565
-  "memoria_mb": 1017
-- "servicio": "notificaciones"
-  "ambiente": "produccion"
-  "puerto": 8004
-  "activo": true
-  "version": "1.2.80"
-  "responsable": "Dulce Arevalo"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 13
-  "region": "us-east-1"
-  "cpu_limite_m": 153
-  "memoria_mb": 231
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": true
-  "version": "4.08.4"
-  "responsable": "Alberto Villaseñor"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 37
-  "region": "us-east-1"
-  "cpu_limite_m": 250
-  "memoria_mb": 139
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": true
-  "version": "4.44.7"
-  "responsable": "Silvano Curiel"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 56
-  "region": "us-east-1"
-  "cpu_limite_m": 127
-  "memoria_mb": 170
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": true
-  "version": "4.9.28"
-  "responsable": "Patricio Collado"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 36
-  "region": "us-east-1"
-  "cpu_limite_m": 543
-  "memoria_mb": 928
-- "servicio": "busqueda"
-  "ambiente": "pruebas"
-  "puerto": 8005
-  "activo": true
-  "version": "3.17.5"
-  "responsable": "Alejandro Ávalos"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 25
-  "region": "us-west-2"
-  "cpu_limite_m": 1172
-  "memoria_mb": 3569
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
-  "activo": true
-  "version": "1.13.6"
-  "responsable": "Israel Negrón"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 16
-  "region": "us-east-1"
-  "cpu_limite_m": 623
-  "memoria_mb": 597
-- "servicio": "auth"
-  "ambiente": "desarrollo"
-  "puerto": 8001
-  "activo": false
-  "version": "1.16.0"
-  "responsable": "Jonás Bravo"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 60
-  "region": "us-east-1"
-  "cpu_limite_m": 404
-  "memoria_mb": 363
-- "servicio": "catalogo"
-  "ambiente": "desarrollo"
-  "puerto": 8003
-  "activo": true
-  "version": "1.5.12"
-  "responsable": "Carlota Perea"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 50
-  "region": "us-west-2"
-  "cpu_limite_m": 454
-  "memoria_mb": 1443
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": false
-  "version": "4.77.35"
-  "responsable": "Cristian Marroquín"
-  "replicas": 3
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 14
-  "region": "us-east-1"
-  "cpu_limite_m": 636
-  "memoria_mb": 936
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": true
-  "version": "4.44.5"
-  "responsable": "Ricardo Valdivia"
-  "replicas": 5
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 7
-  "region": "us-west-2"
-  "cpu_limite_m": 477
-  "memoria_mb": 321
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "3.36.2"
-  "responsable": "Micaela Quiroz"
-  "replicas": 5
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 11
-  "region": "us-east-1"
-  "cpu_limite_m": 1470
-  "memoria_mb": 1869
-- "servicio": "busqueda"
-  "ambiente": "pruebas"
-  "puerto": 8005
-  "activo": true
-  "version": "4.71.22"
-  "responsable": "Pedro Uribe"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 19
-  "region": "sa-east-1"
-  "cpu_limite_m": 811
-  "memoria_mb": 2477
-- "servicio": "busqueda"
-  "ambiente": "pruebas"
-  "puerto": 8005
-  "activo": true
-  "version": "3.78.9"
-  "responsable": "Homero Pedroza"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 21
-  "region": "us-west-2"
-  "cpu_limite_m": 1201
-  "memoria_mb": 2837
-- "servicio": "notificaciones"
-  "ambiente": "pruebas"
-  "puerto": 8004
-  "activo": true
-  "version": "4.78.36"
-  "responsable": "Sandra Castillo"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 26
-  "region": "sa-east-1"
-  "cpu_limite_m": 155
-  "memoria_mb": 179
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": false
-  "version": "2.47.41"
-  "responsable": "Silvano de la Crúz"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 47
-  "region": "sa-east-1"
-  "cpu_limite_m": 159
-  "memoria_mb": 165
-- "servicio": "pagos"
-  "ambiente": "produccion"
-  "puerto": 8002
-  "activo": false
-  "version": "1.2.6"
-  "responsable": "Cecilia Villareal"
-  "replicas": 4
-  "nivel_log": "WARN"
-  "tls": true
-  "timeout_s": 11
-  "region": "us-east-1"
-  "cpu_limite_m": 685
-  "memoria_mb": 584
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": false
-  "version": "2.51.7"
-  "responsable": "Laura Véliz"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 15
-  "region": "us-west-2"
-  "cpu_limite_m": 467
-  "memoria_mb": 511
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
-  "activo": false
-  "version": "4.5.8"
-  "responsable": "Ruby Duarte"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 27
-  "region": "us-west-2"
-  "cpu_limite_m": 709
-  "memoria_mb": 675
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
-  "activo": true
-  "version": "3.6.9"
-  "responsable": "Hermelinda Ríos"
-  "replicas": 6
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 11
-  "region": "us-west-2"
-  "cpu_limite_m": 270
-  "memoria_mb": 1664
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
-  "activo": false
-  "version": "4.69.30"
-  "responsable": "Reynaldo Puga"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": false
-  "timeout_s": 18
-  "region": "us-west-2"
-  "cpu_limite_m": 866
-  "memoria_mb": 909
-- "servicio": "auth"
-  "ambiente": "pruebas"
-  "puerto": 8001
-  "activo": false
-  "version": "1.77.23"
-  "responsable": "Paola Valdez"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 20
-  "region": "us-west-2"
-  "cpu_limite_m": 474
-  "memoria_mb": 408
-- "servicio": "pagos"
-  "ambiente": "pruebas"
-  "puerto": 8002
-  "activo": false
-  "version": "3.4.72"
-  "responsable": "Vanesa Carbajal"
-  "replicas": 2
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 22
-  "region": "sa-east-1"
-  "cpu_limite_m": 960
-  "memoria_mb": 846
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": false
-  "version": "1.84.3"
-  "responsable": "Ana María Burgos"
-  "replicas": 3
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 6
-  "region": "us-east-1"
-  "cpu_limite_m": 332
-  "memoria_mb": 300
-- "servicio": "notificaciones"
-  "ambiente": "desarrollo"
-  "puerto": 8004
-  "activo": true
-  "version": "3.86.3"
-  "responsable": "Sonia Franco"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 35
-  "region": "sa-east-1"
-  "cpu_limite_m": 217
-  "memoria_mb": 129
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "3.2.58"
-  "responsable": "Ignacio Concepción"
-  "replicas": 5
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 6
-  "region": "sa-east-1"
-  "cpu_limite_m": 1474
-  "memoria_mb": 3447
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": false
-  "version": "4.7.4"
-  "responsable": "Esther Villanueva"
-  "replicas": 6
   "nivel_log": "WARN"
   "tls": true
   "timeout_s": 12
   "region": "us-west-2"
-  "cpu_limite_m": 293
-  "memoria_mb": 438
+  "cpu_limite_m": 747
+  "memoria_mb": 514
 - "servicio": "auth"
-  "ambiente": "desarrollo"
+  "ambiente": "produccion"
   "puerto": 8001
   "activo": false
-  "version": "3.49.6"
-  "responsable": "Teresa Valverde"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 35
-  "region": "us-east-1"
-  "cpu_limite_m": 377
-  "memoria_mb": 472
-- "servicio": "pagos"
-  "ambiente": "desarrollo"
-  "puerto": 8002
-  "activo": true
-  "version": "1.92.88"
-  "responsable": "Horacio Cano"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 44
+  "version": "4.82.9"
+  "responsable": "Alejandro Tello"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 14
   "region": "us-west-2"
-  "cpu_limite_m": 847
-  "memoria_mb": 528
-- "servicio": "catalogo"
-  "ambiente": "produccion"
-  "puerto": 8003
+  "cpu_limite_m": 496
+  "memoria_mb": 512
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
   "activo": false
-  "version": "1.1.0"
-  "responsable": "Miguel Ángel Ocampo"
-  "replicas": 4
+  "version": "1.8.81"
+  "responsable": "Uriel Carmona"
+  "replicas": 2
   "nivel_log": "INFO"
   "tls": true
-  "timeout_s": 7
-  "region": "us-east-1"
-  "cpu_limite_m": 524
-  "memoria_mb": 850
-- "servicio": "auth"
-  "ambiente": "produccion"
-  "puerto": 8001
-  "activo": false
-  "version": "2.70.0"
-  "responsable": "Abigail Cadena"
-  "replicas": 4
-  "nivel_log": "INFO"
-  "tls": true
-  "timeout_s": 13
-  "region": "sa-east-1"
-  "cpu_limite_m": 393
-  "memoria_mb": 278
-- "servicio": "catalogo"
+  "timeout_s": 19
+  "region": "us-west-2"
+  "cpu_limite_m": 185
+  "memoria_mb": 165
+- "servicio": "notificaciones"
   "ambiente": "desarrollo"
-  "puerto": 8003
-  "activo": false
-  "version": "4.5.99"
-  "responsable": "Mercedes Mares"
+  "puerto": 8004
+  "activo": true
+  "version": "2.25.55"
+  "responsable": "Sara Ocasio"
   "replicas": 1
   "nivel_log": "DEBUG"
   "tls": false
   "timeout_s": 51
-  "region": "us-west-2"
-  "cpu_limite_m": 688
-  "memoria_mb": 2044
+  "region": "sa-east-1"
+  "cpu_limite_m": 235
+  "memoria_mb": 168
 - "servicio": "catalogo"
-  "ambiente": "desarrollo"
+  "ambiente": "produccion"
   "puerto": 8003
   "activo": false
-  "version": "3.75.9"
-  "responsable": "Hugo Longoria"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 56
-  "region": "us-east-1"
-  "cpu_limite_m": 270
-  "memoria_mb": 1610
-- "servicio": "busqueda"
-  "ambiente": "produccion"
-  "puerto": 8005
-  "activo": false
-  "version": "4.98.79"
-  "responsable": "Mayte Osorio"
+  "version": "2.5.8"
+  "responsable": "Carlos Solorio"
   "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 6
+  "region": "us-east-1"
+  "cpu_limite_m": 681
+  "memoria_mb": 974
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "4.72.2"
+  "responsable": "Augusto Carrión"
+  "replicas": 2
   "nivel_log": "INFO"
   "tls": true
-  "timeout_s": 9
-  "region": "us-west-2"
-  "cpu_limite_m": 1303
-  "memoria_mb": 3700
-- "servicio": "auth"
-  "ambiente": "desarrollo"
-  "puerto": 8001
-  "activo": true
-  "version": "3.27.7"
-  "responsable": "Alejandro Vaca"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 38
-  "region": "us-east-1"
-  "cpu_limite_m": 490
-  "memoria_mb": 377
-- "servicio": "auth"
+  "timeout_s": 22
+  "region": "sa-east-1"
+  "cpu_limite_m": 463
+  "memoria_mb": 1510
+- "servicio": "notificaciones"
   "ambiente": "produccion"
-  "puerto": 8001
+  "puerto": 8004
   "activo": false
-  "version": "4.4.81"
-  "responsable": "Sonia Matos"
+  "version": "2.5.35"
+  "responsable": "Conchita Cazares"
   "replicas": 5
   "nivel_log": "INFO"
   "tls": true
-  "timeout_s": 9
+  "timeout_s": 6
+  "region": "us-east-1"
+  "cpu_limite_m": 217
+  "memoria_mb": 208
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "4.2.33"
+  "responsable": "Genaro Botello"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 11
+  "region": "us-east-1"
+  "cpu_limite_m": 963
+  "memoria_mb": 888
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "3.2.0"
+  "responsable": "Teresa Sevilla"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
   "region": "sa-east-1"
-  "cpu_limite_m": 481
-  "memoria_mb": 483
+  "cpu_limite_m": 357
+  "memoria_mb": 1709
 - "servicio": "busqueda"
-  "ambiente": "desarrollo"
+  "ambiente": "produccion"
   "puerto": 8005
   "activo": true
-  "version": "4.46.7"
-  "responsable": "Graciela Solorio"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 47
+  "version": "3.87.73"
+  "responsable": "Teodoro Apodaca"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
   "region": "us-east-1"
-  "cpu_limite_m": 1436
-  "memoria_mb": 2255
+  "cpu_limite_m": 642
+  "memoria_mb": 3496
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "2.4.23"
+  "responsable": "Ofelia Castillo"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 6
+  "region": "sa-east-1"
+  "cpu_limite_m": 349
+  "memoria_mb": 281
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "1.37.75"
+  "responsable": "Javier Rodríguez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 20
+  "region": "sa-east-1"
+  "cpu_limite_m": 210
+  "memoria_mb": 155
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "2.4.7"
+  "responsable": "Micaela Herrera"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 27
+  "region": "us-east-1"
+  "cpu_limite_m": 392
+  "memoria_mb": 444
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "4.1.4"
+  "responsable": "Alonso Quintanilla"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 12
+  "region": "us-east-1"
+  "cpu_limite_m": 686
+  "memoria_mb": 1624
 - "servicio": "catalogo"
   "ambiente": "pruebas"
   "puerto": 8003
   "activo": false
-  "version": "1.7.50"
-  "responsable": "Eric Pineda"
+  "version": "3.64.70"
+  "responsable": "Gerónimo Valadez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 20
+  "region": "us-east-1"
+  "cpu_limite_m": 720
+  "memoria_mb": 1871
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "2.4.8"
+  "responsable": "Julia Gamboa"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 15
+  "region": "us-east-1"
+  "cpu_limite_m": 257
+  "memoria_mb": 266
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "3.66.4"
+  "responsable": "Javier Sepúlveda"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "sa-east-1"
+  "cpu_limite_m": 782
+  "memoria_mb": 570
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "2.2.9"
+  "responsable": "Adalberto Villa"
   "replicas": 2
   "nivel_log": "INFO"
   "tls": true
   "timeout_s": 30
   "region": "sa-east-1"
-  "cpu_limite_m": 615
-  "memoria_mb": 2001
-- "servicio": "pagos"
+  "cpu_limite_m": 1142
+  "memoria_mb": 2901
+- "servicio": "catalogo"
   "ambiente": "desarrollo"
-  "puerto": 8002
+  "puerto": 8003
   "activo": true
-  "version": "4.45.95"
-  "responsable": "Alicia Navarro"
+  "version": "4.8.42"
+  "responsable": "Leonor Tejeda"
   "replicas": 1
   "nivel_log": "DEBUG"
   "tls": false
-  "timeout_s": 57
-  "region": "us-east-1"
-  "cpu_limite_m": 729
-  "memoria_mb": 869
+  "timeout_s": 35
+  "region": "us-west-2"
+  "cpu_limite_m": 704
+  "memoria_mb": 1857
 - "servicio": "auth"
   "ambiente": "desarrollo"
   "puerto": 8001
-  "activo": false
-  "version": "4.3.7"
-  "responsable": "Camila Estrada"
+  "activo": true
+  "version": "2.06.64"
+  "responsable": "Mónica Treviño"
   "replicas": 1
   "nivel_log": "DEBUG"
   "tls": false
-  "timeout_s": 55
+  "timeout_s": 32
   "region": "us-west-2"
-  "cpu_limite_m": 495
-  "memoria_mb": 320
+  "cpu_limite_m": 451
+  "memoria_mb": 333
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "1.1.5"
+  "responsable": "Rubén Navarrete"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 33
+  "region": "us-east-1"
+  "cpu_limite_m": 230
+  "memoria_mb": 240
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "1.8.25"
+  "responsable": "César Escamilla"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 26
+  "region": "us-east-1"
+  "cpu_limite_m": 525
+  "memoria_mb": 1223
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "3.23.00"
+  "responsable": "Patricio Díaz"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 14
+  "region": "us-west-2"
+  "cpu_limite_m": 227
+  "memoria_mb": 249
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "2.06.24"
+  "responsable": "Elena Saldivar"
+  "replicas": 6
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 13
+  "region": "us-west-2"
+  "cpu_limite_m": 275
+  "memoria_mb": 1629
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "1.18.20"
+  "responsable": "Rafaél Cornejo"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 15
+  "region": "us-west-2"
+  "cpu_limite_m": 591
+  "memoria_mb": 1857
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "3.6.3"
+  "responsable": "Rubén Mesa"
+  "replicas": 6
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 10
+  "region": "us-east-1"
+  "cpu_limite_m": 399
+  "memoria_mb": 311
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "2.5.23"
+  "responsable": "Juan Montañez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 19
+  "region": "sa-east-1"
+  "cpu_limite_m": 133
+  "memoria_mb": 199
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "2.57.9"
+  "responsable": "Martín Delgado"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 59
+  "region": "us-west-2"
+  "cpu_limite_m": 167
+  "memoria_mb": 250
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "2.95.7"
+  "responsable": "Enrique Villaseñor"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 17
+  "region": "sa-east-1"
+  "cpu_limite_m": 1176
+  "memoria_mb": 1663
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "1.96.83"
+  "responsable": "Juana Barrios"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 13
+  "region": "us-east-1"
+  "cpu_limite_m": 150
+  "memoria_mb": 150
 - "servicio": "notificaciones"
   "ambiente": "desarrollo"
   "puerto": 8004
   "activo": true
   "version": "3.4.4"
-  "responsable": "Margarita Laureano"
+  "responsable": "Bianca Vélez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 35
+  "region": "sa-east-1"
+  "cpu_limite_m": 171
+  "memoria_mb": 229
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "3.84.6"
+  "responsable": "Indira Guardado"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 12
+  "region": "us-east-1"
+  "cpu_limite_m": 997
+  "memoria_mb": 912
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "4.5.38"
+  "responsable": "Sonia Romo"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 26
+  "region": "us-east-1"
+  "cpu_limite_m": 127
+  "memoria_mb": 192
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "4.8.3"
+  "responsable": "Nadia Flórez"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-east-1"
+  "cpu_limite_m": 536
+  "memoria_mb": 3427
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "1.2.20"
+  "responsable": "Aldo Olivárez"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 10
+  "region": "us-east-1"
+  "cpu_limite_m": 425
+  "memoria_mb": 474
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "1.3.04"
+  "responsable": "Olivia Morales"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 24
+  "region": "us-east-1"
+  "cpu_limite_m": 617
+  "memoria_mb": 973
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "4.2.45"
+  "responsable": "Luisa Fonseca"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 15
+  "region": "us-east-1"
+  "cpu_limite_m": 749
+  "memoria_mb": 1477
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "1.6.2"
+  "responsable": "Nayeli Frías"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 15
+  "region": "us-east-1"
+  "cpu_limite_m": 615
+  "memoria_mb": 1546
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "3.6.1"
+  "responsable": "Hugo Aguilar"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 43
+  "region": "us-west-2"
+  "cpu_limite_m": 886
+  "memoria_mb": 782
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "1.75.54"
+  "responsable": "María Medina"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 29
+  "region": "us-west-2"
+  "cpu_limite_m": 1283
+  "memoria_mb": 2167
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "1.60.9"
+  "responsable": "Serafín Cervantes"
+  "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 14
+  "region": "us-east-1"
+  "cpu_limite_m": 686
+  "memoria_mb": 1167
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "1.8.63"
+  "responsable": "Eva Martínez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 31
+  "region": "sa-east-1"
+  "cpu_limite_m": 179
+  "memoria_mb": 151
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "1.43.3"
+  "responsable": "Homero Rojas"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 27
+  "region": "us-west-2"
+  "cpu_limite_m": 499
+  "memoria_mb": 544
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "4.52.34"
+  "responsable": "Raúl Colunga"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 41
+  "region": "sa-east-1"
+  "cpu_limite_m": 218
+  "memoria_mb": 173
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.5.3"
+  "responsable": "Gilberto Garibay"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 783
+  "memoria_mb": 2307
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "2.02.4"
+  "responsable": "Eva de la Fuente"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 10
+  "region": "sa-east-1"
+  "cpu_limite_m": 496
+  "memoria_mb": 325
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "2.43.7"
+  "responsable": "Eloisa Espinal"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 15
+  "region": "us-west-2"
+  "cpu_limite_m": 800
+  "memoria_mb": 918
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "3.8.4"
+  "responsable": "Leonor Duarte"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 31
+  "region": "us-east-1"
+  "cpu_limite_m": 194
+  "memoria_mb": 238
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "4.7.0"
+  "responsable": "Martín Mendoza"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 1258
+  "memoria_mb": 1680
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "4.71.3"
+  "responsable": "Gerónimo Ríos"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 35
+  "region": "sa-east-1"
+  "cpu_limite_m": 1391
+  "memoria_mb": 3776
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "3.5.3"
+  "responsable": "Benjamín Villarreal"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 49
+  "region": "us-west-2"
+  "cpu_limite_m": 358
+  "memoria_mb": 510
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "4.11.6"
+  "responsable": "Patricia Laureano"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "sa-east-1"
+  "cpu_limite_m": 503
+  "memoria_mb": 902
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "4.7.5"
+  "responsable": "Adela Armas"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-west-2"
+  "cpu_limite_m": 240
+  "memoria_mb": 152
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "3.4.7"
+  "responsable": "Tomás Alarcón"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-west-2"
+  "cpu_limite_m": 790
+  "memoria_mb": 803
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "2.41.37"
+  "responsable": "Diego Zelaya"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-east-1"
+  "cpu_limite_m": 342
+  "memoria_mb": 473
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "4.56.9"
+  "responsable": "Ángela Estrada"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 35
+  "region": "us-east-1"
+  "cpu_limite_m": 558
+  "memoria_mb": 514
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "1.4.4"
+  "responsable": "Patricio Sosa"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 24
+  "region": "us-east-1"
+  "cpu_limite_m": 412
+  "memoria_mb": 335
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "4.7.9"
+  "responsable": "Raquel Montero"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 30
+  "region": "us-west-2"
+  "cpu_limite_m": 292
+  "memoria_mb": 496
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "4.95.6"
+  "responsable": "Eva Urías"
   "replicas": 1
   "nivel_log": "DEBUG"
   "tls": false
   "timeout_s": 48
   "region": "sa-east-1"
-  "cpu_limite_m": 241
-  "memoria_mb": 136
+  "cpu_limite_m": 872
+  "memoria_mb": 940
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "1.81.8"
+  "responsable": "Leonel Narváez"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 11
+  "region": "us-west-2"
+  "cpu_limite_m": 981
+  "memoria_mb": 579
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "1.3.14"
+  "responsable": "Eric Perea"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 14
+  "region": "sa-east-1"
+  "cpu_limite_m": 387
+  "memoria_mb": 748
 - "servicio": "auth"
-  "ambiente": "desarrollo"
+  "ambiente": "produccion"
   "puerto": 8001
   "activo": false
-  "version": "4.0.09"
-  "responsable": "Patricia Samaniego"
-  "replicas": 1
-  "nivel_log": "DEBUG"
-  "tls": false
-  "timeout_s": 36
-  "region": "sa-east-1"
-  "cpu_limite_m": 311
-  "memoria_mb": 405
+  "version": "4.7.3"
+  "responsable": "Esparta Gaytán"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-west-2"
+  "cpu_limite_m": 405
+  "memoria_mb": 320
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "2.63.20"
+  "responsable": "Sonia Patiño"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 28
+  "region": "us-west-2"
+  "cpu_limite_m": 654
+  "memoria_mb": 778
 - "servicio": "busqueda"
   "ambiente": "produccion"
   "puerto": 8005
   "activo": true
-  "version": "2.37.42"
-  "responsable": "José Luis Mena"
+  "version": "4.2.98"
+  "responsable": "Héctor Arreola"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-east-1"
+  "cpu_limite_m": 758
+  "memoria_mb": 3526
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "1.11.36"
+  "responsable": "Dulce María Casares"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 17
+  "region": "us-west-2"
+  "cpu_limite_m": 312
+  "memoria_mb": 1093
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "2.8.3"
+  "responsable": "Isabela Holguín"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 16
+  "region": "us-west-2"
+  "cpu_limite_m": 1271
+  "memoria_mb": 1175
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "2.4.3"
+  "responsable": "Abigail Pizarro"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 20
+  "region": "sa-east-1"
+  "cpu_limite_m": 627
+  "memoria_mb": 797
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "4.2.5"
+  "responsable": "Luz Aguilar"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 54
+  "region": "us-east-1"
+  "cpu_limite_m": 1414
+  "memoria_mb": 1882
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "1.9.0"
+  "responsable": "José Luis Roybal"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 57
+  "region": "us-east-1"
+  "cpu_limite_m": 833
+  "memoria_mb": 574
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "4.97.7"
+  "responsable": "Irene Leiva"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 30
+  "region": "us-east-1"
+  "cpu_limite_m": 735
+  "memoria_mb": 1605
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "1.6.85"
+  "responsable": "Emilia Mejía"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 30
+  "region": "sa-east-1"
+  "cpu_limite_m": 511
+  "memoria_mb": 516
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "4.93.2"
+  "responsable": "Marcela Mendoza"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 33
+  "region": "us-west-2"
+  "cpu_limite_m": 165
+  "memoria_mb": 200
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "1.2.8"
+  "responsable": "Delia Sánchez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 26
+  "region": "us-east-1"
+  "cpu_limite_m": 221
+  "memoria_mb": 139
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "3.01.8"
+  "responsable": "Humberto Negrón"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 14
+  "region": "us-east-1"
+  "cpu_limite_m": 397
+  "memoria_mb": 356
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "4.2.9"
+  "responsable": "Josefina de Anda"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 45
+  "region": "us-west-2"
+  "cpu_limite_m": 140
+  "memoria_mb": 135
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "4.75.25"
+  "responsable": "Martín Melgar"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 56
+  "region": "us-east-1"
+  "cpu_limite_m": 542
+  "memoria_mb": 894
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "1.0.8"
+  "responsable": "Frida Mena"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 49
+  "region": "us-west-2"
+  "cpu_limite_m": 646
+  "memoria_mb": 677
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "4.1.5"
+  "responsable": "Arturo Fonseca"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-west-2"
+  "cpu_limite_m": 398
+  "memoria_mb": 452
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": false
+  "version": "4.7.7"
+  "responsable": "Inés Villagómez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 39
+  "region": "us-east-1"
+  "cpu_limite_m": 474
+  "memoria_mb": 311
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "4.58.2"
+  "responsable": "Ariadna Guillen"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 57
+  "region": "us-west-2"
+  "cpu_limite_m": 960
+  "memoria_mb": 719
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "4.6.41"
+  "responsable": "Augusto Serrano"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-west-2"
+  "cpu_limite_m": 287
+  "memoria_mb": 391
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "1.2.42"
+  "responsable": "Francisca Saiz"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 19
+  "region": "us-east-1"
+  "cpu_limite_m": 638
+  "memoria_mb": 1831
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "1.20.3"
+  "responsable": "Mario Medrano"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 55
+  "region": "sa-east-1"
+  "cpu_limite_m": 403
+  "memoria_mb": 1699
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "3.20.5"
+  "responsable": "Eloy Herrera"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 44
+  "region": "sa-east-1"
+  "cpu_limite_m": 278
+  "memoria_mb": 1567
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "4.55.6"
+  "responsable": "María Eugenia Vélez"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 13
+  "region": "us-west-2"
+  "cpu_limite_m": 686
+  "memoria_mb": 709
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "3.90.66"
+  "responsable": "Eugenio Pedraza"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 60
+  "region": "us-west-2"
+  "cpu_limite_m": 461
+  "memoria_mb": 468
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "4.9.53"
+  "responsable": "Perla Luna"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 41
+  "region": "sa-east-1"
+  "cpu_limite_m": 658
+  "memoria_mb": 1695
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "4.03.7"
+  "responsable": "María Elena Briones"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 42
+  "region": "sa-east-1"
+  "cpu_limite_m": 231
+  "memoria_mb": 198
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "3.4.24"
+  "responsable": "Enrique Nazario"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 29
+  "region": "us-west-2"
+  "cpu_limite_m": 308
+  "memoria_mb": 396
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "4.35.1"
+  "responsable": "Abraham Jurado"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 18
+  "region": "us-east-1"
+  "cpu_limite_m": 179
+  "memoria_mb": 247
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "4.6.1"
+  "responsable": "Alta Gracia Gutiérrez"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 10
+  "region": "sa-east-1"
+  "cpu_limite_m": 737
+  "memoria_mb": 1013
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "3.90.95"
+  "responsable": "Adán Orta"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 21
+  "region": "sa-east-1"
+  "cpu_limite_m": 182
+  "memoria_mb": 128
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "4.2.60"
+  "responsable": "Hernán Bonilla"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 19
+  "region": "sa-east-1"
+  "cpu_limite_m": 666
+  "memoria_mb": 1763
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "3.8.81"
+  "responsable": "Wilfrido Hurtado"
+  "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 442
+  "memoria_mb": 281
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "1.45.50"
+  "responsable": "Lilia Vela"
   "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 160
+  "memoria_mb": 238
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "3.59.08"
+  "responsable": "Eva Alcaraz"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 26
+  "region": "us-east-1"
+  "cpu_limite_m": 1058
+  "memoria_mb": 3853
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "4.6.4"
+  "responsable": "Araceli Marín"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-west-2"
+  "cpu_limite_m": 365
+  "memoria_mb": 463
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.66.29"
+  "responsable": "Alejandra Zapata"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "sa-east-1"
+  "cpu_limite_m": 1435
+  "memoria_mb": 1619
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "1.93.8"
+  "responsable": "Yuridia Caraballo"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 15
+  "region": "us-east-1"
+  "cpu_limite_m": 664
+  "memoria_mb": 886
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "4.9.9"
+  "responsable": "Eloy Santana"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 28
+  "region": "us-west-2"
+  "cpu_limite_m": 255
+  "memoria_mb": 495
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "2.73.81"
+  "responsable": "Irene Padrón"
+  "replicas": 5
   "nivel_log": "WARN"
   "tls": true
   "timeout_s": 6
   "region": "us-west-2"
-  "cpu_limite_m": 822
-  "memoria_mb": 1262
+  "cpu_limite_m": 559
+  "memoria_mb": 1854
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "3.98.78"
+  "responsable": "Eduardo Jáquez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 33
+  "region": "us-east-1"
+  "cpu_limite_m": 378
+  "memoria_mb": 1865
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "1.3.2"
+  "responsable": "Timoteo Alva"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 34
+  "region": "us-east-1"
+  "cpu_limite_m": 632
+  "memoria_mb": 1052
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "2.7.9"
+  "responsable": "Jos Porras"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 43
+  "region": "sa-east-1"
+  "cpu_limite_m": 966
+  "memoria_mb": 1130
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "2.6.9"
+  "responsable": "Gabriel Henríquez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 22
+  "region": "sa-east-1"
+  "cpu_limite_m": 260
+  "memoria_mb": 344
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "3.77.75"
+  "responsable": "Jonás Valladares"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 42
+  "region": "sa-east-1"
+  "cpu_limite_m": 1297
+  "memoria_mb": 3429
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "2.7.2"
+  "responsable": "Alma Moya"
+  "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 10
+  "region": "us-east-1"
+  "cpu_limite_m": 1424
+  "memoria_mb": 2173
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "1.13.1"
+  "responsable": "María Rodarte"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 19
+  "region": "us-west-2"
+  "cpu_limite_m": 364
+  "memoria_mb": 392
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "1.5.1"
+  "responsable": "Luis Miguel Miramontes"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 11
+  "region": "us-east-1"
+  "cpu_limite_m": 565
+  "memoria_mb": 3838
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "3.59.76"
+  "responsable": "Federico Rivera"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-east-1"
+  "cpu_limite_m": 402
+  "memoria_mb": 324
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "4.02.86"
+  "responsable": "Alejandra Curiel"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 26
+  "region": "us-east-1"
+  "cpu_limite_m": 728
+  "memoria_mb": 2011
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "2.8.2"
+  "responsable": "Esteban Apodaca"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 24
+  "region": "us-west-2"
+  "cpu_limite_m": 555
+  "memoria_mb": 564
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "4.09.57"
+  "responsable": "Gregorio Prieto"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 17
+  "region": "us-east-1"
+  "cpu_limite_m": 401
+  "memoria_mb": 1565
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "2.86.67"
+  "responsable": "Julio Castellanos"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 13
+  "region": "us-east-1"
+  "cpu_limite_m": 542
+  "memoria_mb": 773
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "2.1.9"
+  "responsable": "Ilse Casárez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 56
+  "region": "us-west-2"
+  "cpu_limite_m": 955
+  "memoria_mb": 929
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "2.0.11"
+  "responsable": "Homero Angulo"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-east-1"
+  "cpu_limite_m": 242
+  "memoria_mb": 207
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "3.3.8"
+  "responsable": "Aurelio Iglesias"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "sa-east-1"
+  "cpu_limite_m": 786
+  "memoria_mb": 3381
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "1.7.33"
+  "responsable": "Cristal Hinojosa"
+  "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 9
+  "region": "sa-east-1"
+  "cpu_limite_m": 1226
+  "memoria_mb": 3284
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "3.45.3"
+  "responsable": "Camilo Marroquín"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 58
+  "region": "us-east-1"
+  "cpu_limite_m": 688
+  "memoria_mb": 641
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "1.35.3"
+  "responsable": "Rebeca Cornejo"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 483
+  "memoria_mb": 2038
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "3.57.94"
+  "responsable": "Elvira Carrillo"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 38
+  "region": "us-west-2"
+  "cpu_limite_m": 741
+  "memoria_mb": 802
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "3.58.0"
+  "responsable": "Liliana Pineda"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 6
+  "region": "us-east-1"
+  "cpu_limite_m": 284
+  "memoria_mb": 493
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "3.44.4"
+  "responsable": "Dulce María Cardona"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 15
+  "region": "us-east-1"
+  "cpu_limite_m": 154
+  "memoria_mb": 208
 - "servicio": "pagos"
   "ambiente": "produccion"
   "puerto": 8002
   "activo": false
-  "version": "1.64.6"
-  "responsable": "Hermelinda Gonzales"
+  "version": "4.1.8"
+  "responsable": "Eloy Valdez"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 6
+  "region": "us-east-1"
+  "cpu_limite_m": 960
+  "memoria_mb": 792
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "4.99.5"
+  "responsable": "David Rivera"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-east-1"
+  "cpu_limite_m": 1006
+  "memoria_mb": 3885
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "1.7.3"
+  "responsable": "Irma Hernandes"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 21
+  "region": "sa-east-1"
+  "cpu_limite_m": 318
+  "memoria_mb": 410
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "3.9.6"
+  "responsable": "Soledad Farías"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 50
+  "region": "us-west-2"
+  "cpu_limite_m": 1098
+  "memoria_mb": 3749
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "1.81.6"
+  "responsable": "Cristal Duarte"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 22
+  "region": "sa-east-1"
+  "cpu_limite_m": 851
+  "memoria_mb": 942
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "4.67.5"
+  "responsable": "Soledad Galván"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 24
+  "region": "us-east-1"
+  "cpu_limite_m": 590
+  "memoria_mb": 658
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "2.02.18"
+  "responsable": "Paulina Robledo"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 32
+  "region": "us-east-1"
+  "cpu_limite_m": 631
+  "memoria_mb": 1634
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "4.62.4"
+  "responsable": "Fabiola Roybal"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 10
+  "region": "us-west-2"
+  "cpu_limite_m": 251
+  "memoria_mb": 417
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "1.2.3"
+  "responsable": "Ana María Macías"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 14
+  "region": "us-east-1"
+  "cpu_limite_m": 206
+  "memoria_mb": 178
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "1.5.49"
+  "responsable": "Silvano Saiz"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 44
+  "region": "sa-east-1"
+  "cpu_limite_m": 663
+  "memoria_mb": 3482
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "1.04.1"
+  "responsable": "Estefanía Ortiz"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 39
+  "region": "sa-east-1"
+  "cpu_limite_m": 297
+  "memoria_mb": 375
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "4.11.41"
+  "responsable": "Olga Valverde"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-west-2"
+  "cpu_limite_m": 245
+  "memoria_mb": 149
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "3.50.55"
+  "responsable": "Gloria Ceja"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 626
+  "memoria_mb": 826
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "4.5.8"
+  "responsable": "Ofelia Cortés"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 59
+  "region": "sa-east-1"
+  "cpu_limite_m": 208
+  "memoria_mb": 228
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "1.70.2"
+  "responsable": "Lorenzo Ceja"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 15
+  "region": "sa-east-1"
+  "cpu_limite_m": 358
+  "memoria_mb": 388
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "2.7.99"
+  "responsable": "Dulce Canales"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 27
+  "region": "us-east-1"
+  "cpu_limite_m": 173
+  "memoria_mb": 138
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "1.9.74"
+  "responsable": "Sara Lucero"
+  "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-east-1"
+  "cpu_limite_m": 519
+  "memoria_mb": 1002
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "2.2.9"
+  "responsable": "Gabriela Longoria"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 30
+  "region": "us-east-1"
+  "cpu_limite_m": 101
+  "memoria_mb": 143
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "4.21.1"
+  "responsable": "René Bernal"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 14
+  "region": "sa-east-1"
+  "cpu_limite_m": 274
+  "memoria_mb": 443
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "2.4.19"
+  "responsable": "Irene Venegas"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 10
+  "region": "sa-east-1"
+  "cpu_limite_m": 720
+  "memoria_mb": 1031
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "2.91.24"
+  "responsable": "Emilio Tamez"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 8
+  "region": "us-west-2"
+  "cpu_limite_m": 307
+  "memoria_mb": 1375
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "1.19.8"
+  "responsable": "Oswaldo Barrera"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 15
+  "region": "sa-east-1"
+  "cpu_limite_m": 348
+  "memoria_mb": 346
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "1.54.51"
+  "responsable": "Judith Corrales"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 12
+  "region": "us-west-2"
+  "cpu_limite_m": 596
+  "memoria_mb": 909
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "1.9.00"
+  "responsable": "Gerardo Rodríguez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 41
+  "region": "us-east-1"
+  "cpu_limite_m": 703
+  "memoria_mb": 884
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "1.9.1"
+  "responsable": "Luz Muñiz"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 6
+  "region": "us-east-1"
+  "cpu_limite_m": 282
+  "memoria_mb": 294
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "4.0.4"
+  "responsable": "Evelio Ríos"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 16
+  "region": "us-east-1"
+  "cpu_limite_m": 422
+  "memoria_mb": 482
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "3.16.82"
+  "responsable": "Gloria Carranza"
+  "replicas": 6
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 14
+  "region": "us-east-1"
+  "cpu_limite_m": 459
+  "memoria_mb": 331
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.1.02"
+  "responsable": "José Eduardo Melgar"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-west-2"
+  "cpu_limite_m": 965
+  "memoria_mb": 1403
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "3.6.7"
+  "responsable": "Lucas Miranda"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "us-east-1"
+  "cpu_limite_m": 750
+  "memoria_mb": 1178
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.01.7"
+  "responsable": "Carolina Cervántez"
   "replicas": 5
   "nivel_log": "WARN"
   "tls": true
   "timeout_s": 14
   "region": "us-east-1"
-  "cpu_limite_m": 719
-  "memoria_mb": 560
-- "servicio": "busqueda"
-  "ambiente": "desarrollo"
-  "puerto": 8005
+  "cpu_limite_m": 821
+  "memoria_mb": 2067
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
   "activo": true
-  "version": "1.99.16"
-  "responsable": "Zoé Huerta"
+  "version": "2.6.12"
+  "responsable": "Asunción Ybarra"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-west-2"
+  "cpu_limite_m": 440
+  "memoria_mb": 460
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "3.7.2"
+  "responsable": "Dolores Centeno"
   "replicas": 1
   "nivel_log": "DEBUG"
   "tls": false
-  "timeout_s": 58
+  "timeout_s": 60
+  "region": "us-west-2"
+  "cpu_limite_m": 631
+  "memoria_mb": 526
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "1.00.70"
+  "responsable": "Yeni Sarabia"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-east-1"
+  "cpu_limite_m": 920
+  "memoria_mb": 909
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "4.5.68"
+  "responsable": "Pamela Perea"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 26
+  "region": "us-east-1"
+  "cpu_limite_m": 324
+  "memoria_mb": 477
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "3.3.46"
+  "responsable": "Israel Irizarry"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 10
+  "region": "us-west-2"
+  "cpu_limite_m": 234
+  "memoria_mb": 189
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "4.92.08"
+  "responsable": "Cristal Narváez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 41
   "region": "sa-east-1"
-  "cpu_limite_m": 642
-  "memoria_mb": 3006
+  "cpu_limite_m": 131
+  "memoria_mb": 181
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "2.50.56"
+  "responsable": "Dulce María Vega"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 9
+  "region": "sa-east-1"
+  "cpu_limite_m": 802
+  "memoria_mb": 1007
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "3.0.77"
+  "responsable": "Eugenio Mireles"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 10
+  "region": "us-east-1"
+  "cpu_limite_m": 637
+  "memoria_mb": 2976
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "1.2.1"
+  "responsable": "Linda Gracia"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 54
+  "region": "us-west-2"
+  "cpu_limite_m": 200
+  "memoria_mb": 163
 - "servicio": "catalogo"
   "ambiente": "produccion"
   "puerto": 8003
   "activo": true
-  "version": "2.1.4"
-  "responsable": "Ana María Ulibarri"
+  "version": "1.3.6"
+  "responsable": "Evelio Bernal"
   "replicas": 4
   "nivel_log": "WARN"
   "tls": true
-  "timeout_s": 11
-  "region": "sa-east-1"
-  "cpu_limite_m": 647
-  "memoria_mb": 1556
+  "timeout_s": 8
+  "region": "us-west-2"
+  "cpu_limite_m": 653
+  "memoria_mb": 1029
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "2.17.0"
+  "responsable": "Humberto Granados"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-east-1"
+  "cpu_limite_m": 126
+  "memoria_mb": 171
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": true
+  "version": "2.3.3"
+  "responsable": "Ángel Trejo"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 14
+  "region": "us-west-2"
+  "cpu_limite_m": 291
+  "memoria_mb": 325
 - "servicio": "busqueda"
   "ambiente": "produccion"
   "puerto": 8005
   "activo": true
-  "version": "3.44.24"
-  "responsable": "Linda Zamudio"
+  "version": "3.57.9"
+  "responsable": "Blanca Espinosa"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 13
+  "region": "us-west-2"
+  "cpu_limite_m": 739
+  "memoria_mb": 1756
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "3.52.87"
+  "responsable": "Gloria Robledo"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 17
+  "region": "us-east-1"
+  "cpu_limite_m": 386
+  "memoria_mb": 446
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "4.31.33"
+  "responsable": "Dolores Vega"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 29
+  "region": "us-west-2"
+  "cpu_limite_m": 605
+  "memoria_mb": 909
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "2.4.6"
+  "responsable": "Salvador Rodrígez"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-west-2"
+  "cpu_limite_m": 694
+  "memoria_mb": 692
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": true
+  "version": "2.98.3"
+  "responsable": "Germán Porras"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "us-west-2"
+  "cpu_limite_m": 746
+  "memoria_mb": 2834
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "3.42.8"
+  "responsable": "Martín Córdova"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 46
+  "region": "us-west-2"
+  "cpu_limite_m": 372
+  "memoria_mb": 273
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "4.19.0"
+  "responsable": "Miriam Arreola"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "us-west-2"
+  "cpu_limite_m": 255
+  "memoria_mb": 997
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "2.28.5"
+  "responsable": "Luisa Cortez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 29
+  "region": "sa-east-1"
+  "cpu_limite_m": 508
+  "memoria_mb": 2496
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "1.8.13"
+  "responsable": "Miguel Ángel Raya"
+  "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-west-2"
+  "cpu_limite_m": 1167
+  "memoria_mb": 2945
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "1.2.65"
+  "responsable": "Sonia Salazar"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 29
+  "region": "us-west-2"
+  "cpu_limite_m": 245
+  "memoria_mb": 148
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "1.1.63"
+  "responsable": "Fernando Valdez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 26
+  "region": "us-west-2"
+  "cpu_limite_m": 984
+  "memoria_mb": 678
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "2.47.7"
+  "responsable": "Camilo Romero"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 33
+  "region": "us-east-1"
+  "cpu_limite_m": 341
+  "memoria_mb": 344
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "4.1.21"
+  "responsable": "Natividad Mireles"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 19
+  "region": "us-west-2"
+  "cpu_limite_m": 746
+  "memoria_mb": 3370
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "3.14.6"
+  "responsable": "Wilfrido Jaramillo"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 13
+  "region": "us-west-2"
+  "cpu_limite_m": 250
+  "memoria_mb": 278
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": true
+  "version": "3.4.2"
+  "responsable": "Mercedes Delgadillo"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 15
+  "region": "sa-east-1"
+  "cpu_limite_m": 303
+  "memoria_mb": 364
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "4.37.3"
+  "responsable": "Alta Gracia Velázquez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 21
+  "region": "sa-east-1"
+  "cpu_limite_m": 569
+  "memoria_mb": 3099
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "4.03.71"
+  "responsable": "Lourdes Razo"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 33
+  "region": "sa-east-1"
+  "cpu_limite_m": 1312
+  "memoria_mb": 1349
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "2.44.91"
+  "responsable": "Josefina Padrón"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 18
+  "region": "us-west-2"
+  "cpu_limite_m": 173
+  "memoria_mb": 210
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "4.9.6"
+  "responsable": "Rubén Colón"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 42
+  "region": "us-east-1"
+  "cpu_limite_m": 985
+  "memoria_mb": 606
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": true
+  "version": "1.34.5"
+  "responsable": "Micaela Velásquez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 59
+  "region": "sa-east-1"
+  "cpu_limite_m": 988
+  "memoria_mb": 686
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "4.26.4"
+  "responsable": "Adela Hernádez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 44
+  "region": "us-east-1"
+  "cpu_limite_m": 523
+  "memoria_mb": 583
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": false
+  "version": "2.99.32"
+  "responsable": "Óliver Prado"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 20
+  "region": "us-west-2"
+  "cpu_limite_m": 368
+  "memoria_mb": 1370
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "3.5.6"
+  "responsable": "Pilar Noriega"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 16
+  "region": "us-east-1"
+  "cpu_limite_m": 174
+  "memoria_mb": 212
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "4.4.23"
+  "responsable": "Hernán Villanueva"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 53
+  "region": "us-west-2"
+  "cpu_limite_m": 289
+  "memoria_mb": 406
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "2.9.7"
+  "responsable": "Lilia Guillen"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 25
+  "region": "us-east-1"
+  "cpu_limite_m": 662
+  "memoria_mb": 596
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "4.35.36"
+  "responsable": "Sessa Mesa"
+  "replicas": 3
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-east-1"
+  "cpu_limite_m": 300
+  "memoria_mb": 294
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "1.66.20"
+  "responsable": "Cristobal Alcala"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 5
+  "region": "us-east-1"
+  "cpu_limite_m": 701
+  "memoria_mb": 815
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "1.70.5"
+  "responsable": "María José Montañez"
   "replicas": 4
   "nivel_log": "INFO"
   "tls": true
   "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 639
+  "memoria_mb": 1616
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "4.8.9"
+  "responsable": "Sergio Montenegro"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
   "region": "us-east-1"
-  "cpu_limite_m": 1060
-  "memoria_mb": 2340
+  "cpu_limite_m": 590
+  "memoria_mb": 692
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.4.80"
+  "responsable": "Darío Lozano"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 15
+  "region": "us-west-2"
+  "cpu_limite_m": 1260
+  "memoria_mb": 3784
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "4.2.29"
+  "responsable": "Angélica Polanco"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 792
+  "memoria_mb": 566
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "1.2.27"
+  "responsable": "Lucía Navarro"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 42
+  "region": "us-east-1"
+  "cpu_limite_m": 166
+  "memoria_mb": 202
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "1.69.30"
+  "responsable": "Nadia Guerrero"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 32
+  "region": "us-east-1"
+  "cpu_limite_m": 350
+  "memoria_mb": 1365
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "3.40.99"
+  "responsable": "Camilo Paredes"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 34
+  "region": "us-east-1"
+  "cpu_limite_m": 332
+  "memoria_mb": 1053
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "1.60.80"
+  "responsable": "Tania Uribe"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 25
+  "region": "us-east-1"
+  "cpu_limite_m": 187
+  "memoria_mb": 198
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "2.70.6"
+  "responsable": "Silvano Leal"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "us-east-1"
+  "cpu_limite_m": 244
+  "memoria_mb": 234
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "2.39.6"
+  "responsable": "Eugenio Herrera"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 167
+  "memoria_mb": 212
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "2.3.35"
+  "responsable": "Darío Girón"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 29
+  "region": "us-west-2"
+  "cpu_limite_m": 596
+  "memoria_mb": 537
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "4.4.71"
+  "responsable": "Liliana Ochoa"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 9
+  "region": "sa-east-1"
+  "cpu_limite_m": 589
+  "memoria_mb": 1042
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "4.74.10"
+  "responsable": "Alta Gracia Bustamante"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 26
+  "region": "us-east-1"
+  "cpu_limite_m": 718
+  "memoria_mb": 1402
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "4.01.16"
+  "responsable": "Graciela Valdés"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 13
+  "region": "sa-east-1"
+  "cpu_limite_m": 1429
+  "memoria_mb": 2852
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": true
+  "version": "1.84.0"
+  "responsable": "Luis Manuel Fernández"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 53
+  "region": "sa-east-1"
+  "cpu_limite_m": 1403
+  "memoria_mb": 1582
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "4.2.5"
+  "responsable": "Susana Zavala"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 30
+  "region": "us-east-1"
+  "cpu_limite_m": 931
+  "memoria_mb": 3934
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "4.99.0"
+  "responsable": "Ricardo Abreu"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 60
+  "region": "us-west-2"
+  "cpu_limite_m": 610
+  "memoria_mb": 1912
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "3.0.4"
+  "responsable": "Rosario Reyna"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 18
+  "region": "us-east-1"
+  "cpu_limite_m": 207
+  "memoria_mb": 248
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "2.4.5"
+  "responsable": "Nadia Roque"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 30
+  "region": "us-west-2"
+  "cpu_limite_m": 147
+  "memoria_mb": 208
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": false
+  "version": "2.4.81"
+  "responsable": "Cecilia Cepeda"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 15
+  "region": "us-east-1"
+  "cpu_limite_m": 428
+  "memoria_mb": 1390
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "1.47.89"
+  "responsable": "Ramón Garica"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 51
+  "region": "us-east-1"
+  "cpu_limite_m": 172
+  "memoria_mb": 178
+- "servicio": "auth"
+  "ambiente": "desarrollo"
+  "puerto": 8001
+  "activo": true
+  "version": "3.15.8"
+  "responsable": "Eduardo Soto"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 54
+  "region": "us-west-2"
+  "cpu_limite_m": 331
+  "memoria_mb": 268
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": false
+  "version": "3.0.08"
+  "responsable": "Citlali Quiñónez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 25
+  "region": "us-west-2"
+  "cpu_limite_m": 776
+  "memoria_mb": 926
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": false
+  "version": "3.93.4"
+  "responsable": "Fabiola Piña"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 52
+  "region": "sa-east-1"
+  "cpu_limite_m": 617
+  "memoria_mb": 907
+- "servicio": "busqueda"
+  "ambiente": "produccion"
+  "puerto": 8005
+  "activo": false
+  "version": "1.4.2"
+  "responsable": "Georgina Velázquez"
+  "replicas": 6
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 11
+  "region": "sa-east-1"
+  "cpu_limite_m": 1443
+  "memoria_mb": 2354
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": false
+  "version": "4.69.0"
+  "responsable": "Martín Orellana"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "sa-east-1"
+  "cpu_limite_m": 233
+  "memoria_mb": 214
+- "servicio": "catalogo"
+  "ambiente": "produccion"
+  "puerto": 8003
+  "activo": true
+  "version": "3.03.6"
+  "responsable": "María Solorzano"
+  "replicas": 4
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 14
+  "region": "sa-east-1"
+  "cpu_limite_m": 563
+  "memoria_mb": 1331
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "2.7.1"
+  "responsable": "Zacarías Crespo"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 15
+  "region": "sa-east-1"
+  "cpu_limite_m": 667
+  "memoria_mb": 750
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "4.4.6"
+  "responsable": "María Eugenia Iglesias"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 42
+  "region": "us-east-1"
+  "cpu_limite_m": 147
+  "memoria_mb": 159
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": false
+  "version": "1.03.5"
+  "responsable": "Dolores Prieto"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 7
+  "region": "sa-east-1"
+  "cpu_limite_m": 682
+  "memoria_mb": 890
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "1.3.7"
+  "responsable": "Karina Orozco"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 30
+  "region": "sa-east-1"
+  "cpu_limite_m": 100
+  "memoria_mb": 184
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": false
+  "version": "4.6.4"
+  "responsable": "Karina Lovato"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 15
+  "region": "us-east-1"
+  "cpu_limite_m": 202
+  "memoria_mb": 191
+- "servicio": "pagos"
+  "ambiente": "desarrollo"
+  "puerto": 8002
+  "activo": false
+  "version": "3.2.2"
+  "responsable": "Antonio Mireles"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 33
+  "region": "us-west-2"
+  "cpu_limite_m": 693
+  "memoria_mb": 976
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "1.26.4"
+  "responsable": "Rolando Aponte"
+  "replicas": 5
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 8
+  "region": "us-west-2"
+  "cpu_limite_m": 468
+  "memoria_mb": 376
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "1.3.0"
+  "responsable": "Mitzy Osorio"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 15
+  "region": "us-east-1"
+  "cpu_limite_m": 935
+  "memoria_mb": 2721
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "2.1.88"
+  "responsable": "Benito Padilla"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 30
+  "region": "us-east-1"
+  "cpu_limite_m": 1222
+  "memoria_mb": 3961
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "1.22.85"
+  "responsable": "Zeferino Narváez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 60
+  "region": "us-east-1"
+  "cpu_limite_m": 178
+  "memoria_mb": 176
+- "servicio": "pagos"
+  "ambiente": "pruebas"
+  "puerto": 8002
+  "activo": true
+  "version": "2.75.8"
+  "responsable": "Elvira Ozuna"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 23
+  "region": "sa-east-1"
+  "cpu_limite_m": 997
+  "memoria_mb": 670
+- "servicio": "notificaciones"
+  "ambiente": "produccion"
+  "puerto": 8004
+  "activo": true
+  "version": "3.89.73"
+  "responsable": "Alonso Calderón"
+  "replicas": 4
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 8
+  "region": "sa-east-1"
+  "cpu_limite_m": 184
+  "memoria_mb": 180
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": false
+  "version": "2.35.6"
+  "responsable": "Mayte Cabán"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 15
+  "region": "us-east-1"
+  "cpu_limite_m": 1071
+  "memoria_mb": 2622
+- "servicio": "catalogo"
+  "ambiente": "desarrollo"
+  "puerto": 8003
+  "activo": true
+  "version": "1.08.5"
+  "responsable": "Cecilia Mares"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 52
+  "region": "us-west-2"
+  "cpu_limite_m": 360
+  "memoria_mb": 1613
+- "servicio": "notificaciones"
+  "ambiente": "pruebas"
+  "puerto": 8004
+  "activo": true
+  "version": "3.41.5"
+  "responsable": "María Ureña"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 20
+  "region": "sa-east-1"
+  "cpu_limite_m": 137
+  "memoria_mb": 159
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": true
+  "version": "4.26.9"
+  "responsable": "Paola Duarte"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 42
+  "region": "sa-east-1"
+  "cpu_limite_m": 240
+  "memoria_mb": 134
+- "servicio": "auth"
+  "ambiente": "produccion"
+  "puerto": 8001
+  "activo": false
+  "version": "2.0.1"
+  "responsable": "Julio César Zaragoza"
+  "replicas": 3
+  "nivel_log": "WARN"
+  "tls": true
+  "timeout_s": 12
+  "region": "sa-east-1"
+  "cpu_limite_m": 398
+  "memoria_mb": 470
+- "servicio": "notificaciones"
+  "ambiente": "desarrollo"
+  "puerto": 8004
+  "activo": false
+  "version": "2.7.0"
+  "responsable": "Emilia Márquez"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 53
+  "region": "us-east-1"
+  "cpu_limite_m": 223
+  "memoria_mb": 178
+- "servicio": "auth"
+  "ambiente": "pruebas"
+  "puerto": 8001
+  "activo": false
+  "version": "1.4.16"
+  "responsable": "Luis Miguel Navarrete"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 20
+  "region": "us-east-1"
+  "cpu_limite_m": 419
+  "memoria_mb": 294
+- "servicio": "pagos"
+  "ambiente": "produccion"
+  "puerto": 8002
+  "activo": true
+  "version": "1.04.9"
+  "responsable": "Rolando Ybarra"
+  "replicas": 5
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 8
+  "region": "sa-east-1"
+  "cpu_limite_m": 824
+  "memoria_mb": 974
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "3.08.3"
+  "responsable": "Alfredo Alvarez"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": true
+  "timeout_s": 30
+  "region": "sa-east-1"
+  "cpu_limite_m": 916
+  "memoria_mb": 2997
+- "servicio": "catalogo"
+  "ambiente": "pruebas"
+  "puerto": 8003
+  "activo": true
+  "version": "2.5.06"
+  "responsable": "Ilse de la Rosa"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 25
+  "region": "us-east-1"
+  "cpu_limite_m": 331
+  "memoria_mb": 1206
+- "servicio": "busqueda"
+  "ambiente": "pruebas"
+  "puerto": 8005
+  "activo": true
+  "version": "2.60.62"
+  "responsable": "Juana Mondragón"
+  "replicas": 2
+  "nivel_log": "INFO"
+  "tls": false
+  "timeout_s": 17
+  "region": "us-east-1"
+  "cpu_limite_m": 1194
+  "memoria_mb": 1218
+- "servicio": "busqueda"
+  "ambiente": "desarrollo"
+  "puerto": 8005
+  "activo": false
+  "version": "2.42.5"
+  "responsable": "Margarita Alfaro"
+  "replicas": 1
+  "nivel_log": "DEBUG"
+  "tls": false
+  "timeout_s": 36
+  "region": "us-east-1"
+  "cpu_limite_m": 686
+  "memoria_mb": 3730

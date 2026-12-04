@@ -36,7 +36,7 @@
   "sha256": {
     "data/web-server-with-requests.log": "a0cb2792002b11ece973e95aa71d82a831afd2ea2f8fa61ca985cd60d72893ce",
     "preview/blueprint.png": "f1ad92baba41ca3c4c579a0b74623bbeacaf9ff6e5f645076c30e7831658a532",
-    "web-server-with-requests.log.iximx": "89163071a1fe170fede022c4f830c6b5d1f08cb685df95044faf462a8a630f35"
+    "web-server-with-requests.log.iximx": "9fac589fa1a26f5b6f8ecb55bd9bd456c1cca7d99e93c42b5c25a90b288d2378"
   },
   "domain": "Web server",
   "preview": {

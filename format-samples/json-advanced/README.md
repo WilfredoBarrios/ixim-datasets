@@ -12,30 +12,36 @@ First record:
 
 ```json
 {
-  "cliente_id": "ae90cb70-cdbc-4293-9016-13816d671029",
-  "cliente": "Mónica Matías",
-  "correo": "monica.matias@correo.test",
-  "segmento": "Estándar",
-  "fecha_alta": "2024-01-18",
+  "cliente_id": "dd120659-03af-4e32-9474-5075988ecc17",
+  "cliente": "Uriel Marín",
+  "correo": "uriel.marin@example.org",
+  "segmento": "Premium",
+  "fecha_alta": "2024-08-09",
   "pedidos": [
     {
       "pedido_id": 1001,
-      "fecha_pedido": "2026-04-11",
-      "fecha_entrega_estimada": "2026-04-20",
+      "fecha_pedido": "2026-11-13",
+      "fecha_entrega_estimada": "2026-11-17",
       "estado": "Entregado",
-      "calificacion": 5,
+      "calificacion": null,
       "lineas": [
         {
-          "producto": "Monitor",
-          "cantidad": 3,
-          "precio_unitario": 289,
-          "importe": 867
+          "producto": "Laptop",
+          "cantidad": 1,
+          "precio_unitario": 1199,
+          "importe": 1199
+        },
+        {
+          "producto": "Laptop",
+          "cantidad": 1,
+          "precio_unitario": 1199,
+          "importe": 1199
         }
       ],
-      "total_pedido": 867
+      "total_pedido": 2398
     }
   ],
-  "total_compras": 867
+  "total_compras": 2398
 }
 ```
 

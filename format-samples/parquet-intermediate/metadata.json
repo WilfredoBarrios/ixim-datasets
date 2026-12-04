@@ -33,9 +33,9 @@
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "data/sales-with-totals-and-real-nulls.parquet": "8e2aaf4ce05965e7b31a49d08415a77093248aadc8cf5e03937d89e1eed90dd4",
+    "data/sales-with-totals-and-real-nulls.parquet": "63223f5ceacbda0f3d8500a27f1fe2023d67182f42b1ba118af5ab1d9404c96b",
     "preview/blueprint.png": "4f0396158384e7a1b34ce6b0397fe99cb08a05b9e3e282b0afd989b1645a6ae0",
-    "sales-with-totals-and-real-nulls.parquet.iximx": "b437cf02bbf74e9646ad8c3f2caa6d5d745c2934bfc585c8e1dd048f3e913615"
+    "sales-with-totals-and-real-nulls.parquet.iximx": "6ffa74faac202c92120534f637f2ec75501fee19fd9625003542c874a94696ec"
   },
   "domain": "Sales analytics",
   "preview": {

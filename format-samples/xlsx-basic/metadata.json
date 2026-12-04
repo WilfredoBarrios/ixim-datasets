@@ -34,9 +34,9 @@
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "data/sales-sheet-with-real-types.xlsx": "d808538bd05238c99003e8a3c5dde6d2c91f4c18f70cf8eb3bbbe3b729b069b0",
+    "data/sales-sheet-with-real-types.xlsx": "ba79a63ef63f80dd4a85daf47965e259bb61fd21eb2434c8c624304404d2d2b4",
     "preview/blueprint.png": "fd11ac24a5fa2cf28acb7b00ebfaf06ed1402f245b1c8222e082ffe1e82792f4",
-    "sales-sheet-with-real-types.xlsx.iximx": "fc443f53295c83a2149db93819170d287cf86cf9430d858f87bb0784fb55ebbb"
+    "sales-sheet-with-real-types.xlsx.iximx": "761b20fd28a02d0aaab07a91b4f45ba6efe563753f7ee0b081913de789a366e5"
   },
   "domain": "Sales & quotes",
   "preview": {

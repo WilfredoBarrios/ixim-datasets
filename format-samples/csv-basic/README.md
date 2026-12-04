@@ -12,16 +12,16 @@ First 10 rows:
 
 | pedido_id | fecha_pedido | cliente | codigo_postal | producto | cantidad | precio_unitario |
 |---|---|---|---|---|---|---|
-| 000101 | 2026-10-28 | Amelia Zamudio | 05528 | Ratón | 4 | 43 |
-| 000102 | 2026-08-21 | Bernabé Salcedo | 99437 | Silla | 1 | 196 |
-| 000103 | 2026-10-29 | María José Cintrón | 02200 | Silla | 2 | 118 |
-| 000104 | 2026-05-23 | Cynthia Bahena | 43194 | Silla | 1 | 189 |
-| 000105 | 2026-11-24 | Catalina Puente | 44210 | Silla | 2 | 195 |
-| 000106 | 2026-11-23 | Guadalupe Hernández | 30382 | Ratón | 1 | 10 |
-| 000107 | 2026-01-27 | Salvador Reséndez | 61974 | Silla | 2 | 68 |
-| 000108 | 2026-04-21 | Adán Medrano | 09150 | Teclado | 1 | 119 |
-| 000109 | 2026-10-31 | Yeni Colón | 01567 | Ratón | 2 | 46 |
-| 000110 | 2026-11-19 | Cornelio Estrada | 83397 | Ratón | 1 | 45 |
+| 000101 | 2026-01-05 | Mariana Venegas | 05881 | Monitor | 1 | 379 |
+| 000102 | 2026-04-24 | Raúl Gracia | 03553 | Ratón | 2 | 23 |
+| 000103 | 2026-06-07 | María Luisa Pulido | 01100 | Teclado | 4 | 44 |
+| 000104 | 2026-07-17 | Mauro Cardona | 62220 | Monitor | 4 | 356 |
+| 000105 | 2026-11-14 | Victoria Echeverría | 51089 | Teclado | 4 | 103 |
+| 000106 | 2026-11-25 | Francisca Mota | 37845 | Ratón | 1 | 27 |
+| 000107 | 2026-07-12 | Amelia Trejo | 02880 | Silla | 1 | 277 |
+| 000108 | 2026-11-20 | Juan Carlos Zarate | 06344 | Ratón | 1 | 60 |
+| 000109 | 2025-12-16 | Salma Munguía | 07008 | Silla | 1 | 224 |
+| 000110 | 2026-08-04 | Lucas Loya | 97180 | Laptop | 1 | 1407 |
 
 ## Details
 

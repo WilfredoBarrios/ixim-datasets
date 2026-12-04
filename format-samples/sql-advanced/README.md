@@ -12,46 +12,46 @@ Table **clientes**, first 10 rows:
 
 | cliente_id | nombre | sexo | ciudad | fecha_alta | total_compras |
 |---|---|---|---|---|---|
-| 1 | María José Roldán | Femenino | Mérida | 2022-02-20 | 1499.82 |
-| 2 | Pamela López | Femenino | Puebla | 2025-04-28 | 4087.77 |
-| 3 | Ofelia Altamirano | Femenino | Ciudad de México | 2024-03-03 | 11587.55 |
-| 4 | Rufino Toro | Masculino | Monterrey | 2023-10-21 | 450.06 |
-| 5 | Jorge Alcala | Masculino | Querétaro | 2025-10-17 | 1342.73 |
-| 6 | Augusto Ojeda | Masculino | Monterrey | 2024-08-20 | 476.22 |
-| 7 | Carolina Angulo | Femenino | Guadalajara | 2021-11-30 | 51.81 |
-| 8 | Marcela Tello | Femenino | Monterrey | 2022-10-30 | 1401.07 |
-| 9 | Joaquín Heredia | Masculino | Ciudad de México | 2024-09-15 | 3132.72 |
-| 10 | Catalina Guajardo | Femenino | Monterrey | 2024-08-31 | 731.59 |
+| 1 | Cristobal Yáñez | Masculino | Puebla | 2024-06-16 | 2179.81 |
+| 2 | Itzel Urías | Femenino | Mérida | 2023-05-05 | 14931.56 |
+| 3 | Roberto Verduzco | Masculino | Guadalajara | 2024-12-29 | 6275.29 |
+| 4 | Alvaro Maya | Masculino | Guadalajara | 2023-04-16 | 1018.03 |
+| 5 | Cristal Garica | Femenino | Ciudad de México | 2022-08-14 | 1759.73 |
+| 6 | Gabriel Calderón | Masculino | Monterrey | 2023-05-27 | 969.43 |
+| 7 | Esparta Jáquez | Femenino | Querétaro | 2022-11-04 | 578.86 |
+| 8 | Rocío Pulido | Femenino | Monterrey | 2022-05-25 | 1271.06 |
+| 9 | Horacio Gastélum | Masculino | Monterrey | 2022-03-05 | 5910.93 |
+| 10 | Wendolin Portillo | Femenino | Ciudad de México | 2023-01-16 | 2046.39 |
 
 Table **productos**, first 10 rows:
 
 | producto_id | nombre_producto | categoria | precio |
 |---|---|---|---|
-| 1 | Monitor | Cómputo | 252.16 |
-| 2 | Laptop | Cómputo | 1031.80 |
-| 3 | Silla | Muebles | 335.04 |
-| 4 | Teclado | Periféricos | 148.95 |
-| 5 | Silla | Muebles | 337.61 |
-| 6 | Teclado | Periféricos | 141.95 |
-| 7 | Silla | Muebles | 223.90 |
-| 8 | Ratón | Periféricos | 56.61 |
-| 9 | Laptop | Cómputo | 1307.82 |
-| 10 | Monitor | Cómputo | 244.56 |
+| 1 | Silla | Muebles | 342.28 |
+| 2 | Teclado | Periféricos | 102.24 |
+| 3 | Laptop | Cómputo | 789.61 |
+| 4 | Laptop | Cómputo | 1382.76 |
+| 5 | Teclado | Periféricos | 83.26 |
+| 6 | Laptop | Cómputo | 1066.00 |
+| 7 | Teclado | Periféricos | 29.96 |
+| 8 | Teclado | Periféricos | 63.90 |
+| 9 | Laptop | Cómputo | 1066.25 |
+| 10 | Ratón | Periféricos | 48.96 |
 
 Table **pedidos**, first 10 rows:
 
 | pedido_id | cliente_id | producto_id | fecha_pedido | fecha_entrega_estimada | estado | cantidad | precio_unitario | descuento_pct | total |
 |---|---|---|---|---|---|---|---|---|---|
-| 1001 | 136 | 36 | 2026-09-03 | 2026-09-10 | Entregado | 3 | 121.30 | 5 | 345.71 |
-| 1002 | 2 | 40 | 2025-12-08 | 2025-12-18 | Entregado | 4 | 264.74 | 0 | 1058.96 |
-| 1003 | 160 | 24 | 2026-11-20 | 2026-11-28 | Enviado | 3 | 52.21 | 8 | 144.10 |
-| 1004 | 73 | 49 | 2026-01-25 | 2026-02-04 | Entregado | 4 | 249.09 | 3 | 966.47 |
-| 1005 | 12 | 6 | 2026-07-12 | 2026-07-18 | Entregado | 2 | 141.95 | 14 | 244.15 |
-| 1006 | 25 | 20 | 2026-06-17 | 2026-06-27 | Entregado | 2 | 1253.79 | 12 | 2206.67 |
-| 1007 | 101 | 31 | 2026-11-18 | 2026-11-23 | Enviado | 4 | 147.21 | 14 | 506.40 |
-| 1008 | 93 | 19 | 2026-02-15 | 2026-02-24 | Entregado | 2 | 1353.22 | 2 | 2652.31 |
-| 1009 | 153 | 13 | 2026-10-26 | 2026-11-02 | Entregado | 1 | 55.87 | 0 | 55.87 |
-| 1010 | 96 | 31 | 2026-11-04 | 2026-11-07 | Cancelado | 4 | 147.21 | 14 | 506.40 |
+| 1001 | 136 | 36 | 2026-07-08 | 2026-07-12 | Entregado | 1 | 386.41 | 14 | 332.31 |
+| 1002 | 2 | 40 | 2026-11-21 | 2026-11-25 | Enviado | 2 | 611.07 | 12 | 1075.48 |
+| 1003 | 160 | 24 | 2026-03-29 | 2026-04-01 | Entregado | 4 | 107.92 | 13 | 375.56 |
+| 1004 | 73 | 49 | 2026-09-20 | 2026-09-27 | Entregado | 3 | 86.07 | 6 | 242.72 |
+| 1005 | 12 | 6 | 2026-03-22 | 2026-03-26 | Entregado | 4 | 1066.00 | 3 | 4136.08 |
+| 1006 | 25 | 20 | 2026-06-10 | 2026-06-18 | Entregado | 1 | 35.00 | 4 | 33.60 |
+| 1007 | 101 | 31 | 2026-05-04 | 2026-05-11 | Entregado | 2 | 149.67 | 12 | 263.42 |
+| 1008 | 93 | 19 | 2026-06-15 | 2026-06-17 | Entregado | 2 | 363.79 | 12 | 640.27 |
+| 1009 | 153 | 13 | 2026-11-22 | 2026-12-01 | Enviado | 1 | 172.04 | 6 | 161.72 |
+| 1010 | 96 | 31 | 2026-11-15 | 2026-11-21 | Entregado | 2 | 149.67 | 2 | 293.35 |
 
 ## Details
 

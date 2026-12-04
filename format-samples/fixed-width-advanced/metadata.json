@@ -34,8 +34,8 @@
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "complete-bank-export.fixed-width.iximx": "63da848f145d51ce7a16613c481ae6d4ebc3c467dcb966ee739ab5f18d28f931",
-    "data/complete-bank-export.txt": "d12150a8b5c33136fc29ff221e7e4673cb86e9fda482a33fa1107b1de00ed6fe",
+    "complete-bank-export.fixed-width.iximx": "f8ad73b0d14e1e9455e5576b443261e45f2571822f4031520ae92e13757a788f",
+    "data/complete-bank-export.txt": "f7d960654a3dabd0bc9f8988a1dc19200e8fc1200767df28d961c1a0b9a9a0d4",
     "preview/blueprint.png": "1483d6f47eb7f99ffd0897bdda9c53c81d65b19bcce42f635b4b718edfdab29f"
   },
   "domain": "Banking",

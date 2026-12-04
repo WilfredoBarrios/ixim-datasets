@@ -12,17 +12,17 @@ First record:
 
 ```json
 {
-  "evento_id": "cb06e8f6-b3a2-4284-b4c7-0663817979e5",
-  "usuario_id": 4966,
-  "tipo_evento": "ver_producto",
-  "plataforma": "Web",
-  "version_app": "web-2026.11",
-  "fecha_hora": "2026-10-26T22:27:38",
-  "dispositivo": "Chrome",
-  "sesion_id": "d57b5ecb-4e42-43b4-8322-e12fcd14a30c",
-  "producto": "Protector de pantalla",
+  "evento_id": "c766a7b9-6858-4400-9cf6-98b5ff16b039",
+  "usuario_id": 331,
+  "tipo_evento": "buscar",
+  "plataforma": "Android",
+  "version_app": "android-5.2.3",
+  "fecha_hora": "2026-11-08T01:18:42",
+  "dispositivo": "Pixel",
+  "sesion_id": "efe7b543-3ac0-4f84-b2a8-b94c5e6588cc",
+  "producto": null,
   "monto": null,
-  "busqueda": null,
+  "busqueda": "cable usb-c",
   "canal_adquisicion": "anuncio"
 }
 ```

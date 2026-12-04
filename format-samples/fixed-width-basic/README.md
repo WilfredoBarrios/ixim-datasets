@@ -11,17 +11,17 @@ A legacy system only reads files where each field takes exact positions: a one-c
 First 10 rows (fixed-width text):
 
 ```text
-000001Barbara Gollum                          Femenino Finanzas   05/03/2020         3239.47
-000002Felipe Almonte                          MasculinoVentas     04/06/2025         4926.26
-000003Zoé Espinoza                            Femenino Sistemas   10/08/2017         2668.27
-000004Jesús Villegas                          MasculinoVentas     28/04/2017         4810.01
-000005Mateo Barragán                          MasculinoFinanzas   30/12/2018         4110.91
-000006Yuridia Luevano                         Femenino Operaciones25/05/2022         1881.95
-000007Barbara Montero                         Femenino Finanzas   25/02/2018         3264.53
-000008Verónica Borrego                        Femenino Finanzas   06/11/2021         6301.91
-000009Eric Orellana                           MasculinoFinanzas   01/03/2021         6742.56
-000010Daniel Ávila                            MasculinoOperaciones20/08/2021         2354.75
-000011Rafaél Benavídez                        MasculinoOperaciones04/07/2021         3334.78
+000001Minerva Abreu                           Femenino Operaciones18/07/2017         4145.65
+000002Susana Montez                           Femenino Ventas     05/09/2019          914.49
+000003Hugo Duarte                             MasculinoOperaciones10/08/2023          830.83
+000004Noelia Leiva                            Femenino Operaciones07/05/2019         2954.78
+000005María Cristina Guillen                  Femenino Finanzas   29/03/2017         3648.86
+000006Amelia Jurado                           Femenino Sistemas   08/09/2018         2771.99
+000007María Elena Bañuelos                    Femenino Operaciones12/11/2022         5056.04
+000008Agustín Blanco                          MasculinoOperaciones25/05/2018         5928.02
+000009Jaime Mireles                           MasculinoVentas     14/07/2024         6959.56
+000010Darío Zedillo                           MasculinoSistemas   03/06/2019         6967.14
+000011Pamela Sauceda                          Femenino Finanzas   18/09/2018         4828.18
 ```
 
 ## Details

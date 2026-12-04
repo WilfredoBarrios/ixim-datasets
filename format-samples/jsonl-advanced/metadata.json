@@ -35,8 +35,8 @@
   "dirty_data_details": "broken syntax 1.0%; duplicates 2.0%; inconsistent type 2.0%; missing extra 2.0%",
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "data/ingestion-with-broken-lines.jsonl": "36c7cc08bcfc20da6381763e40b3ce18c71089964d35b6e84adbc3f4bef13a3e",
-    "ingestion-with-broken-lines.jsonl.iximx": "4367c4171306e86d827dce0f3ddbdf9f10599c85e257a7c66f47f7fe04e01d43",
+    "data/ingestion-with-broken-lines.jsonl": "8c0d52cedd7401091ab8bb8800073c7b66cec816152c796ef6091f917c7d541c",
+    "ingestion-with-broken-lines.jsonl.iximx": "ec95c11ddbad8ad89de9e761e1c5265cc297f3a1218b9b900d0f16411ea2b6ba",
     "preview/blueprint.png": "833d9606d0a492aa6a75f75b05008608efc867dc28acdd3e735b9bcc20dfc3a5"
   },
   "domain": "App events",

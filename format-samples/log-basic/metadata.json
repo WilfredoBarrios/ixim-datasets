@@ -35,7 +35,7 @@
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
     "data/lines-with-a-stable-format.log": "10071b58af37687c48e16fb62e8a014f9c0894ed0562b37b32fbdcc1ecd990e0",
-    "lines-with-a-stable-format.log.iximx": "c9f521abafb6bfce5261452f0c1aaae7f2b5f85868dd581d5950d9ecf11a76d4",
+    "lines-with-a-stable-format.log.iximx": "28483418de73e14fefa6af6dddef5ac352b6d799716049a71b66c65f45c40b15",
     "preview/blueprint.png": "1a96fbbb6869ff8c566625d22ee116a797f69d160a53a10b054c279dec6fdbe8"
   },
   "domain": "Web server",

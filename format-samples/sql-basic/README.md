@@ -12,16 +12,16 @@ Table **clientes**, first 10 rows:
 
 | cliente_id | nombre | sexo | correo | ciudad | fecha_alta |
 |---|---|---|---|---|---|
-| 1 | Sara Toledo | Femenino | sara.toledo@example.net | Puebla | 2025-05-29 |
-| 2 | Isabela Casillas | Femenino | isabela.casillas@example.com | Querétaro | 2024-04-04 |
-| 3 | Esperanza Trejo | Femenino | esperanza.trejo@example.net | Querétaro | 2025-03-04 |
-| 4 | Nayeli Verduzco | Femenino | nayeli.verduzco@example.com | Ciudad de México | 2021-12-11 |
-| 5 | Benjamín Olivares | Masculino | benjamin.olivares@example.com | Monterrey | 2022-09-30 |
-| 6 | Nelly Saldivar | Femenino | nelly.saldivar@correo.test | Monterrey | 2024-04-22 |
-| 7 | Julio Nevárez | Masculino | julio.nevarez@example.net | Monterrey | 2025-06-14 |
-| 8 | Indira Cepeda | Femenino | indira.cepeda@example.org | Ciudad de México | 2023-07-23 |
-| 9 | Olivia Domínguez | Femenino | olivia.dominguez@example.com | Ciudad de México | 2024-09-27 |
-| 10 | Armando Malave | Masculino | armando.malave@example.org | Querétaro | 2022-04-19 |
+| 1 | Carolina Cabán | Femenino | carolina.caban@ejemplo.test | Monterrey | 2022-04-26 |
+| 2 | Marcela Rangel | Femenino | marcela.rangel@example.org | Puebla | 2021-12-16 |
+| 3 | Ricardo Orta | Masculino | ricardo.orta@example.com | Querétaro | 2023-05-26 |
+| 4 | Marisela Rincón | Femenino | marisela.rincon@example.org | Ciudad de México | 2023-02-07 |
+| 5 | Guillermina Gracia | Femenino | guillermina.gracia@example.com | Mérida | 2022-12-14 |
+| 6 | Eloisa Valencia | Femenino | eloisa.valencia@correo.test | Mérida | 2025-05-11 |
+| 7 | Alberto Marrero | Masculino | alberto.marrero@example.com | Puebla | 2025-08-01 |
+| 8 | Nicolás Ordóñez | Masculino | nicolas.ordonez@example.net | Monterrey | 2022-06-10 |
+| 9 | Guillermo Mojica | Masculino | guillermo.mojica@ejemplo.test | Mérida | 2024-06-12 |
+| 10 | Gerardo Salcido | Masculino | gerardo.salcido@correo.test | Guadalajara | 2022-01-02 |
 
 ## Details
 

@@ -11,12 +11,12 @@ A platform team starts its local environments from a YAML file of services, and 
 First record:
 
 ```yaml
-servicio: notificaciones
-ambiente: desarrollo
-puerto: 8004
-activo: true
-version: 2.6.7
-responsable: Delia Olivas
+servicio: pagos
+ambiente: pruebas
+puerto: 8002
+activo: false
+version: 2.77.10
+responsable: Fabiola Vélez
 ```
 
 ## Details

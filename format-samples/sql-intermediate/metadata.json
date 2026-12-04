@@ -36,9 +36,9 @@
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "data/two-tables-with-a-foreign-key.sql": "8a312d7ad9b6877f8da1437e58b7a7c421500b081fa00909297b312fc6b15bd3",
+    "data/two-tables-with-a-foreign-key.sql": "4a1fd39e2063251da3542992289f2946f4ec52f16ffe40609d50f427dfcbb529",
     "preview/blueprint.png": "9539d891ce63954bebf771a112356ef0c21a173595bdda82ce68313aafedc2ae",
-    "two-tables-with-a-foreign-key.sql.iximx": "ea71d3fe55fc8101f9078c6febf5901cda37acb50ce40aff3366cfba0802ab16"
+    "two-tables-with-a-foreign-key.sql.iximx": "75e65cb9f5543a710356a539c2b9b1b1a94dafc6d6ad5d4257bb278f4093c8eb"
   },
   "domain": "Retail database",
   "preview": {

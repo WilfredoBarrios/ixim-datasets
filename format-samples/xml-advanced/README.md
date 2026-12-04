@@ -13,39 +13,25 @@ First record:
 ```xml
 <factura>
   <factura_id>1</factura_id>
-  <fecha_emision>2026-07-08</fecha_emision>
-  <cliente>Comercial «El Ñandú»</cliente>
+  <fecha_emision>2026-04-29</fecha_emision>
+  <cliente>Pérez &amp; Hijos S.A.</cliente>
   <tipo_documento>Factura</tipo_documento>
   <serie>F</serie>
   <moneda>USD</moneda>
-  <fecha_vencimiento>2026-08-31</fecha_vencimiento>
+  <fecha_vencimiento>2026-05-20</fecha_vencimiento>
   <estado>Pagada</estado>
-  <contacto>Alberto de León</contacto>
+  <contacto>Horacio Gálvez</contacto>
   <lineas>
     <linea>
-      <producto>Licencia de software</producto>
-      <cantidad>6</cantidad>
-      <precio_unitario>450.00</precio_unitario>
-      <subtotal_linea>2700.00</subtotal_linea>
-      <moneda_linea>USD</moneda_linea>
-    </linea>
-    <linea>
       <producto>Resma de papel</producto>
-      <cantidad>15</cantidad>
+      <cantidad>9</cantidad>
       <precio_unitario>6.50</precio_unitario>
-      <subtotal_linea>97.50</subtotal_linea>
-      <moneda_linea>USD</moneda_linea>
-    </linea>
-    <linea>
-      <producto>Licencia de software</producto>
-      <cantidad>7</cantidad>
-      <precio_unitario>450.00</precio_unitario>
-      <subtotal_linea>3150.00</subtotal_linea>
+      <subtotal_linea>58.50</subtotal_linea>
       <moneda_linea>USD</moneda_linea>
     </linea>
   </lineas>
-  <total>5947.50</total>
-  <promedio_linea>1982.50</promedio_linea>
+  <total>58.50</total>
+  <promedio_linea>58.50</promedio_linea>
 </factura>
 ```
 

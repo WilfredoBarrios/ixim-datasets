@@ -12,46 +12,46 @@ Table **inspectores**, first 10 rows:
 
 | inspector_id | nombre | sexo | zona | visitas_asignadas | fecha_ingreso |
 |---|---|---|---|---|---|
-| 1 | Eugenio Sepúlveda | Masculino | Norte | 24.0 | 2020-03-14 |
-| 2 | Emilia Juárez | Femenino | Norte | 12.0 | 2025-10-19 |
-| 3 | Abigail Gollum | Femenino | Sur | 10.0 | 2024-06-22 |
-| 4 | Fabiola Angulo | Femenino | Norte | 12.0 | 2021-05-10 |
-| 5 | Pascual Baca | Masculino | Centro | 17.0 | 2018-03-20 |
-| 6 | Claudio Zavala | Masculino | Centro | 9.0 | 2024-09-04 |
-| 7 | Rufino Salas | Masculino | Norte | 18.0 | 2025-05-26 |
-| 8 | Luisa Aguirre | Femenino | Norte | 19.0 | 2025-03-09 |
-| 9 | Fernando López | Masculino | Centro | 11.0 | 2022-08-27 |
-| 10 | Timoteo Ontiveros | Masculino | Norte | 14.0 | 2023-06-19 |
+| 1 | Roberto Sánchez | Masculino | Norte | 24.0 | 2018-03-25 |
+| 2 | Yuridia Guerra | Femenino | Norte | 12.0 | 2018-08-03 |
+| 3 | Guillermo Briones | Masculino | Sur | 10.0 | 2024-03-02 |
+| 4 | Violeta Samaniego | Femenino | Centro | 12.0 | 2019-07-14 |
+| 5 | Evelio Romero | Masculino | Sur | 17.0 | 2024-05-11 |
+| 6 | Carla Vigil | Femenino | Oeste | 9.0 | 2025-07-09 |
+| 7 | Virginia Benítez | Femenino | Norte | 18.0 | 2017-10-18 |
+| 8 | Rosa Casares | Femenino | Centro | 19.0 | 2022-03-03 |
+| 9 | Guillermina Benavides | Femenino | Norte | 11.0 | 2023-05-16 |
+| 10 | Armando Olvera | Masculino | Norte | 14.0 | 2016-12-16 |
 
 Table **sitios**, first 10 rows:
 
 | sitio_id | nombre_sitio | ciudad | region | riesgo |
 |---|---|---|---|---|
-| 1 | Ceballos-Ojeda A.C. | Ciudad de México | Ciudad de México | Bajo |
-| 2 | Despacho Salgado y Jaime | Querétaro | Querétaro | Alto |
-| 3 | Perea-Mendoza | Guadalajara | Jalisco | Bajo |
-| 4 | Grupo Carmona-Jáquez | Querétaro | Querétaro | Bajo |
-| 5 | Corporacin Villarreal-Centeno | Guadalajara | Jalisco | Bajo |
-| 6 | Gallardo y Cabrera e Hijos | Guadalajara | Jalisco | Medio |
-| 7 | Figueroa y Asociados | Monterrey | Nuevo León | Medio |
-| 8 | Casares y Asociados | Ciudad de México | Ciudad de México | Medio |
+| 1 | Ceballos-Ojeda A.C. | Monterrey | Nuevo León | Alto |
+| 2 | Despacho Salgado y Jaime | Mérida | Yucatán | Alto |
+| 3 | Perea-Mendoza | Mérida | Yucatán | Bajo |
+| 4 | Grupo Carmona-Jáquez | Mérida | Yucatán | Medio |
+| 5 | Corporacin Villarreal-Centeno | Mérida | Yucatán | Bajo |
+| 6 | Gallardo y Cabrera e Hijos | Mérida | Yucatán | Medio |
+| 7 | Figueroa y Asociados | Mérida | Yucatán | Medio |
+| 8 | Casares y Asociados | Guadalajara | Jalisco | Medio |
 | 9 | Hidalgo e Hijos | Monterrey | Nuevo León | Bajo |
-| 10 | Covarrubias-Salcedo | Monterrey | Nuevo León | Medio |
+| 10 | Covarrubias-Salcedo | Querétaro | Querétaro | Bajo |
 
 Table **visitas**, first 10 rows:
 
 | visita_id | inspector_id | sitio_id | fecha_visita | hora_inicio | hora_cierre | estado | resultado | riesgo_visita |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 25 | 20 | 2026-12-02 | 09:30:00 |  | Pendiente |  | Medio |
-| 2 | 26 | 26 | 2026-07-19 | 08:15:00 | 15:45:00 | Completada | Aprobada | Medio |
-| 3 | 15 | 15 | 2026-12-10 | 11:00:00 |  | Pendiente |  | Alto |
-| 4 | 36 | 11 | 2025-12-02 | 08:15:00 | 13:45:00 | Completada | Aprobada | Medio |
-| 5 | 25 | 79 | 2026-02-24 | 09:30:00 | 15:15:00 | Completada | Aprobada | Bajo |
-| 6 | 33 | 32 | 2026-08-16 | 08:00:00 | 14:45:00 | Completada | Aprobada | Medio |
-| 7 | 39 | 6 | 2026-06-17 | 11:00:00 | 14:00:00 | Completada | Con observaciones | Medio |
-| 8 | 29 | 70 | 2026-06-18 | 08:30:00 | 14:15:00 | Completada | Aprobada | Medio |
-| 9 | 11 | 29 | 2025-12-24 | 08:15:00 | 12:00:00 | Completada | Rechazada | Bajo |
-| 10 | 4 | 55 | 2026-07-09 | 11:15:00 | 17:00:00 | Completada | Rechazada | Medio |
+| 1 | 25 | 20 | 2026-11-09 | 08:30:00 | 13:45:00 | Completada | Con observaciones | Bajo |
+| 2 | 26 | 26 | 2026-06-10 | 10:00:00 | 17:30:00 | Completada | Aprobada | Alto |
+| 3 | 15 | 15 | 2026-11-11 | 08:45:00 | 12:15:00 | Completada | Aprobada | Bajo |
+| 4 | 36 | 11 | 2026-08-02 | 08:45:00 | 15:30:00 | Completada | Rechazada | Bajo |
+| 5 | 25 | 79 | 2026-11-19 | 11:15:00 |  | Cancelada |  | Medio |
+| 6 | 33 | 32 | 2026-12-17 | 08:00:00 |  | Pendiente |  | Bajo |
+| 7 | 39 | 6 | 2025-12-22 | 08:15:00 | 13:30:00 | Completada | Aprobada | Medio |
+| 8 | 29 | 70 | 2026-04-27 | 09:00:00 | 15:30:00 | Completada | Con observaciones | Bajo |
+| 9 | 11 | 29 | 2025-12-01 | 08:00:00 | 15:30:00 | Completada | Aprobada | Bajo |
+| 10 | 4 | 55 | 2026-12-07 | 08:30:00 |  | Pendiente |  | Medio |
 
 ## Details
 

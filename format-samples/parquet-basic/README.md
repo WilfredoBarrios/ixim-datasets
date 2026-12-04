@@ -12,16 +12,16 @@ First 10 rows:
 
 | venta_id | fecha_venta | tienda | producto | unidades | precio_unitario |
 |---|---|---|---|---|---|
-| 1 | 2026-03-17 | Tienda Guadalajara | Lámpara de escritorio | 3 | 19.74 |
-| 2 | 2026-07-27 | Tienda Monterrey | Cafetera | 1 | 117.72 |
-| 3 | 2026-09-24 | Tienda Ciudad de México | Botella térmica | 2 | 13.09 |
-| 4 | 2026-04-23 | Tienda Ciudad de México | Audífonos | 3 | 23.07 |
-| 5 | 2026-04-14 | Tienda Guadalajara | Audífonos | 2 | 15.78 |
-| 6 | 2026-08-09 | Tienda Ciudad de México | Audífonos | 3 | 76.39 |
-| 7 | 2026-04-03 | Tienda Monterrey | Botella térmica | 2 | 15.82 |
-| 8 | 2026-06-20 | Tienda Ciudad de México | Audífonos | 1 | 82.23 |
-| 9 | 2026-02-25 | Tienda en línea | Mochila | 1 | 82.54 |
-| 10 | 2026-04-27 | Tienda Ciudad de México | Audífonos | 1 | 91.25 |
+| 1 | 2026-05-27 | Tienda Ciudad de México | Audífonos | 2 | 45.09 |
+| 2 | 2026-08-01 | Tienda Ciudad de México | Botella térmica | 5 | 28.48 |
+| 3 | 2026-07-09 | Tienda Ciudad de México | Lámpara de escritorio | 1 | 12.91 |
+| 4 | 2026-09-22 | Tienda Monterrey | Botella térmica | 2 | 15.42 |
+| 5 | 2026-07-23 | Tienda Guadalajara | Cafetera | 1 | 153.28 |
+| 6 | 2026-05-05 | Tienda Guadalajara | Botella térmica | 5 | 29.65 |
+| 7 | 2026-02-20 | Tienda Ciudad de México | Mochila | 2 | 79.29 |
+| 8 | 2026-05-31 | Tienda en línea | Lámpara de escritorio | 4 | 36.60 |
+| 9 | 2026-09-12 | Tienda Guadalajara | Cafetera | 1 | 85.68 |
+| 10 | 2026-01-21 | Tienda Ciudad de México | Botella térmica | 4 | 33.25 |
 
 ## Details
 

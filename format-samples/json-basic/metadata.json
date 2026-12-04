@@ -34,8 +34,8 @@
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "customer-fixture-with-stable-types.json.iximx": "32310701f575cc93ea33833cb81cfcfb5d0c8bacd9a6011b7fee74066ecf795e",
-    "data/customer-fixture-with-stable-types.json": "199abceb338edc7acd9ccfc0f6b232f267944669713ad1a428e8765f5e2e8616",
+    "customer-fixture-with-stable-types.json.iximx": "9c12818d7c99d62ed79c6f484e94dd669ee4e4f54364328657824f8039138eec",
+    "data/customer-fixture-with-stable-types.json": "6bdd432538516ff337622c6de046adb56d9fcd741b9a244b45fc40e555362e55",
     "preview/blueprint.png": "4614a2b27eeddd6518210cde97058f35388118133b64da33e194227c79e2997f"
   },
   "domain": "E-commerce orders",

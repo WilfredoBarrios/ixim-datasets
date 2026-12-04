@@ -13,31 +13,46 @@ First record:
 ```xml
 <factura>
   <factura_id>1</factura_id>
-  <fecha_emision>2025-11-26</fecha_emision>
-  <cliente>Comercial «El Ñandú»</cliente>
+  <fecha_emision>2026-01-14</fecha_emision>
+  <cliente>Café &amp; Té del Lago</cliente>
   <tipo_documento>Factura</tipo_documento>
   <serie>F</serie>
-  <moneda>USD</moneda>
-  <subtotal>5960.00</subtotal>
-  <impuesto_pct>0</impuesto_pct>
-  <impuesto>0.00</impuesto>
-  <total>5960.00</total>
-  <estado>Pagada</estado>
-  <fecha_vencimiento>2026-01-14</fecha_vencimiento>
+  <moneda>GTQ</moneda>
+  <subtotal>2456.00</subtotal>
+  <impuesto_pct>12</impuesto_pct>
+  <impuesto>294.72</impuesto>
+  <total>2750.72</total>
+  <estado>Anulada</estado>
+  <motivo_anulacion>Error en los datos del cliente</motivo_anulacion>
+  <fecha_vencimiento>2026-03-03</fecha_vencimiento>
   <lineas>
     <linea>
-      <producto>Licencia de software</producto>
-      <cantidad>13</cantidad>
-      <precio_unitario>450.00</precio_unitario>
-      <subtotal_linea>5850.00</subtotal_linea>
-      <moneda_linea>USD</moneda_linea>
+      <producto>Resma de papel</producto>
+      <cantidad>6</cantidad>
+      <precio_unitario>6.50</precio_unitario>
+      <subtotal_linea>39.00</subtotal_linea>
+      <moneda_linea>GTQ</moneda_linea>
+    </linea>
+    <linea>
+      <producto>Resma de papel</producto>
+      <cantidad>8</cantidad>
+      <precio_unitario>6.50</precio_unitario>
+      <subtotal_linea>52.00</subtotal_linea>
+      <moneda_linea>GTQ</moneda_linea>
     </linea>
     <linea>
       <producto>Soporte técnico (hora)</producto>
-      <cantidad>2</cantidad>
+      <cantidad>15</cantidad>
       <precio_unitario>55.00</precio_unitario>
-      <subtotal_linea>110.00</subtotal_linea>
-      <moneda_linea>USD</moneda_linea>
+      <subtotal_linea>825.00</subtotal_linea>
+      <moneda_linea>GTQ</moneda_linea>
+    </linea>
+    <linea>
+      <producto>Soporte técnico (hora)</producto>
+      <cantidad>28</cantidad>
+      <precio_unitario>55.00</precio_unitario>
+      <subtotal_linea>1540.00</subtotal_linea>
+      <moneda_linea>GTQ</moneda_linea>
     </linea>
   </lineas>
 </factura>

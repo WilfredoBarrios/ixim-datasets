@@ -12,28 +12,29 @@ First record:
 
 ```json
 {
-  "evento_id": "f789043f-7a00-4220-b7cb-02d4ebd1ea43",
-  "usuario_id": 1541,
-  "tipo_evento": "buscar",
-  "plataforma": "Android",
-  "version_app": "android-5.2.3",
-  "fecha_hora": "2026-11-22T15:05:18",
-  "dispositivo": "Galaxy",
-  "sesion_id": "cc6e108e-5a1e-4108-a847-32143ae5b821",
-  "producto": null,
+  "evento_id": "5fa1611a-3ba4-45ac-ad10-c3f1b9432480",
+  "usuario_id": 3578,
+  "tipo_evento": "agregar_carrito",
+  "plataforma": "Web",
+  "version_app": "web-2026.11",
+  "fecha_hora": "2026-11-03T15:21:43",
+  "dispositivo": "Chrome",
+  "sesion_id": "456791d3-c7b3-48fb-9b79-995664c680fe",
+  "producto": "Funda para celular",
   "monto": null,
-  "busqueda": "cargador rápido",
-  "canal_adquisicion": "orgánico",
+  "busqueda": null,
+  "canal_adquisicion": "anuncio",
   "contexto": {
-    "ciudad": "Monterrey",
-    "region": "Nuevo León"
+    "ciudad": "Querétaro",
+    "region": "Querétaro"
   },
   "etiquetas": [
-    "recurrente",
-    "promocion"
+    "nuevo_usuario",
+    "nuevo_usuario",
+    "recurrente"
   ],
-  "experimento": "variante_a",
-  "latencia_ms": 189,
+  "experimento": "control",
+  "latencia_ms": 361,
   "exito": true
 }
 ```

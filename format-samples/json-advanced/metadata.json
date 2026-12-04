@@ -35,8 +35,8 @@
   "dirty_data_details": "broken syntax 1.0%; duplicates 2.0%; inconsistent type 2.0%; missing extra 2.0%",
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "customer-with-orders-and-lines.json.iximx": "cfeb6f801d7a08d8a2feb577447ec22a9c286e5a0f10347c70369a2fbddcd211",
-    "data/customer-with-orders-and-lines.json": "edd414992eed359d81952f59d54c637117fd32ed4d36e0947fd7312323c62514",
+    "customer-with-orders-and-lines.json.iximx": "08404bc5fbf0571a87bba0f06edae02a0371b0252426bd22a0e94e4090144502",
+    "data/customer-with-orders-and-lines.json": "3329a5020f677bf1c1426fa34eb2adda33c3c719a7761f4a02deab26277734d9",
     "preview/blueprint.png": "cd0e8ac53bd02561ee539b3087c49b3ef0dc81e1030b11237df6d81532afe49d"
   },
   "domain": "E-commerce orders",

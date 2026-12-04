@@ -12,16 +12,16 @@ First 10 rows:
 
 | muestra_id | fecha_toma | paciente | edad | analito | tipo_muestra | valor | unidad | estado | motivo_repeticion | fecha_resultado | laboratorio | codigo_barras | sede | responsable | observaciones | ref_max | fuera_de_rango |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M-000001 | 2026-07-02 | Frida Fierro | 6 | Colesterol | Suero | 150.91 | mg/dL | Validado |  | 2026-07-05 | Central | LAB52576617 | Ciudad de México | Jonás Tejeda | Toma a domicilio | 200.00 | false |
-| M-000002 | 2026-01-30 | Germán Luna | 37 | Glucosa | Plasma | 125.53 | mg/dL | Validado |  | 2026-01-30 | Central | LAB80503483 | Puebla | Yolanda Madera | Toma en consulta externa | 99.00 | true |
-| M-000003 | 2026-04-28 | Esperanza Carrillo | 81 | Glucosa | Plasma | 95.13 | mg/dL | Validado |  | 2026-04-29 | Norte | LAB20820687 | Puebla | Renato Saiz | Paciente en ayunas | 99.00 | false |
-| M-000004 | 2026-10-29 | Zeferino Valdivia | 19 | Hemoglobina | Sangre total | 13.25 | g/dL | Validado |  | 2026-10-30 | Sur | LAB58657054 | Querétaro | Serafín Sierra | Toma a domicilio | 17.50 | false |
-| M-000005 | 2026-02-04 | Frida Alcántar | 57 | Colesterol | Suero | 172.89 | mg/dL | Validado |  | 2026-02-06 | Central | LAB03201133 | Querétaro | Rufino Sánchez | Paciente en ayunas | 200.00 | false |
-| M-000006 | 2026-05-11 | María Razo | 11 | Glucosa | Plasma | 74.67 | mg/dL | Repetido | Muestra hemolizada | 2026-05-11 | Central | LAB30042214 | Monterrey | Luisa Cantú | Toma a domicilio | 99.00 | false |
-| M-000007 | 2026-03-08 | Zacarías Puente | 79 | Hemoglobina | Sangre total | 11.42 | g/dL | Validado |  | 2026-03-10 | Norte | LAB66711900 | Mérida | Irma Fajardo | Control de seguimiento | 17.50 | false |
-| M-000008 | 2026-02-19 | Estefanía Ramírez | 14 | Glucosa | Plasma | 113.47 | mg/dL | Validado |  | 2026-02-20 | Central | LAB83677836 | Puebla | Darío Ríos |  | 99.00 | true |
-| M-000009 | 2026-01-28 | Ariadna Guzmán | 90 | Colesterol | Suero | 197.34 | mg/dL | Validado |  | 2026-01-29 | Sur | LAB41683453 | Ciudad de México | Citlali Olmos |  | 200.00 | false |
-| M-000010 | 2026-02-21 | Fernando Rendón | 94 | Glucosa | Plasma | 79.35 | mg/dL | Repetido | Volumen insuficiente | 2026-02-21 | Central | LAB32881037 | Puebla | Samuel Rivero | Control de seguimiento | 99.00 | false |
+| M-000001 | 2026-01-08 | Hugo Dávila | 37 | Hemoglobina | Sangre total | 15.00 | g/dL | Validado |  | 2026-01-08 | Norte | LAB13579802 | Mérida | Cristina Guajardo | Muestra urgente | 17.50 | false |
+| M-000002 | 2026-02-08 | Luis Miguel Sosa | 47 | Glucosa | Plasma | 79.49 | mg/dL | Repetido | Muestra hemolizada | 2026-02-09 | Central | LAB68593488 | Querétaro | Ana Luisa Mejía |  | 99.00 | false |
+| M-000003 | 2026-08-08 | Pilar Urías | 41 | Colesterol | Suero | 160.48 | mg/dL | Validado |  | 2026-08-10 | Central | LAB65911321 | Guadalajara | Camila Ríos | Muestra urgente | 200.00 | false |
+| M-000004 | 2026-10-09 | Daniela Solorio | 26 | Glucosa | Plasma | 108.35 | mg/dL | Validado |  | 2026-10-10 | Central | LAB18990924 | Ciudad de México | Francisco Javier Alfaro | Toma a domicilio | 99.00 | true |
+| M-000005 | 2026-04-17 | Abel Longoria | 17 | Hemoglobina | Sangre total | 15.61 | g/dL | Validado |  | 2026-04-19 | Central | LAB56787492 | Mérida | Manuel Ordóñez | Muestra urgente | 17.50 | false |
+| M-000006 | 2026-04-25 | Araceli Terrazas | 3 | Glucosa | Plasma | 77.07 | mg/dL | Validado |  | 2026-04-25 | Norte | LAB37981782 | Guadalajara | Jacobo Molina |  | 99.00 | false |
+| M-000007 | 2026-10-22 | Delia Barrios | 22 | Glucosa | Plasma | 117.44 | mg/dL | Validado |  | 2026-10-25 | Central | LAB89114857 | Querétaro | Patricia Herrera | Control de seguimiento | 99.00 | true |
+| M-000008 | 2026-05-08 | José Abreu | 64 | Hemoglobina | Sangre total | 11.12 | g/dL | Validado |  | 2026-05-08 | Central | LAB17637537 | Mérida | Miriam Medrano |  | 17.50 | false |
+| M-000009 | 2026-06-17 | Gerardo Mares | 62 | Hemoglobina | Sangre total | 13.26 | g/dL | Validado |  | 2026-06-17 | Central | LAB02630934 | Ciudad de México | Natalia Gallegos | Paciente en ayunas | 17.50 | false |
+| M-000010 | 2026-08-16 | Ana Luisa Luevano | 40 | Colesterol | Suero | 217.54 | mg/dL | Validado |  | 2026-08-16 | Central | LAB47029011 | Mérida | Oswaldo Luevano | Toma a domicilio | 200.00 | true |
 
 ## Details
 

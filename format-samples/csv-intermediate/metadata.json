@@ -34,8 +34,8 @@
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "data/orders-that-add-up.csv": "a010796a10f7ab505c2f69b3d66188640ad4e98d7703ddba4d09302af8f4b265",
-    "orders-that-add-up.csv.iximx": "a0438ea18c903a3856de9dc4334817e0c2bba42b490cb38ce836b35becc897b8",
+    "data/orders-that-add-up.csv": "20a7d944c554a1da68a9cb4024610927eeaeba22954f1d313511c0ae37ab3ee7",
+    "orders-that-add-up.csv.iximx": "f68dc62f98cb8d08f1f4f688ec5b4b169d571d5710368b8a98101cfb63f5dee5",
     "preview/blueprint.png": "f060183c7ef09b217c5adde7ae0288d0a4be75e4a15f32187358da4f1b066775"
   },
   "domain": "E-commerce orders",

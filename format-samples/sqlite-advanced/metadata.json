@@ -38,8 +38,8 @@
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "data/multi-table-database-with-integrity.sqlite": "f1b52cebebdf82f1b179655ca97d437cb17ba13d453ab2994b586d32105e908b",
-    "multi-table-database-with-integrity.sqlite.iximx": "403973b7d76b9f5f9862055c45d27436dea1c85f60c82819393974909dd4a5b1",
+    "data/multi-table-database-with-integrity.sqlite": "e20e2ea97186255893f9614c48710ee195f9ad19079fadc096a0336e89f42fff",
+    "multi-table-database-with-integrity.sqlite.iximx": "647713cb33a48edf942eb8ee65d7f50e135238482f5638b0f0a737a064140705",
     "preview/blueprint.png": "af42b7d55d30bf0f5ce4312d8b7163ddbe0daa238042d63bbf9d9193bc4a5d3a"
   },
   "domain": "Field inspections",

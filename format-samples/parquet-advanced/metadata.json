@@ -34,8 +34,8 @@
   "dirty_data_details": "noise on edad_cliente (nulls, out_of_range 4.0%); noise on puntuacion (nulls 3.0%)",
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "a-noisy-batch-to-train-and-clean.parquet.iximx": "285eccf30aad1e5ce188502a583433f9da70370cd247cd010dbfebba021fbbe4",
-    "data/a-noisy-batch-to-train-and-clean.parquet": "4f9f21d1f3e6486ad06d64bcd6457e3a2b8ffc0233b4e1df218bc6694963cf76",
+    "a-noisy-batch-to-train-and-clean.parquet.iximx": "2f954eb1f0cb76b4b22a9f57a7aaa9c9e216a90af384d71f89920494b4fecc72",
+    "data/a-noisy-batch-to-train-and-clean.parquet": "68f0ec58195d546a4b4c9156c4995419d12933a5156a6e2350e968171ea9c01f",
     "preview/blueprint.png": "e3025b21bfa9b1fa35416aaf14688819a8b3b4a8be04412c6f1d779421359396"
   },
   "domain": "Sales analytics",

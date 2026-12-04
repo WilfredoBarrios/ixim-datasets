@@ -33,10 +33,10 @@
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "clean-readable-table.pdf.iximx": "58e2cdf26942b8cf834b9260d3231f6681b8e206f2331b024c0e5cf316140107",
-    "data/clean-readable-table.pdf": "8ffab0a5727ce5e8cd84029ea892c8e3fc00552e3edc6139d4e5e371c44bba0c",
+    "clean-readable-table.pdf.iximx": "5c12e4b443f80d93f3eae402a9dc48cef5fd4939d4930a0c6aa519623018c03a",
+    "data/clean-readable-table.pdf": "456a3b252e8a0d6601fc18f1d7e77a9050139095bfaf95bdec5839c37b4d2dad",
     "preview/blueprint.png": "2987ab4376aacc9abadcbb62757efb596c0739928db118b1d022cb6e7f14d368",
-    "preview/data-page1.png": "f3f9e4219e8972b1586affde09754c7b98b071120d444e13924b79f21b3671a5"
+    "preview/data-page1.png": "0861f68bf5dff8b17c325f9eb9ec5c64788fc4e04373a8fc72b52fa4213393be"
   },
   "domain": "Financial reports",
   "preview": {

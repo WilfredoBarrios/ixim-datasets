@@ -12,16 +12,16 @@ First 10 rows:
 
 | venta_id | fecha_venta | tienda | producto | unidades | precio_unitario | promocion | descuento_pct | total | canal | vendedor | hora_venta | ciudad | region | cliente_id | edad_cliente | puntuacion | devuelto | motivo_devolucion |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-11-05 | Tienda Ciudad de México | Cafetera | 2 | 115.99 | Ninguna | 0 | 231.98 | Tienda física | Beatriz Gil | 12:42:12 | Querétaro | Querétaro | 1ccb071a-5510-4496-b579-458bb5e04591 | 44 | 2.2 | False |  |
-| 2 | 2026-11-24 | Tienda Guadalajara | Audífonos | 3 | 72.72 | Temporada | 20 | 174.528 | Tienda física | Renato Vaca | 13:25:05 | Ciudad de México | Ciudad de México | 74d97d0b-53cd-4975-9446-48cbd4d4309b | 69 | 1.8 | True | Producto defectuoso |
-| 3 | 2026-04-19 | Tienda Ciudad de México | Lámpara de escritorio | 4 | 15.61 | Ninguna | 0 | 62.44 | Tienda física | Leonel Saucedo | 14:17:19 | Mérida | Yucatán | 23637f0a-ef76-4f88-bf52-6dab531f6b09 | 48 | 1.9 | False |  |
-| 4 | 2026-11-03 | Tienda Ciudad de México | Cafetera | 2 | 177.99 | Temporada | 11 | 316.8222 | Tienda física | Samuel Ulloa | 14:05:16 | Ciudad de México | Ciudad de México | b83c9224-94ae-45ee-9ad5-c21fd3a4a413 | 21 | 4.9 | True | Producto defectuoso |
-| 5 | 2026-06-10 | Tienda en línea | Mochila | 2 | 48.81 | Temporada | 7 | 90.7866 | En línea |  | 10:40:53 | Puebla | Puebla | f9b7169d-031c-4aca-92ce-3edc14d3b58b | 57 | 2.4 | True | Llegó tarde |
-| 6 | 2026-03-22 | Tienda Monterrey | Mochila | 2 | 24.56 | Ninguna | 0 | 49.12 | Tienda física | Esperanza Téllez | 19:56:49 | Mérida | Yucatán | 9f749a6b-6126-4a13-8c1c-5c2b9a12c49f | 31 | 5.0 | False |  |
-| 7 | 2026-04-20 | Tienda Ciudad de México | Botella térmica | 5 | 30.50 | Ninguna | 0 | 152.5 | Tienda física | Carlos Meza | 13:40:01 | Ciudad de México | Ciudad de México | 08cc3704-a3c7-4721-9bee-b44bc43eb51b | 46 | 3.8 | True | Producto defectuoso |
-| 8 | 2025-12-19 | Tienda Guadalajara | Lámpara de escritorio | 4 | 18.66 | Ninguna | 0 | 74.64 | Tienda física | Jacinto del Valle | 11:42:47 | Querétaro | Querétaro | f60803ad-504e-45d9-b691-acd31ed5714a | 48 | 1.9 | False |  |
-| 9 | 2025-12-22 | Tienda Guadalajara | Botella térmica | 3 | 31.27 | Ninguna | 0 | 93.81 | Tienda física | Camilo Perea | 13:49:43 | Guadalajara | Jalisco | dd189544-77d9-4e59-9c26-3114e1014718 | 49 | 2.7 | True | Producto defectuoso |
-| 10 | 2026-06-15 | Tienda en línea | Lámpara de escritorio | 2 | 32.77 | Ninguna | 0 | 65.54 | En línea |  | 17:47:39 | Puebla | Puebla | d296fb31-2133-45fc-940e-bb192863cae9 | 19 | 2.3 | False |  |
+| 1 | 2026-06-18 | Tienda en línea | Mochila | 1 | 70.16 | Ninguna | 0 | 70.16 | En línea |  | 15:53:41 | Ciudad de México | Ciudad de México | 01c089e3-32c1-4749-a0df-83511d3ce7c7 | 23 | 3.9 | True | Producto defectuoso |
+| 2 | 2026-07-29 | Tienda Guadalajara | Lámpara de escritorio | 1 | 53.75 | Ninguna | 0 | 53.75 | Tienda física | Judith Zúñiga | 15:26:34 | Mérida | Yucatán | 5057affc-72bd-4cda-beee-c328068a2d25 | 19 | 3.7 | True | Producto defectuoso |
+| 3 | 2026-09-23 | Tienda Guadalajara | Lámpara de escritorio | 1 | 39.81 | Ninguna | 0 | 39.81 | Tienda física | Paulina Monroy | 12:47:55 | Monterrey | Nuevo León | f4f35946-fe4a-4490-b448-aca287d021bc | 33 | 2.9 | True | Producto defectuoso |
+| 4 | 2026-02-15 | Tienda Ciudad de México | Botella térmica | 4 | 31.37 | Ninguna | 0 | 125.48 | Tienda física | Beatriz Prado | 20:55:34 | Guadalajara | Jalisco | f753bfb4-2c57-4d52-b6c7-bda3886412b8 | 71 | 2.4 | True | Producto defectuoso |
+| 5 | 2026-06-16 | Tienda Guadalajara | Lámpara de escritorio | 3 | 44.40 | Ninguna | 0 | 133.2 | Tienda física | Cynthia Navarrete | 14:31:46 | Puebla | Puebla | a38e06ed-f2a4-41f0-bc25-d3a7a6c837d0 | 46 | 5.0 | True | Producto defectuoso |
+| 6 | 2026-03-02 | Tienda Guadalajara | Mochila | 2 | 33.71 | Ninguna | 0 | 67.42 | Tienda física | Sonia León | 16:14:17 | Monterrey | Nuevo León | 846c46ea-2ecb-416d-802c-4048cd77c301 | 40 | 1.8 | False |  |
+| 7 | 2026-03-08 | Tienda Guadalajara | Audífonos | 2 | 63.68 | Ninguna | 0 | 127.36 | Tienda física | Ana Luisa Durán | 15:00:30 | Monterrey | Nuevo León | ea77c3e0-2827-43b7-b575-dbc11fef4e50 | 62 | 1.7 | True | Llegó tarde |
+| 8 | 2026-07-14 | Tienda en línea | Lámpara de escritorio | 2 | 53.22 | Ninguna | 0 | 106.44 | En línea |  | 16:58:00 | Puebla | Puebla | 3b9ba3dd-15d9-4e8a-8219-c21622db0e86 | 69 | 4.8 | True | Producto defectuoso |
+| 9 | 2026-10-05 | Tienda Guadalajara | Mochila | 1 | 83.86 | Temporada | 9 | 76.3126 | Tienda física | Olivia Montoya | 13:28:12 | Guadalajara | Jalisco | 92ab5406-c9ae-4f97-ab22-edc2af7ce657 | 58 | 1.7 | False |  |
+| 10 | 2026-08-10 | Tienda en línea | Mochila | 1 | 38.34 | Temporada | 19 | 31.0554 | En línea |  | 12:49:02 | Monterrey | Nuevo León | a0ae9a86-dd51-4e02-a29b-ea9f7f19b9f4 | 33 | 3.4 | True | Llegó tarde |
 
 ## Details
 

@@ -35,8 +35,8 @@
   "dirty_data_details": "broken markup 1.0%; duplicates 2.0%; extra element 1.0%; missing element 2.0%",
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "b2b-messages-against-a-schema.xml.iximx": "a4a47bc8885ea86c4eaa04d2945d8767615c5eba3ea6dff4766ed5454017c671",
-    "data/b2b-messages-against-a-schema.xml": "155988c2ad31c0f8becc16185f9e1a2f3a4b5b2f07f7d382b27294dd7ac4b7a2",
+    "b2b-messages-against-a-schema.xml.iximx": "43286521f577f84d79358ebea9784e205d6cf0a2936dcef2d716635aeee63069",
+    "data/b2b-messages-against-a-schema.xml": "33b1d51389570f56462697159e4c69566eba0d56e545c7f59f91c5a7e156859f",
     "preview/blueprint.png": "2d24f69592909a15eb26a8973bcbe2de07c5086f8aa0f45f8db38055b2df6ff3"
   },
   "domain": "Invoicing",
