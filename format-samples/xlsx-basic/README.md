@@ -12,16 +12,16 @@ Sheet **Cotizaciones**, first 10 rows:
 
 | cotizacion_id | fecha_cotizacion | cliente | producto | cantidad | precio_unitario | subtotal |
 |---|---|---|---|---|---|---|
-| 5001 | 2026-08-12 00:00:00 | Maya-Sandoval | Licencia de usuario | 55 | 79.67 | 4381.85 |
-| 5002 | 2026-06-05 00:00:00 | Garica-Zaragoza | Soporte anual | 1 | 1848.15 | 1848.15 |
-| 5003 | 2026-08-18 00:00:00 | Vega, Trujillo y Salas | Módulo de inventario | 1 | 1868.15 | 1868.15 |
-| 5004 | 2025-12-04 00:00:00 | Grijalva y Acevedo S. R.L. de C.V. | Licencia de usuario | 53 | 82.41 | 4367.73 |
-| 5005 | 2026-08-16 00:00:00 | Carranza-Loera | Licencia de usuario | 89 | 84.06 | 7481.34 |
-| 5006 | 2026-11-14 00:00:00 | Rascón-Alba | Licencia de usuario | 67 | 78.17 | 5237.39 |
-| 5007 | 2026-10-22 00:00:00 | Martínez y Gaitán S.C. | Horas de consultoría | 15 | 72.47 | 1087.05 |
-| 5008 | 2026-10-09 00:00:00 | Corporacin Munguía, Ocampo y Serna | Capacitación por persona | 6 | 292.38 | 1754.28 |
-| 5009 | 2026-11-12 00:00:00 | Molina-Burgos | Licencia de usuario | 77 | 49.2 | 3788.4 |
-| 5010 | 2026-10-17 00:00:00 | Corporacin Reyna, Cisneros y Vélez | Módulo de inventario | 1 | 2039.18 | 2039.18 |
+| 5001 | 2026-10-15 00:00:00 | Grupo Villagómez-Miranda | Horas de consultoría | 53 | 134.88 | 7148.64 |
+| 5002 | 2026-07-28 00:00:00 | Laureano-Zayas S.A. | Horas de consultoría | 42 | 108.29 | 4548.18 |
+| 5003 | 2025-12-03 00:00:00 | Bravo e Hijos | Horas de consultoría | 65 | 140.01 | 9100.65 |
+| 5004 | 2026-09-22 00:00:00 | Terán-Gaytán A.C. | Horas de consultoría | 39 | 70.86 | 2763.54 |
+| 5005 | 2026-05-17 00:00:00 | Benítez-Santillán | Licencia de usuario | 15 | 80.94 | 1214.1 |
+| 5006 | 2026-02-08 00:00:00 | Badillo-Montero | Módulo de inventario | 1 | 2412.25 | 2412.25 |
+| 5007 | 2025-12-29 00:00:00 | Despacho Lara y Morales | Módulo de inventario | 1 | 2173.37 | 2173.37 |
+| 5008 | 2025-12-16 00:00:00 | Rodríquez S. R.L. de C.V. | Capacitación por persona | 3 | 149.83 | 449.49 |
+| 5009 | 2026-09-14 00:00:00 | de la Fuente-Sanabria | Licencia de usuario | 31 | 89.07 | 2761.17 |
+| 5010 | 2026-10-23 00:00:00 | Mesa y Asociados | Capacitación por persona | 15 | 137.67 | 2065.05 |
 
 ## Details
 

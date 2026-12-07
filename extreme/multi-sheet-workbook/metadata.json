@@ -58,7 +58,7 @@
   "fictional": true,
   "dirty_data": false,
   "sha256": {
-    "data/multi-sheet-workbook.xlsx": "3d8a5fe74aa104f4ba471c1cb46fc60b726ac3db46c8a5f154b9850c7850288d",
+    "data/multi-sheet-workbook.xlsx": "4de2a5c5e945be268b0eec33f29dd403b611470fd13abbf70f42cf1f5c73d83c",
     "multi-sheet-workbook.xlsx.iximx": "2c34da5d42cbaa2081f57d662b6e64ed7a62f8ff645019d35ac1b29ac48bac5b",
     "preview/blueprint.png": "726338adead30e1a73a05a74e5c52a1dc7f3040b666bced5874daa750a4b0dcc"
   },

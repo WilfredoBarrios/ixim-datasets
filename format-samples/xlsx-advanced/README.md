@@ -12,31 +12,31 @@ Sheet **Clientes**, first 10 rows:
 
 | cliente_id | empresa | segmento | ciudad | fecha_alta | activo |
 |---|---|---|---|---|---|
-| 1 | Maya-Sandoval | Pyme | Guadalajara | 2025-09-19 00:00:00 | False |
-| 2 | Garica-Zaragoza | Corporativo | Guadalajara | 2025-06-21 00:00:00 | True |
-| 3 | Vega, Trujillo y Salas | Corporativo | Querétaro | 2024-06-18 00:00:00 | True |
-| 4 | Grijalva y Acevedo S. R.L. de C.V. | Corporativo | Querétaro | 2022-04-06 00:00:00 | True |
-| 5 | Carranza-Loera | Gobierno | Mérida | 2023-03-08 00:00:00 | True |
-| 6 | Rascón-Alba | Corporativo | Monterrey | 2023-02-28 00:00:00 | True |
-| 7 | Martínez y Gaitán S.C. | Gobierno | Monterrey | 2025-03-01 00:00:00 | True |
-| 8 | Corporacin Munguía, Ocampo y Serna | Corporativo | Querétaro | 2024-03-30 00:00:00 | True |
-| 9 | Molina-Burgos | Corporativo | Ciudad de México | 2025-03-31 00:00:00 | True |
-| 10 | Corporacin Reyna, Cisneros y Vélez | Pyme | Mérida | 2025-07-11 00:00:00 | False |
+| 1 | Grupo Villagómez-Miranda | Gobierno | Ciudad de México | 2024-02-24 00:00:00 | True |
+| 2 | Laureano-Zayas S.A. | Pyme | Guadalajara | 2025-04-26 00:00:00 | False |
+| 3 | Bravo e Hijos | Gobierno | Mérida | 2024-06-23 00:00:00 | True |
+| 4 | Terán-Gaytán A.C. | Pyme | Ciudad de México | 2025-02-02 00:00:00 | True |
+| 5 | Benítez-Santillán | Gobierno | Ciudad de México | 2024-07-22 00:00:00 | True |
+| 6 | Badillo-Montero | Corporativo | Mérida | 2024-08-12 00:00:00 | True |
+| 7 | Despacho Lara y Morales | Pyme | Querétaro | 2023-12-13 00:00:00 | True |
+| 8 | Rodríquez S. R.L. de C.V. | Pyme | Querétaro | 2022-11-09 00:00:00 | True |
+| 9 | de la Fuente-Sanabria | Gobierno | Puebla | 2024-08-20 00:00:00 | True |
+| 10 | Mesa y Asociados | Corporativo | Puebla | 2021-12-18 00:00:00 | True |
 
 Sheet **Cotizaciones**, first 10 rows:
 
 | cotizacion_id | fecha_cotizacion | cliente_id | vendedor | producto | cantidad | precio_unitario | descuento_pct | subtotal | total | estado | fecha_vigencia | observaciones |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 5001 | 2026-08-25 00:00:00 | 176 | María Teresa Carvajal | Horas de consultoría | 31 | 138.51 | 7 | 4293.81 | 3993.24 | Vencida | 2026-10-07 00:00:00 | Precio sujeto a tipo de cambio |
-| 5002 | 2026-11-22 00:00:00 | 68 | Cristina Garibay | Horas de consultoría | 52 | 85.22 | 6 | 4431.44 | 4165.55 | Abierta | 2026-12-16 00:00:00 | Requiere orden de compra |
-| 5003 | 2026-02-02 00:00:00 | 18 | Pamela Soria | Licencia de usuario | 115 | 78.29 | 10 | 9003.35 | 8103.02 | Vencida | 2026-03-16 00:00:00 | Pago a 30 días |
-| 5004 | 2026-11-07 00:00:00 | 19 | José Manuél Navarro | Licencia de usuario | 82 | 51.05 | 18 | 4186.1 | 3432.6 | Aceptada | 2026-12-05 00:00:00 | Precio sujeto a tipo de cambio |
-| 5005 | 2026-01-31 00:00:00 | 164 | José Emilio Jaime | Licencia de usuario | 109 | 77.04 | 7 | 8397.36 | 7809.54 | Aceptada | 2026-03-12 00:00:00 | Pago a 30 días |
-| 5006 | 2026-11-13 00:00:00 | 82 | Tania Peres | Licencia de usuario | 106 | 88.14 | 20 | 9342.84 | 7474.27 | Aceptada | 2026-12-12 00:00:00 | Incluye instalación remota |
-| 5007 | 2026-09-08 00:00:00 | 168 | Victoria Guerrero | Horas de consultoría | 80 | 123.6 | 6 | 9888 | 9294.72 | Aceptada | 2026-10-10 00:00:00 | Pago a 30 días |
-| 5008 | 2026-11-04 00:00:00 | 84 | Juan Carlos Marrero | Horas de consultoría | 11 | 128.42 | 4 | 1412.62 | 1356.12 | Aceptada | 2026-12-12 00:00:00 | Precio sujeto a tipo de cambio |
-| 5009 | 2026-08-24 00:00:00 | 153 | Jacobo Salgado | Licencia de usuario | 67 | 84.48 | 11 | 5660.16 | 5037.54 | Vencida | 2026-09-23 00:00:00 | Pago a 30 días |
-| 5010 | 2026-06-05 00:00:00 | 173 | Noelia Valverde | Licencia de usuario | 113 | 89.86 | 12 | 10154.18 | 8935.68 | Aceptada | 2026-06-26 00:00:00 | Precio sujeto a tipo de cambio |
+| 5001 | 2026-10-15 00:00:00 | 110 | Gerónimo Bétancourt | Licencia de usuario | 57 | 74.5 | 11 | 4246.5 | 3779.39 | Aceptada | 2026-11-16 00:00:00 | Requiere orden de compra |
+| 5002 | 2026-04-10 00:00:00 | 31 | Frida Ceballos | Módulo de inventario | 1 | 1649.1 | 0 | 1649.1 | 1649.1 | Aceptada | 2026-05-22 00:00:00 | Precio sujeto a tipo de cambio |
+| 5003 | 2026-05-02 00:00:00 | 124 | Cristal Palomino | Licencia de usuario | 56 | 73.58 | 15 | 4120.48 | 3502.41 | Vencida | 2026-06-06 00:00:00 | Pago a 30 días |
+| 5004 | 2026-04-16 00:00:00 | 168 | Mayte Ramón | Licencia de usuario | 15 | 71.06 | 13 | 1065.9 | 927.33 | Aceptada | 2026-05-06 00:00:00 | Precio sujeto a tipo de cambio |
+| 5005 | 2026-10-07 00:00:00 | 7 | Natividad Vanegas | Capacitación por persona | 24 | 236.02 | 5 | 5664.48 | 5381.26 | Vencida | 2026-11-14 00:00:00 | Precio sujeto a tipo de cambio |
+| 5006 | 2026-07-23 00:00:00 | 31 | Eloisa Cabán | Soporte anual | 1 | 1997.97 | 0 | 1997.97 | 1997.97 | Vencida | 2026-09-04 00:00:00 | Requiere orden de compra |
+| 5007 | 2025-12-09 00:00:00 | 74 | Blanca Elizondo | Soporte anual | 1 | 1355.71 | 0 | 1355.71 | 1355.71 | Aceptada | 2026-01-12 00:00:00 | Precio sujeto a tipo de cambio |
+| 5008 | 2026-01-09 00:00:00 | 33 | Rubén Caldera | Licencia de usuario | 106 | 85.53 | 14 | 9066.18 | 7796.91 | Aceptada | 2026-01-25 00:00:00 | Requiere orden de compra |
+| 5009 | 2025-11-28 00:00:00 | 170 | Susana Tirado | Horas de consultoría | 29 | 93.14 | 2 | 2701.06 | 2647.04 | Aceptada | 2025-12-27 00:00:00 | Requiere orden de compra |
+| 5010 | 2026-09-26 00:00:00 | 37 | Noemí Lira | Licencia de usuario | 93 | 80.78 | 13 | 7512.54 | 6535.91 | Vencida | 2026-10-23 00:00:00 | Precio sujeto a tipo de cambio |
 
 ## Details
 
