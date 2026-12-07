@@ -6,6 +6,8 @@ An online store's QA team must test the module that imports orders from CSV file
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Data preview
 
 First 10 rows:

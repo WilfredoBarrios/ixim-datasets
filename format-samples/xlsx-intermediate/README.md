@@ -6,6 +6,8 @@ The ERP's test quotes have discounts that don't match the customer type, validit
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Data preview
 
 Sheet **Cotizaciones**, first 10 rows:

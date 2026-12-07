@@ -27,16 +27,17 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
+    "card.md": "7e787b3e943a821935840ba318c17e9c5d68bde8032145907240260dfcfb52bd",
     "data/special-characters-without-surprises.xml": "f92afaa8e9921da65ede311ea17f36456ec39f74615bc00a1c8ae4c7f1f90474",
     "preview/blueprint.png": "121cc45d7b04f94cede585e91622d82aeae1ed3cef276ef6da429dd95148385b",
-    "special-characters-without-surprises.xml.iximx": "8ef1ba06405c5e9f8f98d2756e5daa4443481ee69ca4921ad1778257bcde2cd6"
+    "special-characters-without-surprises.xml.iximx": "ab0a87911359d17ec4edb672671aa0097671dd53e89c1c50545246d4024deeba"
   },
   "domain": "Invoicing",
   "preview": {

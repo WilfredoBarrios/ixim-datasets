@@ -6,6 +6,8 @@ A machine learning team needs a set with dates, missing values and several array
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Data preview
 
 16 arrays of shape `(1000,)` (`antiguedad_meses` int64, `ingreso_mensual` float64, `visitas_mes` int64, `tickets_soporte` int64, `descuento_pct` int64, `puntuacion` float64, `mensualidad` float64, `limite_datos_gb` int64, `meses_sin_pago` int64, `abandono` bool, `fecha_alta` datetime64[D], `fecha_primer_pago` datetime64[D], `nivel_riesgo` int64, `uso_app_horas` float64, `satisfaccion` float64, `edad` int64). First 5 rows:

@@ -46,7 +46,7 @@
   "seed": 20261201,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
@@ -54,8 +54,9 @@
   "dirty_data_details": "noise on cantidad (out_of_range 30.0%); orphan fk 2.0% (SQL script only)",
   "notes": "Table and column names and the data are in Spanish (es_MX) in this preview; an English version is planned for a later round.",
   "sha256": {
-    "complete-store.sql.iximx": "4fe573bdb049168716e3d20659c9f81cb276db7d8f15619ed000cfb1b3c8eb3f",
-    "complete-store.sqlite.iximx": "29426a3fcadc7c548ba0b701d0be23f9740c58da66b46fdec4b455d29ad4d52d",
+    "card.md": "2d7d45b6077fc7a34b5c512466af01783d49b525ca60afefbd2963fda3673fb4",
+    "complete-store.sql.iximx": "a3cf83f18d6f57aec7ea63fa463eb59eec2117d56f5da954d40c023659feb5e0",
+    "complete-store.sqlite.iximx": "ac010878e6a4cd4f6ca5ede32ad8f368ea42da4ff9fb781ca21620b6803b5ffe",
     "data/complete-store.postgresql.sql": "1e8072b20386edd826371878111ba826c1c7de6c1d1cf159dc8c07c649a2a183",
     "data/complete-store.sqlite": "b24e5da87c9e156b832394680152416f145f2e8567f7f87df375d6c1f69192fc",
     "preview/blueprint.png": "b08781a0ce32dc5d835903583cf103f6d2a1116cee8253cef022473d90e05807"

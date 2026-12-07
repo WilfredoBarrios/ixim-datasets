@@ -6,6 +6,8 @@ A bank processes payroll batches in a fixed-position format with many fields, an
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Data preview
 
 First 10 rows (fixed-width text):

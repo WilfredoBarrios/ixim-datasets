@@ -27,7 +27,7 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
@@ -35,8 +35,9 @@
   "dirty_data_details": "broken syntax 1.0%; duplicates 2.0%; inconsistent type 2.0%; missing extra 2.0%",
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
+    "card.md": "f70973d5fc8ab25e856efbae539e792169fb84df20799d3fd32952b8fb8b40b7",
     "data/ingestion-with-broken-lines.jsonl": "8c0d52cedd7401091ab8bb8800073c7b66cec816152c796ef6091f917c7d541c",
-    "ingestion-with-broken-lines.jsonl.iximx": "ec95c11ddbad8ad89de9e761e1c5265cc297f3a1218b9b900d0f16411ea2b6ba",
+    "ingestion-with-broken-lines.jsonl.iximx": "fab3905f50df7d8381c41be843f9375640e69b659fab0912316a6140c590ef04",
     "preview/blueprint.png": "833d9606d0a492aa6a75f75b05008608efc867dc28acdd3e735b9bcc20dfc3a5"
   },
   "domain": "App events",

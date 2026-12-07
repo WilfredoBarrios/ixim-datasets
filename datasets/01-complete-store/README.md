@@ -7,6 +7,8 @@ An online store in 8 related tables (regions, employees, promotions, products, c
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Why it's extreme
 
 - **8 related tables** (PostgreSQL and SQLite) with 9 foreign keys that always resolve.

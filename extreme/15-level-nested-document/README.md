@@ -6,6 +6,8 @@ A company cost roll-up nested 15 levels deep: an hourly rate flows down every le
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Why it's extreme
 
 - **15 levels of nesting** (the root plus 14 objects and lists), the deepest tree Ixim allows by default.

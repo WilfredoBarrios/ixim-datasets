@@ -6,6 +6,8 @@ A developer needs to populate a test database for their store, and hand-written 
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Data preview
 
 Table **clientes**, first 10 rows:

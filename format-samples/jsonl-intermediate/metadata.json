@@ -27,15 +27,16 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
+    "card.md": "d31fbd4da17961f4ce5b4561da449526e2cac0518a844aeae2d829d3f40434d1",
     "data/events-that-make-sense.jsonl": "7f6a1bd8b3fdd97efd7acd4ddf7c2c14a5fff6a071ae205342e678326bf5d7c5",
-    "events-that-make-sense.jsonl.iximx": "29370044ca914899909d34f8a416b021c06510bd6211e95a2173615f903036de",
+    "events-that-make-sense.jsonl.iximx": "47619552895729e67c1bb2fb151291c9684b0e61a73d66e00644a717684f5c8c",
     "preview/blueprint.png": "128cc32b0029168819a809bf379a50e5aa3a6189b7b633334eec4cc77b3fb400"
   },
   "domain": "App events",

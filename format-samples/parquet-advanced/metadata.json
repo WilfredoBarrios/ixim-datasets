@@ -26,7 +26,7 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
@@ -34,7 +34,8 @@
   "dirty_data_details": "noise on edad_cliente (nulls, out_of_range 4.0%); noise on puntuacion (nulls 3.0%)",
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "a-noisy-batch-to-train-and-clean.parquet.iximx": "2f954eb1f0cb76b4b22a9f57a7aaa9c9e216a90af384d71f89920494b4fecc72",
+    "a-noisy-batch-to-train-and-clean.parquet.iximx": "83745631484da2abb63fbe582970b5ff917d4e2bf101f3c494d2f20af4e1a4cd",
+    "card.md": "10742ad823a2beee3fd73ee9659b15dcd7b161d9c16a0ce643873763a592ca7b",
     "data/a-noisy-batch-to-train-and-clean.parquet": "68f0ec58195d546a4b4c9156c4995419d12933a5156a6e2350e968171ea9c01f",
     "preview/blueprint.png": "e3025b21bfa9b1fa35416aaf14688819a8b3b4a8be04412c6f1d779421359396"
   },

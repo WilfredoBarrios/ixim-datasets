@@ -6,6 +6,8 @@ A SaaS subscription ledger with all 20 Ixim field types in one wide table, one-t
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Why it's extreme
 
 - **All 20 field types** in one table: text, name, email, phone, date, datetime, time, integer, float, price, boolean, category, region, city, postal code, UUID, company, address, sequence and regex.

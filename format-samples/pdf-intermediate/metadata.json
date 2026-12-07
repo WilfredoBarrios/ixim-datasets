@@ -26,17 +26,18 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
+    "card.md": "e607d65110f83a080c463e1c07734cd595f26c14eaa2f050443cd81e5aedcf74",
     "data/transactions-that-add-up.pdf": "b17ab4912f8f3fc543dcc15871481cad682ebf3f7a31a228580dd746791e6640",
     "preview/blueprint.png": "9d3b4099295ea7a5c4e78f94d5c07432a439e437878c20e21e2a6c838aac37d9",
     "preview/data-page1.png": "64c7025685d55e3289d6135a452beac0cea45848630874833fda3a05e7016959",
-    "transactions-that-add-up.pdf.iximx": "29c450a810bee8d05797c2dc8658c6ca93c253d6408bba5f65707abf5db03127"
+    "transactions-that-add-up.pdf.iximx": "d40d3eaf85763959f5288cb8f6d3aafe53e42e27af217a7c31047998bb0e2ce2"
   },
   "domain": "Financial reports",
   "preview": {

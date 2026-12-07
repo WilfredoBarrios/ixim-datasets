@@ -3,6 +3,8 @@
 
 # Ixim Datasets
 
+[![DOI](https://zenodo.org/badge/github/1481456125.svg)](https://doi.org/10.5281/zenodo.24915201)
+
 **Ixim — Blueprint-based Synthetic Data Generator**
 
 [**Descarga Ixim Studio →**](https://software.coding5s.com/ixim)
@@ -63,6 +65,16 @@ en un solo archivo `.iximx`. Los datos son el resultado; el plano es cómo volve
 [¿Qué es un Plano Ixim?](docs/what-is-an-ixim-blueprint.md) (en inglés) y la
 [especificación abierta de `.iximx`](docs/iximx-specification.es.md).
 
+## Conceptos de Ixim
+
+Notas públicas y breves sobre lo que hace Ixim: vocabulario, reglas, comportamiento y ejemplos (CC BY 4.0).
+
+- [Plano Ixim](docs/concepts/ixim-blueprint.es.md): el diseño que produce un dataset, y su ficha.
+- [Relaciones de campos](docs/concepts/field-relations.es.md): un campo que decide los valores de otros.
+- [Campos mensajeros](docs/concepts/messenger-fields.es.md): valores que viajan entre tablas y niveles.
+- [Errores a propósito](docs/concepts/intentional-errors.es.md): ruido, escenarios de error, «limpio primero» y el interruptor.
+- [La especificación `.iximx`](docs/iximx-specification.es.md): el formato abierto del archivo del plano.
+
 ## Reproducibilidad
 
 Misma semilla + mismo plano + misma versión exacta de Ixim = los mismos bytes. El `metadata.json` de cada carpeta
@@ -74,6 +86,8 @@ comprobar lo que generas.
 - el plano (`.iximx`) y los datos generados (un ZIP cuando son muchos archivos);
 - `preview/`: una captura del plano abierto en Ixim (y la primera página, en los PDF);
 - un `README.md` corto (la primera línea lo dice cuando los datos son sucios a propósito);
+- `card.md`: la ficha del plano exportada desde Ixim (lo que el plano garantiza, su estructura, columnas,
+  errores a propósito y usos sugeridos; en inglés);
 - `metadata.json`: título, público, dificultad, formatos, tablas y filas, semilla, idioma regional, versión de Ixim,
   detalle de la suciedad y sumas de comprobación.
 
@@ -97,8 +111,10 @@ ejemplos. Cualquier parecido con personas o negocios reales es coincidencia.
 ## Licencia y cita
 
 Datasets, planos y documentación: [CC BY 4.0](LICENSE). Puedes usarlos con fines comerciales; da crédito a
-**Wilfredo Barrios (Coding5s), Ixim Datasets**. Los datos para citar están en [CITATION.cff](CITATION.cff) (GitHub
-muestra el botón «Cite this repository»); el DOI de Zenodo se agregará con la primera versión publicada.
+**Wilfredo Barrios (Coding5s), Ixim Datasets**, DOI [10.5281/zenodo.24915201](https://doi.org/10.5281/zenodo.24915201). Los datos para citar están en
+[CITATION.cff](CITATION.cff) (GitHub muestra el botón «Cite this repository»). Por ejemplo:
+
+> Barrios, W. (2026). *Ixim Datasets* (Version 0.2.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24915201
 
 El programa Ixim Studio no es de código abierto; solo la especificación del formato `.iximx` es pública.
 

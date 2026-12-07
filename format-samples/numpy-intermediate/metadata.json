@@ -26,15 +26,16 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
+    "card.md": "92bd106f728a9de9d4371a892c05c184ef6029cdd9eef86d872a985f0cf62cb3",
     "data/features-and-label.npz": "5c9ad21fe14c50dfc5faf53e02e7a17a0182ae02e4ef03c0a42c8f6a89eb87fc",
-    "features-and-label.numpy.iximx": "3833b7da8f7228a6c86770a6034647f37f49472674f9a6086a9882387a81610f",
+    "features-and-label.numpy.iximx": "797b48f8d85202e0f69d2df74225bd7429da9a204813146b0c14e955aefd11e3",
     "preview/blueprint.png": "f82f178cf69730fd5875c3f31227d2457071395ad3b4ccc4ff53ce448e1fc89b"
   },
   "domain": "Machine learning",

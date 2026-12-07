@@ -1,7 +1,7 @@
 {
   "id": "dirty-data-lab-clean",
   "title": "Dirty Data Lab (clean)",
-  "description": "The orders table with noise and error scenarios turned off: every relation holds.",
+  "description": "The Dirty Data Lab blueprint with the Intentional errors switch off: every relation holds.",
   "category": "featured",
   "audience": [
     "data-science",
@@ -31,16 +31,17 @@
   "seed": 2026,
   "data_locale": "en_US",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "sha256": {
+    "card.md": "31674b2481cf8cd8bb4c5dfcb1a26a87dad4aef611885925d7735d63658f12cc",
     "data/dirty-data-lab-clean.csv": "71ea5692a0a901d48c1632b228b33aa90162736ffa3032d05379c7d4c071ce2e",
     "data/dirty-data-lab-clean.xlsx": "31cd4017b51d2a131691ea0051ca460abb93322ec46853a756e6be4378129374",
-    "dirty-data-lab-clean.csv.iximx": "fce143a233211bdb5fac258d8f446cba3d5d8bbcbca072f533da38c347c89d2c",
-    "dirty-data-lab-clean.xlsx.iximx": "86953f5aaa36edad3dbe35f8d3186420b8336aa7c362fc431ff4b34ec64a5a33",
+    "dirty-data-lab-clean.csv.iximx": "5c179552cbafd624a7b37615cc408d29536f23ec55c841bc07c779acda7830ad",
+    "dirty-data-lab-clean.xlsx.iximx": "b3ce905c764bc785fde92b71df11c7f868fed0c98fe1d929f05d9371bb0d250a",
     "preview/blueprint.png": "aec4986300315b6a59ec87c2e546548dbbcf81c97ef6ed9248cb046f13aed7a4"
   },
   "domain": "E-commerce orders",
@@ -55,7 +56,7 @@
     "relations": 10,
     "messenger_pairs": 0,
     "formulas": 1,
-    "noisy_fields": 0
+    "noisy_fields": 9
   },
   "complexity_summary": {
     "relations": {

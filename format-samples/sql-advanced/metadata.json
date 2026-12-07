@@ -31,16 +31,17 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
+    "card.md": "67ca0e45036f10687f4263dc77aaef9fa6843125d49d3d0f32bfd0e03d03fe13",
     "data/schema-ready-to-migrate.sql": "8337919c4c2fe8c4a3b17ce49869ea790b62287d1bbd58b012370295a5b89574",
     "preview/blueprint.png": "9cad241737db334ed066836bc2bd37261ebbbcec275952231be0e9eb8c53e5d5",
-    "schema-ready-to-migrate.sql.iximx": "0a248953cb3da67b7281e842bcb6ec4915ec5c60a1a7c52fdfe2cd6bbf160537"
+    "schema-ready-to-migrate.sql.iximx": "98dfac651b2221b9dd43045bfb197083a0fc5998c6968b304b5b897fe3be8551"
   },
   "domain": "Retail database",
   "preview": {

@@ -1,7 +1,7 @@
 {
   "id": "dirty-data-lab-dirty",
   "title": "Dirty Data Lab (dirty)",
-  "description": "The same orders, design and seed, with realistic problems added on purpose.",
+  "description": "The same blueprint with the Intentional errors switch on: realistic problems added on purpose.",
   "category": "featured",
   "audience": [
     "data-science",
@@ -31,17 +31,18 @@
   "seed": 2026,
   "data_locale": "en_US",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": true,
   "dirty_data_details": "blank rows 1.0%; duplicates 3.0%; malformed 2.0%; noise on customer (extra_whitespace, mixed_casing 3.0%); noise on email (invalid_format 2.0%); noise on notes (nulls 30.0%); noise on order_date (mixed_formats 2.0%); noise on phone (nulls 5.0%); noise on quantity (out_of_range 1.0%); xlsx blank rows 1.0%; xlsx duplicates 3.0%",
   "sha256": {
+    "card.md": "cbffe94aae4ce8e940b858a960433bc0274ea807eb00119628a1327d7e568fa9",
     "data/dirty-data-lab-dirty.csv": "e0005cf6a6fdd230ffc0847f041657bfa04f164aee9d790d6ed7c6b1d248ed96",
     "data/dirty-data-lab-dirty.xlsx": "480a5db01faf6ac457b241d11969cfab905a2bfb6af5844c58356e308561418d",
-    "dirty-data-lab-dirty.csv.iximx": "2fa3755f619d22069087236d4a65ee8214cd9c816451d0ccc05e02937b077867",
-    "dirty-data-lab-dirty.xlsx.iximx": "582a1ce7a0cdcfa83ff8dc5f6d17464de1e8158930d2b572c2a50cfea73182bc",
+    "dirty-data-lab-dirty.csv.iximx": "5c39194bdc5049e2d793290b1d46a8d6d7efb702b8721e9e82515722ab35085c",
+    "dirty-data-lab-dirty.xlsx.iximx": "89b4106884c6cfecb4dceeecd1471364ad15b54b6de65fe2c206243c2377ebea",
     "preview/blueprint.png": "8bef08feb2d1c5d8a198011b9cad69b186021e1e1e5d03255b53cc1929d2e662"
   },
   "domain": "E-commerce orders",

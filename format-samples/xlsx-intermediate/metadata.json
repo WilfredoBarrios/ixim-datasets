@@ -27,16 +27,17 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
+    "card.md": "b7031626d97d42c05c9aa4c701657f3fc30da9929b165162f8e11b819af5ee12",
     "data/quotes-that-add-up.xlsx": "dd7207c3f74715229fc58068d11f5848532c1134f2486ce6e7a867ce5ec55c18",
     "preview/blueprint.png": "0b75e77fa56fb4d4683194401c54aa80493e095b9884920293d9c50383388131",
-    "quotes-that-add-up.xlsx.iximx": "04b61cd0e2289fc7645384c5e0419026b5e84f31b1299c3f6bad5719cbaf93ea"
+    "quotes-that-add-up.xlsx.iximx": "408280e0e148796ecd4583588eb93af3f2fbdb0f2a1312b15e35b755dcbcfb95"
   },
   "domain": "Sales & quotes",
   "preview": {

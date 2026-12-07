@@ -52,14 +52,15 @@
   "seed": 2026,
   "data_locale": "en_US",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "sha256": {
+    "card.md": "6875ac3489ad5eac70eec6fb46a63e95b0a4cb8019df9dfdcc21c2a326cca7e7",
     "data/multi-sheet-workbook.xlsx": "4de2a5c5e945be268b0eec33f29dd403b611470fd13abbf70f42cf1f5c73d83c",
-    "multi-sheet-workbook.xlsx.iximx": "2c34da5d42cbaa2081f57d662b6e64ed7a62f8ff645019d35ac1b29ac48bac5b",
+    "multi-sheet-workbook.xlsx.iximx": "54fcf401177b08f59845a2ecd22561c52c63ba192c79b1f7b56c64a9ee7e9e6b",
     "preview/blueprint.png": "726338adead30e1a73a05a74e5c52a1dc7f3040b666bced5874daa750a4b0dcc"
   },
   "domain": "Business operations",

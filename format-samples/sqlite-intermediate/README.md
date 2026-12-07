@@ -6,6 +6,8 @@ Each inspector makes visits, and the app must show the outcome and end time only
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Data preview
 
 Table **inspectores**, first 10 rows:

@@ -2,7 +2,12 @@ cff-version: 1.2.0
 message: "If you use these datasets, please cite them as below."
 type: dataset
 title: "Ixim Datasets"
-version: 0.1.0
+version: 0.2.0
+doi: 10.5281/zenodo.24915201
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24915201
+    description: "Concept DOI (all versions) on Zenodo"
 abstract: >-
   Fictional, reproducible datasets generated with Ixim Studio, each shipped with the Ixim Blueprint (.iximx)
   that produced it. Preview release; datasets will be regenerated with the public release of Ixim Studio.

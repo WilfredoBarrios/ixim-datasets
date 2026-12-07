@@ -6,6 +6,8 @@ A data extraction project needs many pages with the same structure, with a card 
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Data preview
 
 First page of `batch-with-cards-and-pagination.pdf`:

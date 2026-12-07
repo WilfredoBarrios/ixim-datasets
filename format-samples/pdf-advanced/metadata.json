@@ -26,14 +26,15 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "batch-with-cards-and-pagination.pdf.iximx": "3348883e7280e9535ec84fccc3164b6b3c96d3a912610021940e5d346ee5a868",
+    "batch-with-cards-and-pagination.pdf.iximx": "e2744d5445bd35beb9628bfec5944b64ec67a809de53aff9f470da328076f788",
+    "card.md": "77d6445867891b1c123eba50982da2843f0c46435e634399f0f49b4b6f25f2d6",
     "data/batch-with-cards-and-pagination.pdf": "e9eb6fcdff125829b4ad310076e789222f50eabcdcd058f7a2406c6f4e7830b2",
     "preview/blueprint.png": "c0456a49a07ebab070f4c49f4d0f41ea389191d3bc6ca95d613e456bf880fd3f",
     "preview/data-page1.png": "cf692858cb0f433ad1803ff073bb2044136678c6758aee45f5caa33d42ac0e4a"

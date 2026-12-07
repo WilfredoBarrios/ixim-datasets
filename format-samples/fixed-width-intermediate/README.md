@@ -6,6 +6,8 @@ The payroll system checks that the salary is within its job's range and that the
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Data preview
 
 First 10 rows (fixed-width text):

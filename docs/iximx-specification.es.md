@@ -59,6 +59,7 @@ mi_proyecto.csv.iximx
 ├─ ficha/ficha.json         metadatos del proyecto (§10)
 ├─ ficha/LEEME.md           documentación libre en Markdown (§10)
 ├─ ficha/coherencia.json    reglas de coherencia declaradas, JSON libre (§10)
+├─ ficha/resumen.json       copia de la ficha del plano, con su huella (§10; revisión 4)
 ├─ imagenes/<nombre>        imágenes del diseño, PNG o JPEG (§11)
 ├─ vista_previa/<nombre>    capturas, PNG o JPEG (§11)
 ├─ extensiones/<nombre>     archivos de versiones menores futuras (§11)
@@ -67,7 +68,7 @@ mi_proyecto.csv.iximx
 
 Esas son las **únicas** rutas permitidas:
 
-- **Archivos fijos:** `mimetype`, `manifiesto.json`, `config.json`, `layout.json` (solo `pdf_form`), `ficha/ficha.json`, `ficha/LEEME.md` y `ficha/coherencia.json`.
+- **Archivos fijos:** `mimetype`, `manifiesto.json`, `config.json`, `layout.json` (solo `pdf_form`), `ficha/ficha.json`, `ficha/LEEME.md`, `ficha/coherencia.json` y `ficha/resumen.json`.
 - **Carpetas, con un solo nivel:**
   - `catalogos/<id>.json`, donde `<id>` cumple `^[a-z0-9][a-z0-9_-]{0,63}$`.
   - `imagenes/`, `vista_previa/` y `extensiones/`: el nombre del archivo cumple `^[a-z0-9][a-z0-9_.-]{0,63}$`, en minúsculas.
@@ -82,7 +83,7 @@ Un escritor **DEBE** escribir las entradas en este orden:
 
 1. `mimetype`, `manifiesto.json`, `config.json` y `layout.json`;
 2. `catalogos/`, ordenado por nombre;
-3. `ficha/ficha.json`, `ficha/LEEME.md` y `ficha/coherencia.json`;
+3. `ficha/ficha.json`, `ficha/LEEME.md`, `ficha/coherencia.json` y `ficha/resumen.json`;
 4. `imagenes/`, `vista_previa/` y `extensiones/`, cada una ordenada por nombre (por bytes).
 
 Un escritor **DEBERÍA** escribir de forma determinista: el mismo proyecto da los mismos bytes. La implementación de referencia:
@@ -177,6 +178,11 @@ Esquema: `esquemas/config.schema.json`.
   - **Un proyecto que usa un catálogo lo lleva siempre completo.** Cada referencia **DEBE** tener su archivo `catalogos/<id>.json` y su `hash` **DEBE** coincidir (`catalogo_ref`). Un escritor **NO DEBE** producir un `.iximx` con una referencia sin su archivo, y un lector **DEBE** rechazarlo (`catalogo_faltante`).
   - Si un escritor no puede incluir completo un catálogo que usa el trabajo (no lo tiene, o su contenido no coincide con el hash de la referencia), **NO DEBE** guardar (`catalogo_no_disponible`). Ixim Studio pide entonces importarlo de nuevo en Ajustes → Catálogos de países.
 - Las claves desconocidas se conservan.
+- **`errores_a_proposito`** (opcional, booleano; revisión 3). El interruptor general «Errores a propósito» del plano.
+  - `false`: el plano genera su dataset perfecto. No se aplica ningún ruido de campo ni ningún escenario de error, en ninguna hoja, tabla o nivel, ni en la vista previa ni al exportar. La configuración de cada ruido y cada escenario se conserva tal cual en `trabajo`.
+  - Ausente o `true`: lo de siempre (se aplican). Un escritor **DEBERÍA** escribir la clave solo cuando vale `false`, así los proyectos de siempre no cambian ni un byte.
+  - El dataset con `false` **DEBE** ser idéntico byte a byte al del mismo `trabajo` con cada ruido (`noise_enabled`) y cada escenario apagados a mano («limpio primero»).
+  - Va en `config.json` y no dentro de `trabajo`: no cambia la versión del trabajo (5 o 6) ni `formato_iximx` (1.0). Un lector anterior la conserva como clave desconocida y genera con los errores encendidos.
 
 ### 7.2 El trabajo (`trabajo`)
 
@@ -185,7 +191,7 @@ Esquema: `esquemas/config.schema.json`.
 Para todos los tipos menos `pdf_form`, es un objeto con estas claves:
 
 - `app`: `"ixim"` o `"xlsflow"`;
-- `version`: 5, o 1 en `log`; 6 en un trabajo `json` con campos mensajeros (clave `messengers` en `config`). Un trabajo sin mensajeros sigue en 5;
+- `version`: 5, o 1 en `log`; 6 en un trabajo `json` con campos mensajeros (clave `messengers` en `config`, ver `docs/mensajeros/Definicion_Campos_Mensajeros_v0.4.md` §11). Un trabajo sin mensajeros sigue en 5;
 - `format`: el identificador de configuración (`csv`…; en `numpy`, `"npy"` o `"npz"`);
 - `job_name`;
 - `saved_at`;
@@ -287,6 +293,11 @@ Este hash es el mismo que usa Ixim Studio para reconocer un catálogo instalado.
   Las claves desconocidas **DEBEN** conservarse. Una ficha que no cumple su esquema se avisa (`ficha_invalida`) y no se usa: no impide abrir el proyecto.
 - `ficha/LEEME.md` es Markdown en UTF-8 sin caracteres NUL, de 1 MiB como máximo.
 - `ficha/coherencia.json` es un JSON libre que declara reglas de coherencia. v1 no le da un significado.
+- `ficha/resumen.json` (opcional; revisión 4) es la copia de la **ficha del plano** que calcula el escritor al guardar: lo que se deduce del plano, como códigos y números, sin textos de interfaz.
+  - `version` (entero, hoy 1) y `huella`: `sha256:` seguido del SHA-256 en hexadecimal del plano tal como se guardó (formato y configuración, sin el nombre del plano ni las notas del autor).
+  - `formato`, `numeros` (unidades, filas, columnas, llaves foráneas, relaciones y pares de mensajeros), `unidades` (nombre, clase, filas y columnas de cada tabla, hoja o nivel), `errores` (el interruptor, los escenarios y los campos con ruido con su %), `reglas`, `usos` y `advertencias` (códigos).
+  - Es una copia: se recalcula al guardar y **nunca** manda sobre el plano. Al abrir, un lector que la conoce **PUEDE** comparar su `huella` con la del plano y avisar que la copia está desactualizada (se actualiza al volver a guardar). Un lector que no la conoce **DEBE** ignorarla; si no es un objeto JSON, se ignora.
+  - Las notas del autor de la ficha del plano se guardan en `ficha/ficha.json` → `descripcion`.
 
 ## 11. Imágenes, vistas previas, extensiones y firma
 
@@ -506,3 +517,5 @@ El `$id` de cada esquema (`https://software.coding5s.com/ixim/iximx/1.0/<archivo
 | 1.0 | 2026-11-27 | Primera versión: contenedor, manifiesto con SHA-256 y hash del conjunto, `config.json` envolvente, catálogos de país canónicos con hash por contenido, ficha, `extensiones/`, `firma/` reservada, límites y códigos de error. |
 | 1.0 (revisión) | 2026-11-28 | Sin cambios en el formato. Nombre recomendado con guion (`pdf-form`, `fixed-width`; el guion bajo queda como alias), regla de `saved_at` al volver a guardar, ficha automática y validación del catálogo con la función pública del importador. Ixim Studio guarda y abre solo `.iximx`. |
 | 1.0 (revisión 2) | 2026-11-28 | El catálogo siempre va completo: una referencia sin su archivo en `catalogos/` pasa a ser error (`catalogo_faltante`), y un escritor no guarda si no puede incluir el catálogo (`catalogo_no_disponible`). Nuevo archivo de conformidad `invalido_referencia_sin_catalogo.csv.iximx`. |
+| 1.0 (revisión 4) | 2026-12-07 | Archivo opcional `ficha/resumen.json` (§10): la copia de la ficha del plano con su huella. Sin cambio de `formato_iximx` ni de la versión del trabajo. Nota de compatibilidad: los lectores de Ixim anteriores a 2027.1.0 la rechazan como ruta no permitida. |
+| 1.0 (revisión 3) | 2026-12-06 | Campo opcional `errores_a_proposito` en `config.json` (§7.1): el interruptor general «Errores a propósito». Sin cambio de `formato_iximx` ni de la versión del trabajo; sin la clave, encendido. |

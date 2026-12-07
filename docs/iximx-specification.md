@@ -59,6 +59,7 @@ my_project.csv.iximx
 ├─ ficha/ficha.json         project metadata (§10)
 ├─ ficha/LEEME.md           free documentation in Markdown (§10)
 ├─ ficha/coherencia.json    declared coherence rules, free JSON (§10)
+├─ ficha/resumen.json       copy of the blueprint card, with its fingerprint (§10; revision 4)
 ├─ imagenes/<name>          layout images, PNG or JPEG (§11)
 ├─ vista_previa/<name>      screenshots, PNG or JPEG (§11)
 ├─ extensiones/<name>       files from future minor versions (§11)
@@ -67,7 +68,7 @@ my_project.csv.iximx
 
 These are the **only** allowed paths:
 
-- **Fixed files:** `mimetype`, `manifiesto.json`, `config.json`, `layout.json` (only `pdf_form`), `ficha/ficha.json`, `ficha/LEEME.md` and `ficha/coherencia.json`.
+- **Fixed files:** `mimetype`, `manifiesto.json`, `config.json`, `layout.json` (only `pdf_form`), `ficha/ficha.json`, `ficha/LEEME.md`, `ficha/coherencia.json` and `ficha/resumen.json`.
 - **Folders, one level deep:**
   - `catalogos/<id>.json`, where `<id>` matches `^[a-z0-9][a-z0-9_-]{0,63}$`.
   - `imagenes/`, `vista_previa/` and `extensiones/`: the file name matches `^[a-z0-9][a-z0-9_.-]{0,63}$`, lowercase.
@@ -82,7 +83,7 @@ A writer **MUST** write the entries in this order:
 
 1. `mimetype`, `manifiesto.json`, `config.json` and `layout.json`;
 2. `catalogos/`, sorted by name;
-3. `ficha/ficha.json`, `ficha/LEEME.md` and `ficha/coherencia.json`;
+3. `ficha/ficha.json`, `ficha/LEEME.md`, `ficha/coherencia.json` and `ficha/resumen.json`;
 4. `imagenes/`, `vista_previa/` and `extensiones/`, each sorted by name (bytewise).
 
 A writer **SHOULD** write deterministically: the same project gives the same bytes. The reference implementation:
@@ -177,6 +178,11 @@ Schema: `esquemas/config.schema.json`.
   - **A project that uses a catalog always carries it in full.** Every reference **MUST** have its `catalogos/<id>.json` file and its `hash` **MUST** match (`catalogo_ref`). A writer **MUST NOT** produce an `.iximx` with a reference without its file, and a reader **MUST** reject it (`catalogo_faltante`).
   - If a writer cannot include in full a catalog the job uses (it does not have it, or its content does not match the reference's hash), it **MUST NOT** save (`catalogo_no_disponible`). Ixim Studio then asks to import it again in Settings → Country catalogs.
 - Unknown keys are kept.
+- **`errores_a_proposito`** (optional, boolean; revision 3). The blueprint's general "Intentional errors" switch.
+  - `false`: the blueprint generates its perfect dataset. No field noise and no error scenario is applied, in any sheet, table or level, neither in the preview nor on export. Each noise and scenario keeps its settings in `trabajo` as they are.
+  - Absent or `true`: as always (they are applied). A writer **SHOULD** write the key only when it is `false`, so existing projects do not change by a single byte.
+  - The dataset with `false` **MUST** be byte-for-byte identical to that of the same `trabajo` with every noise (`noise_enabled`) and every scenario turned off by hand ("clean first").
+  - It lives in `config.json`, not inside `trabajo`: it changes neither the job version (5 or 6) nor `formato_iximx` (1.0). An older reader keeps it as an unknown key and generates with errors on.
 
 ### 7.2 The job (`trabajo`)
 
@@ -185,7 +191,7 @@ Schema: `esquemas/config.schema.json`.
 For every type except `pdf_form`, it is an object with these keys:
 
 - `app`: `"ixim"` or `"xlsflow"`;
-- `version`: 5, or 1 for `log`; 6 for a `json` job with messenger fields (key `messengers` in `config`). A job without messengers stays at 5;
+- `version`: 5, or 1 for `log`; 6 for a `json` job with messenger fields (key `messengers` in `config`, see `docs/mensajeros/Definicion_Campos_Mensajeros_v0.4.md` §11). A job without messengers stays at 5;
 - `format`: the configuration identifier (`csv`…; for `numpy`, `"npy"` or `"npz"`);
 - `job_name`;
 - `saved_at`;
@@ -287,6 +293,11 @@ This is the same hash Ixim Studio uses to recognize an installed catalog. That i
   Unknown keys **MUST** be kept. A card that does not match its schema is warned about (`ficha_invalida`) and not used: it does not prevent opening the project.
 - `ficha/LEEME.md` is UTF-8 Markdown with no NUL characters, at most 1 MiB.
 - `ficha/coherencia.json` is free JSON that declares coherence rules. v1 gives it no meaning.
+- `ficha/resumen.json` (optional; revision 4) is the copy of the **blueprint card** that the writer computes on save: what is deduced from the blueprint, as codes and numbers, with no interface texts.
+  - `version` (integer, 1 today) and `huella`: `sha256:` followed by the hexadecimal SHA-256 of the blueprint as saved (format and configuration, without the blueprint name or the author notes).
+  - `formato`, `numeros` (units, rows, columns, foreign keys, relations and messenger pairs), `unidades` (name, kind, rows and columns of each table, sheet or level), `errores` (the switch, the scenarios and the noisy fields with their %), `reglas`, `usos` and `advertencias` (codes).
+  - It is a copy: it is recomputed on save and **never** overrides the blueprint. On open, a reader that knows it **MAY** compare its `huella` with the blueprint's and warn that the copy is out of date (it is updated on the next save). A reader that does not know it **MUST** ignore it; if it is not a JSON object, it is ignored.
+  - The author notes of the blueprint card are saved in `ficha/ficha.json` → `descripcion`.
 
 ## 11. Images, previews, extensions and signature
 
@@ -506,3 +517,5 @@ Each schema's `$id` (`https://software.coding5s.com/ixim/iximx/1.0/<file>`) is a
 | 1.0 | 2026-11-27 | First version: container, manifest with SHA-256 and set hash, enveloping `config.json`, canonical country catalogs with content hash, card, `extensiones/`, reserved `firma/`, limits and error codes. |
 | 1.0 (revision) | 2026-11-28 | No change to the format. Hyphenated recommended name (`pdf-form`, `fixed-width`; the underscore stays as an alias), `saved_at` rule when saving again, automatic card and catalog validation with the importer's public function. Ixim Studio saves and opens only `.iximx`. |
 | 1.0 (revision 2) | 2026-11-28 | The catalog always travels in full: a reference without its file in `catalogos/` becomes an error (`catalogo_faltante`), and a writer does not save if it cannot include the catalog (`catalogo_no_disponible`). New conformance file `invalido_referencia_sin_catalogo.csv.iximx`. |
+| 1.0 (revision 4) | 2026-12-07 | Optional file `ficha/resumen.json` (§10): the copy of the blueprint card with its fingerprint. No change to `formato_iximx` or to the job version. Compatibility note: Ixim readers before 2027.1.0 reject it as a path that is not allowed. |
+| 1.0 (revision 3) | 2026-12-06 | Optional field `errores_a_proposito` in `config.json` (§7.1): the general "Intentional errors" switch. No change to `formato_iximx` or to the job version; without the key, on. |

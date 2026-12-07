@@ -30,15 +30,16 @@
   "seed": 2026,
   "data_locale": "en_US",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": true,
   "dirty_data_details": "noise on account_age_days (nulls 2.0%); noise on distance_km (nulls 3.0%)",
   "sha256": {
+    "card.md": "02155a0ffd5a427e9900c167e75c88801fda8a1c536259b74ac0957b77428115",
     "data/ml-ready-imbalanced.parquet": "ea2c927152687ec82b65ea2d80f15ad5aeaca18ede2f4a6a29d3348ab4a10d74",
-    "ml-ready-imbalanced.parquet.iximx": "fd218c74bc63ba89e7f4cb9e828a040bc399bda7a7bd7b96afec4397f7a33e04",
+    "ml-ready-imbalanced.parquet.iximx": "fe1d77840aa76f4a8cdd271412e7c2acd80a9112a6bbde8400cac9e68791bc3b",
     "preview/blueprint.png": "301cb4d8163ed7716891c7b4042a7934e49ca6267ce0a33532feee9ed59cf7ab"
   },
   "domain": "Fraud detection",

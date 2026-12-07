@@ -1,6 +1,6 @@
 # Catalog: all datasets and blueprints
 
-Every dataset comes with the **Ixim Blueprint (`.iximx`)** that generates it. Click **⬇ .iximx** to download a blueprint, or a thumbnail to see its page with a capture of Ixim and a preview of the data. All data is fictional (CC BY 4.0). ⚠ = contains intentional noise. Status: **preview** (v0.1.0).
+Every dataset comes with the **Ixim Blueprint (`.iximx`)** that generates it. Click **⬇ .iximx** to download a blueprint, or a thumbnail to see its page with a capture of Ixim and a preview of the data. All data is fictional (CC BY 4.0). ⚠ = contains intentional noise. Status: **preview** (v0.2.0).
 
 **Levels:** Basic · Intermediate · Advanced · **Extreme**, measured from each blueprint (tables, nesting levels, fields, relations, messenger pairs, formulas and noise). See [how complexity levels are defined](docs/complexity-levels.md).
 

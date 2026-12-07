@@ -27,14 +27,15 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
-    "codes-excel-wont-destroy.csv.iximx": "1d2b35696d72d1aedbe310d4cf0ec7ba3b60d1bd99725513a1ae0f82d90046b2",
+    "card.md": "89c41c8634ab863e8c4dd69798dde6f737b8eb1ec9322dffd6733b30e1af025e",
+    "codes-excel-wont-destroy.csv.iximx": "f6f7346284f2c256edd4076b18eec7aab3745c719ff5abad8f86a4c86d18ad7d",
     "data/codes-excel-wont-destroy.csv": "2ca622a73c76d7a7b919fe9ea358993083a2cdf5592fde5d2734aaf7eb5d3eac",
     "preview/blueprint.png": "9f5c686123b14dd1eaa0132188d8bdedc7ee97c45b5d0cc5262e8d8a8fd446fc"
   },

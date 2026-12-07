@@ -6,6 +6,8 @@ The HR team needs to test its document reader with employment certificates.
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Data preview
 
 First page of `constancia_00001.pdf`:

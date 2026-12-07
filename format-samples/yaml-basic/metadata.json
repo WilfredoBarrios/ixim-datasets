@@ -26,16 +26,17 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
+    "card.md": "4ca0474b665c8a0756a5a042ce7c598f682233dfa9dabedce112f5092ebe90af",
     "data/services-with-clear-types.yaml": "d6635991ac8e5a2af6fd60d1dbd26f0b9cfbd7ddd0969d8e2bef1f8d1b49efad",
     "preview/blueprint.png": "ff31b8c3f9e73390a8b9be7031ada017a49f741b37bbc441f0bd7bb82e6f1169",
-    "services-with-clear-types.yaml.iximx": "22d9f1baee4cd258a0aac73a1caedae1b3178ef93dcead337834c8d16c4174d7"
+    "services-with-clear-types.yaml.iximx": "5719227802fa75bc01133342870aa89590652841254bf08b956a597494b98466"
   },
   "domain": "DevOps config",
   "preview": {

@@ -1,13 +1,16 @@
 # Dirty Data Lab
 
-One online-store orders table (1,000 rows, `en_US`), generated twice from the same design and the same seed:
+One online-store orders table (1,000 rows, `en_US`) and **one blueprint**, generated twice with the same seed:
+once with the **Intentional errors** switch off and once with it on.
 
-| Output | What it is | Open |
-|---|---|---|
-| **Clean** | noise and error scenarios turned off; every relation holds | [clean/](clean/) |
-| **Dirty** ⚠ | the same rows with realistic problems added on purpose | [dirty/](dirty/) |
+| Output | Switch | What it is | Open |
+|---|---|---|---|
+| **Clean** | off | the blueprint's perfect version; every relation holds | [clean/](clean/) |
+| **Dirty** ⚠ | on | the same rows with realistic problems added on purpose | [dirty/](dirty/) |
 
-Each output has its CSV and XLSX blueprints (`.iximx`) and data, with direct downloads in its README.
+The blueprint in `clean/` and the one in `dirty/` are the same design; only the switch differs. With the switch off, Ixim keeps the noise and error settings but does not apply them, and the result is identical, byte for byte, to a blueprint without them. Open either one in Ixim and flip the switch (above the **Intentional errors** tab, or in the blueprint card) to get the other output. [How the switch works →](../../docs/concepts/intentional-errors.md)
+
+Each output has its CSV and XLSX blueprints (`.iximx`), its data and its blueprint card (`card.md`), with direct downloads in its README.
 
 ## What is dirty, and how much
 

@@ -1,11 +1,13 @@
 # Dirty Data Lab (clean)
 
-The orders table with noise and error scenarios turned off: every relation holds.
+The Dirty Data Lab blueprint with the Intentional errors switch off: every relation holds.
 
 ### [⬇ Download blueprint (.iximx) · CSV](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/clean/dirty-data-lab-clean.csv.iximx) · [⬇ Download data · CSV](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/clean/data/dirty-data-lab-clean.csv)
 ### [⬇ Download blueprint (.iximx) · XLSX](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/clean/dirty-data-lab-clean.xlsx.iximx) · [⬇ Download data · XLSX](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/clean/data/dirty-data-lab-clean.xlsx)
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
+
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
 
 ## Data preview
 
@@ -49,7 +51,7 @@ Counted from the blueprint; level **Intermediate** ([how levels are defined](../
 | Relations | 10 |
 | Messenger pairs | 0 |
 | Formulas | 1 |
-| Noisy fields and error scenarios | 0 |
+| Noisy fields and error scenarios | 9 |
 
 ## How to open it in Ixim
 

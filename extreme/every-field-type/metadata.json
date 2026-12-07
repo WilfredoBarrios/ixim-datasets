@@ -30,15 +30,16 @@
   "seed": 2026,
   "data_locale": "en_US",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "notes": "City, state and ZIP code show the three location types; they are drawn independently, because a coherent city, state and ZIP needs a country catalog installed in Ixim.",
   "sha256": {
+    "card.md": "90bf59906f75c86220139db9b5ad92aa17184f5aec486c39827efdff90f6423b",
     "data/every-field-type.csv": "dc452b382a929cb57634e53f828f70297c727f49ac2676f50b8f2b28c84593a1",
-    "every-field-type.csv.iximx": "a792ca31b2555015cb6005cbe8a41217e35a0c6877fa04cd9370f23f431ff596",
+    "every-field-type.csv.iximx": "89e1b81f0e10317b511ab1b7a8ac6ff27cfef9d499bd4800cd8437ecf3e6deb4",
     "preview/blueprint.png": "af38acc1e3e0ba49cea5679734406293da94fdb38583e16b8d6a72aa7628bb86"
   },
   "domain": "SaaS subscriptions",

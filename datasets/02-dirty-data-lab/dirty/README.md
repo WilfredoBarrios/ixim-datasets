@@ -1,11 +1,13 @@
 # Dirty Data Lab (dirty)
 
-The same orders, design and seed, with realistic problems added on purpose. ⚠ **Contains intentional noise.**
+The same blueprint with the Intentional errors switch on: realistic problems added on purpose. ⚠ **Contains intentional noise.**
 
 ### [⬇ Download blueprint (.iximx) · CSV](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/dirty/dirty-data-lab-dirty.csv.iximx) · [⬇ Download data · CSV](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/dirty/data/dirty-data-lab-dirty.csv)
 ### [⬇ Download blueprint (.iximx) · XLSX](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/dirty/dirty-data-lab-dirty.xlsx.iximx) · [⬇ Download data · XLSX](https://github.com/WilfredoBarrios/ixim-datasets/raw/main/datasets/02-dirty-data-lab/dirty/data/dirty-data-lab-dirty.xlsx)
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
+
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
 
 ## Data preview
 

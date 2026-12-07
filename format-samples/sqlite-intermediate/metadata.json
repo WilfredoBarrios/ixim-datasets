@@ -29,16 +29,17 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
+    "card.md": "fe58e57d809ca074d6ca7b8416aebc83a1e80e5d35be94f2ac7fce876d9596cb",
     "data/visits-that-make-sense.sqlite": "29bb2c1d01eed6b877b4aa83847ffd230ae27989ce059117baac84326d3418dc",
     "preview/blueprint.png": "0ca4d568c5c2e3847648d59a15a98321e2c8346cfbae6051e4fc7e9280f040a9",
-    "visits-that-make-sense.sqlite.iximx": "90afbddb153cf95114fcec15a3cd40dbac3058ef12e97a82f22156ad03530f67"
+    "visits-that-make-sense.sqlite.iximx": "8ad331016d4cbfba349a365ad2a7d297075f5f5860151300483d64665f1dbd2f"
   },
   "domain": "Field inspections",
   "preview": {

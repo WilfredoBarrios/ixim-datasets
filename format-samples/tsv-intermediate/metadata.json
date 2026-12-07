@@ -27,16 +27,17 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
+    "card.md": "f97de02f29aad019361656ee157124fc529726b2da7f5cabb848065d6bf51811",
     "data/samples-that-make-sense.tsv": "cf379f04ada8c5867380ee653509293f51c8fdf4f7b171e34f645a5a082e1707",
     "preview/blueprint.png": "f665af80c47a8d9240a8bf7ac4a7944cc39f1083fc7da90cc3f8845fe86e6640",
-    "samples-that-make-sense.tsv.iximx": "8868ea1df851e3acdc5fc962cb8e0c4b0718f3d28be8c12c21dddcd12022efc2"
+    "samples-that-make-sense.tsv.iximx": "9abb4c43ac255019e9dace005016b9dc72d5f1209f4432960887ef9b4dae0c32"
   },
   "domain": "Clinical lab",
   "preview": {

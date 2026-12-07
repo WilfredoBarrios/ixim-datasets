@@ -27,16 +27,17 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
+    "card.md": "8579fe87a623fdf04b479d9f1cfcf4bbb2dc6362a17a4193a570c08b99a7deb7",
     "data/records-that-make-sense.txt": "16755bd3c997273afac3cc93cf454f232d00aaa2b99503a844384ab191b72cf1",
     "preview/blueprint.png": "4243601578f98c27064ba8b1c1afb18ae99fe26c0897b9af98e72f4fc9273115",
-    "records-that-make-sense.fixed-width.iximx": "11e87f881bfceaa24ffda1399d29a6458c87b90f9d23b331a28173bdbce421aa"
+    "records-that-make-sense.fixed-width.iximx": "47a97a287d49babb7d338e85268e5d3fc8d8031f3399b4b95131a21eca8b8108"
   },
   "domain": "Banking",
   "preview": {

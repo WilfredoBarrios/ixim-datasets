@@ -6,6 +6,8 @@ A back-office team tests its PDF reader with account statements, but real docume
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Data preview
 
 First page of `clean-readable-table.pdf`:

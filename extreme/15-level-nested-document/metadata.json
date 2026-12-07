@@ -30,13 +30,14 @@
   "seed": 2026,
   "data_locale": "en_US",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "sha256": {
-    "15-level-nested-document.json.iximx": "2d377bf0185930d9780742f56dbdbc441ff7fa42a92b698326eb246a2370eb7b",
+    "15-level-nested-document.json.iximx": "40fab86fc566a44618b44a52934853bc5b52675cab54439b6b2f69a7eca52805",
+    "card.md": "c8f0cf9c72e6e85e347301d2d702ba367b5626f35d7dd6a80778e279c9f36767",
     "data/15-level-nested-document.json": "ebf0db7971d4aefbc070cae5616a5e9674b0e039476329f13f1231daf051e08c",
     "preview/blueprint.png": "3514881fb94c6d60a804a5f13c11dc976838dea0cd0507394968c975c1fe4d8f"
   },

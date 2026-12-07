@@ -6,6 +6,8 @@ Card transactions for fraud detection: a rare class of exactly 1%, numeric and c
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Why it's extreme
 
 - **A rare class of exactly 1%** (20 of 2,000 rows, by quota): `is_fraud` and its numeric `label`.

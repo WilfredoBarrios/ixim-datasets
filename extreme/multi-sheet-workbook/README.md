@@ -6,6 +6,8 @@ An operations workbook with 12 sheets: customers, products, orders, invoices, pa
 
 ![The Ixim Blueprint open in Ixim](preview/blueprint.png)
 
+📋 **[Blueprint card](card.md)**: what this blueprint guarantees, its structure, how each column is generated, its intentional errors and suggested uses (exported from Ixim).
+
 ## Why it's extreme
 
 - **12 sheets in one workbook**, each with its own fields, rows and rules.

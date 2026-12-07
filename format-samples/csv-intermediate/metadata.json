@@ -27,15 +27,16 @@
   "seed": 2026,
   "data_locale": "es_MX",
   "ixim_version": "2027.1.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "status": "preview",
   "license": "CC-BY-4.0",
   "fictional": true,
   "dirty_data": false,
   "notes": "Field names and values are in Spanish (es_MX): this is the format library as shipped with Ixim's Catalog.",
   "sha256": {
+    "card.md": "f8a810d2e4c666ab9990ffc1374acac50ece5aa70271b653da31f54eee572aff",
     "data/orders-that-add-up.csv": "20a7d944c554a1da68a9cb4024610927eeaeba22954f1d313511c0ae37ab3ee7",
-    "orders-that-add-up.csv.iximx": "f68dc62f98cb8d08f1f4f688ec5b4b169d571d5710368b8a98101cfb63f5dee5",
+    "orders-that-add-up.csv.iximx": "6c8e08c47caec772d55cb3e62f926ca1b57c653de0cd8b92da774f80f698a0c7",
     "preview/blueprint.png": "f060183c7ef09b217c5adde7ae0288d0a4be75e4a15f32187358da4f1b066775"
   },
   "domain": "E-commerce orders",
